@@ -1,0 +1,3902 @@
+[
+  {
+    "condition_id": "c0000",
+    "instruction_id": "i000",
+    "source_key": "canonical_t0/init10/noise0",
+    "task_id": 0,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t00_i00",
+    "historical_batch": "dev"
+  },
+  {
+    "condition_id": "c0001",
+    "instruction_id": "i000",
+    "source_key": "canonical_t0/init10/noise1",
+    "task_id": 0,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t00_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0002",
+    "instruction_id": "i000",
+    "source_key": "canonical_t0/init11/noise0",
+    "task_id": 0,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t00_i01",
+    "historical_batch": "dev"
+  },
+  {
+    "condition_id": "c0003",
+    "instruction_id": "i000",
+    "source_key": "canonical_t0/init11/noise1",
+    "task_id": 0,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t00_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0004",
+    "instruction_id": "i000",
+    "source_key": "canonical_t0/init12/noise0",
+    "task_id": 0,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t00_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0005",
+    "instruction_id": "i000",
+    "source_key": "canonical_t0/init12/noise1",
+    "task_id": 0,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t00_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0006",
+    "instruction_id": "i000",
+    "source_key": "canonical_t0/init13/noise0",
+    "task_id": 0,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t00_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0007",
+    "instruction_id": "i000",
+    "source_key": "canonical_t0/init13/noise1",
+    "task_id": 0,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t00_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0008",
+    "instruction_id": "i000",
+    "source_key": "canonical_t0/init14/noise0",
+    "task_id": 0,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t00_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0009",
+    "instruction_id": "i000",
+    "source_key": "canonical_t0/init14/noise1",
+    "task_id": 0,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t00_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0010",
+    "instruction_id": "i001",
+    "source_key": "canonical_t1/init10/noise0",
+    "task_id": 1,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t01_i00",
+    "historical_batch": "dev"
+  },
+  {
+    "condition_id": "c0011",
+    "instruction_id": "i001",
+    "source_key": "canonical_t1/init10/noise1",
+    "task_id": 1,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t01_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0012",
+    "instruction_id": "i001",
+    "source_key": "canonical_t1/init11/noise0",
+    "task_id": 1,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t01_i01",
+    "historical_batch": "dev"
+  },
+  {
+    "condition_id": "c0013",
+    "instruction_id": "i001",
+    "source_key": "canonical_t1/init11/noise1",
+    "task_id": 1,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t01_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0014",
+    "instruction_id": "i001",
+    "source_key": "canonical_t1/init12/noise0",
+    "task_id": 1,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t01_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0015",
+    "instruction_id": "i001",
+    "source_key": "canonical_t1/init12/noise1",
+    "task_id": 1,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t01_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0016",
+    "instruction_id": "i001",
+    "source_key": "canonical_t1/init13/noise0",
+    "task_id": 1,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t01_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0017",
+    "instruction_id": "i001",
+    "source_key": "canonical_t1/init13/noise1",
+    "task_id": 1,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t01_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0018",
+    "instruction_id": "i001",
+    "source_key": "canonical_t1/init14/noise0",
+    "task_id": 1,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t01_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0019",
+    "instruction_id": "i001",
+    "source_key": "canonical_t1/init14/noise1",
+    "task_id": 1,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t01_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0020",
+    "instruction_id": "i002",
+    "source_key": "canonical_t2/init10/noise0",
+    "task_id": 2,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t02_i00",
+    "historical_batch": "dev"
+  },
+  {
+    "condition_id": "c0021",
+    "instruction_id": "i002",
+    "source_key": "canonical_t2/init10/noise1",
+    "task_id": 2,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t02_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0022",
+    "instruction_id": "i002",
+    "source_key": "canonical_t2/init11/noise0",
+    "task_id": 2,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t02_i01",
+    "historical_batch": "dev"
+  },
+  {
+    "condition_id": "c0023",
+    "instruction_id": "i002",
+    "source_key": "canonical_t2/init11/noise1",
+    "task_id": 2,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t02_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0024",
+    "instruction_id": "i002",
+    "source_key": "canonical_t2/init12/noise0",
+    "task_id": 2,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t02_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0025",
+    "instruction_id": "i002",
+    "source_key": "canonical_t2/init12/noise1",
+    "task_id": 2,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t02_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0026",
+    "instruction_id": "i002",
+    "source_key": "canonical_t2/init13/noise0",
+    "task_id": 2,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t02_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0027",
+    "instruction_id": "i002",
+    "source_key": "canonical_t2/init13/noise1",
+    "task_id": 2,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t02_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0028",
+    "instruction_id": "i002",
+    "source_key": "canonical_t2/init14/noise0",
+    "task_id": 2,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t02_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0029",
+    "instruction_id": "i002",
+    "source_key": "canonical_t2/init14/noise1",
+    "task_id": 2,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t02_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0030",
+    "instruction_id": "i003",
+    "source_key": "lc_test_item_destination_binding_en_t0/init10/noise0",
+    "task_id": 0,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t00_i00",
+    "historical_batch": "dev"
+  },
+  {
+    "condition_id": "c0031",
+    "instruction_id": "i003",
+    "source_key": "lc_test_item_destination_binding_en_t0/init10/noise1",
+    "task_id": 0,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t00_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0032",
+    "instruction_id": "i003",
+    "source_key": "lc_test_item_destination_binding_en_t0/init11/noise0",
+    "task_id": 0,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t00_i01",
+    "historical_batch": "dev"
+  },
+  {
+    "condition_id": "c0033",
+    "instruction_id": "i003",
+    "source_key": "lc_test_item_destination_binding_en_t0/init11/noise1",
+    "task_id": 0,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t00_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0034",
+    "instruction_id": "i003",
+    "source_key": "lc_test_item_destination_binding_en_t0/init12/noise0",
+    "task_id": 0,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t00_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0035",
+    "instruction_id": "i003",
+    "source_key": "lc_test_item_destination_binding_en_t0/init12/noise1",
+    "task_id": 0,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t00_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0036",
+    "instruction_id": "i003",
+    "source_key": "lc_test_item_destination_binding_en_t0/init13/noise0",
+    "task_id": 0,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t00_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0037",
+    "instruction_id": "i003",
+    "source_key": "lc_test_item_destination_binding_en_t0/init13/noise1",
+    "task_id": 0,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t00_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0038",
+    "instruction_id": "i003",
+    "source_key": "lc_test_item_destination_binding_en_t0/init14/noise0",
+    "task_id": 0,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t00_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0039",
+    "instruction_id": "i003",
+    "source_key": "lc_test_item_destination_binding_en_t0/init14/noise1",
+    "task_id": 0,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t00_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0040",
+    "instruction_id": "i004",
+    "source_key": "lc_test_item_destination_binding_en_t1/init10/noise0",
+    "task_id": 1,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t01_i00",
+    "historical_batch": "dev"
+  },
+  {
+    "condition_id": "c0041",
+    "instruction_id": "i004",
+    "source_key": "lc_test_item_destination_binding_en_t1/init10/noise1",
+    "task_id": 1,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t01_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0042",
+    "instruction_id": "i004",
+    "source_key": "lc_test_item_destination_binding_en_t1/init11/noise0",
+    "task_id": 1,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t01_i01",
+    "historical_batch": "dev"
+  },
+  {
+    "condition_id": "c0043",
+    "instruction_id": "i004",
+    "source_key": "lc_test_item_destination_binding_en_t1/init11/noise1",
+    "task_id": 1,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t01_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0044",
+    "instruction_id": "i004",
+    "source_key": "lc_test_item_destination_binding_en_t1/init12/noise0",
+    "task_id": 1,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t01_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0045",
+    "instruction_id": "i004",
+    "source_key": "lc_test_item_destination_binding_en_t1/init12/noise1",
+    "task_id": 1,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t01_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0046",
+    "instruction_id": "i004",
+    "source_key": "lc_test_item_destination_binding_en_t1/init13/noise0",
+    "task_id": 1,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t01_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0047",
+    "instruction_id": "i004",
+    "source_key": "lc_test_item_destination_binding_en_t1/init13/noise1",
+    "task_id": 1,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t01_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0048",
+    "instruction_id": "i004",
+    "source_key": "lc_test_item_destination_binding_en_t1/init14/noise0",
+    "task_id": 1,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t01_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0049",
+    "instruction_id": "i004",
+    "source_key": "lc_test_item_destination_binding_en_t1/init14/noise1",
+    "task_id": 1,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t01_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0050",
+    "instruction_id": "i005",
+    "source_key": "lc_test_item_destination_binding_en_t2/init10/noise0",
+    "task_id": 2,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t02_i00",
+    "historical_batch": "dev"
+  },
+  {
+    "condition_id": "c0051",
+    "instruction_id": "i005",
+    "source_key": "lc_test_item_destination_binding_en_t2/init10/noise1",
+    "task_id": 2,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t02_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0052",
+    "instruction_id": "i005",
+    "source_key": "lc_test_item_destination_binding_en_t2/init11/noise0",
+    "task_id": 2,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t02_i01",
+    "historical_batch": "dev"
+  },
+  {
+    "condition_id": "c0053",
+    "instruction_id": "i005",
+    "source_key": "lc_test_item_destination_binding_en_t2/init11/noise1",
+    "task_id": 2,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t02_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0054",
+    "instruction_id": "i005",
+    "source_key": "lc_test_item_destination_binding_en_t2/init12/noise0",
+    "task_id": 2,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t02_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0055",
+    "instruction_id": "i005",
+    "source_key": "lc_test_item_destination_binding_en_t2/init12/noise1",
+    "task_id": 2,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t02_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0056",
+    "instruction_id": "i005",
+    "source_key": "lc_test_item_destination_binding_en_t2/init13/noise0",
+    "task_id": 2,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t02_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0057",
+    "instruction_id": "i005",
+    "source_key": "lc_test_item_destination_binding_en_t2/init13/noise1",
+    "task_id": 2,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t02_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0058",
+    "instruction_id": "i005",
+    "source_key": "lc_test_item_destination_binding_en_t2/init14/noise0",
+    "task_id": 2,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t02_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0059",
+    "instruction_id": "i005",
+    "source_key": "lc_test_item_destination_binding_en_t2/init14/noise1",
+    "task_id": 2,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t02_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0060",
+    "instruction_id": "i006",
+    "source_key": "lc_test_item_destination_binding_zh_t0/init10/noise0",
+    "task_id": 0,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t00_i00",
+    "historical_batch": "dev"
+  },
+  {
+    "condition_id": "c0061",
+    "instruction_id": "i006",
+    "source_key": "lc_test_item_destination_binding_zh_t0/init10/noise1",
+    "task_id": 0,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t00_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0062",
+    "instruction_id": "i006",
+    "source_key": "lc_test_item_destination_binding_zh_t0/init11/noise0",
+    "task_id": 0,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t00_i01",
+    "historical_batch": "dev"
+  },
+  {
+    "condition_id": "c0063",
+    "instruction_id": "i006",
+    "source_key": "lc_test_item_destination_binding_zh_t0/init11/noise1",
+    "task_id": 0,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t00_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0064",
+    "instruction_id": "i006",
+    "source_key": "lc_test_item_destination_binding_zh_t0/init12/noise0",
+    "task_id": 0,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t00_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0065",
+    "instruction_id": "i006",
+    "source_key": "lc_test_item_destination_binding_zh_t0/init12/noise1",
+    "task_id": 0,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t00_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0066",
+    "instruction_id": "i006",
+    "source_key": "lc_test_item_destination_binding_zh_t0/init13/noise0",
+    "task_id": 0,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t00_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0067",
+    "instruction_id": "i006",
+    "source_key": "lc_test_item_destination_binding_zh_t0/init13/noise1",
+    "task_id": 0,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t00_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0068",
+    "instruction_id": "i006",
+    "source_key": "lc_test_item_destination_binding_zh_t0/init14/noise0",
+    "task_id": 0,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t00_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0069",
+    "instruction_id": "i006",
+    "source_key": "lc_test_item_destination_binding_zh_t0/init14/noise1",
+    "task_id": 0,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t00_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0070",
+    "instruction_id": "i007",
+    "source_key": "lc_test_item_destination_binding_zh_t1/init10/noise0",
+    "task_id": 1,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t01_i00",
+    "historical_batch": "dev"
+  },
+  {
+    "condition_id": "c0071",
+    "instruction_id": "i007",
+    "source_key": "lc_test_item_destination_binding_zh_t1/init10/noise1",
+    "task_id": 1,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t01_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0072",
+    "instruction_id": "i007",
+    "source_key": "lc_test_item_destination_binding_zh_t1/init11/noise0",
+    "task_id": 1,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t01_i01",
+    "historical_batch": "dev"
+  },
+  {
+    "condition_id": "c0073",
+    "instruction_id": "i007",
+    "source_key": "lc_test_item_destination_binding_zh_t1/init11/noise1",
+    "task_id": 1,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t01_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0074",
+    "instruction_id": "i007",
+    "source_key": "lc_test_item_destination_binding_zh_t1/init12/noise0",
+    "task_id": 1,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t01_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0075",
+    "instruction_id": "i007",
+    "source_key": "lc_test_item_destination_binding_zh_t1/init12/noise1",
+    "task_id": 1,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t01_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0076",
+    "instruction_id": "i007",
+    "source_key": "lc_test_item_destination_binding_zh_t1/init13/noise0",
+    "task_id": 1,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t01_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0077",
+    "instruction_id": "i007",
+    "source_key": "lc_test_item_destination_binding_zh_t1/init13/noise1",
+    "task_id": 1,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t01_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0078",
+    "instruction_id": "i007",
+    "source_key": "lc_test_item_destination_binding_zh_t1/init14/noise0",
+    "task_id": 1,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t01_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0079",
+    "instruction_id": "i007",
+    "source_key": "lc_test_item_destination_binding_zh_t1/init14/noise1",
+    "task_id": 1,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t01_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0080",
+    "instruction_id": "i008",
+    "source_key": "lc_test_item_destination_binding_zh_t2/init10/noise0",
+    "task_id": 2,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t02_i00",
+    "historical_batch": "dev"
+  },
+  {
+    "condition_id": "c0081",
+    "instruction_id": "i008",
+    "source_key": "lc_test_item_destination_binding_zh_t2/init10/noise1",
+    "task_id": 2,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t02_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0082",
+    "instruction_id": "i008",
+    "source_key": "lc_test_item_destination_binding_zh_t2/init11/noise0",
+    "task_id": 2,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t02_i01",
+    "historical_batch": "dev"
+  },
+  {
+    "condition_id": "c0083",
+    "instruction_id": "i008",
+    "source_key": "lc_test_item_destination_binding_zh_t2/init11/noise1",
+    "task_id": 2,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t02_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0084",
+    "instruction_id": "i008",
+    "source_key": "lc_test_item_destination_binding_zh_t2/init12/noise0",
+    "task_id": 2,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t02_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0085",
+    "instruction_id": "i008",
+    "source_key": "lc_test_item_destination_binding_zh_t2/init12/noise1",
+    "task_id": 2,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t02_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0086",
+    "instruction_id": "i008",
+    "source_key": "lc_test_item_destination_binding_zh_t2/init13/noise0",
+    "task_id": 2,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t02_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0087",
+    "instruction_id": "i008",
+    "source_key": "lc_test_item_destination_binding_zh_t2/init13/noise1",
+    "task_id": 2,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t02_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0088",
+    "instruction_id": "i008",
+    "source_key": "lc_test_item_destination_binding_zh_t2/init14/noise0",
+    "task_id": 2,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t02_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0089",
+    "instruction_id": "i008",
+    "source_key": "lc_test_item_destination_binding_zh_t2/init14/noise1",
+    "task_id": 2,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t02_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0090",
+    "instruction_id": "i009",
+    "source_key": "lc_test_one_transfer_en_t0/init10/noise0",
+    "task_id": 0,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t00_i00",
+    "historical_batch": "dev"
+  },
+  {
+    "condition_id": "c0091",
+    "instruction_id": "i009",
+    "source_key": "lc_test_one_transfer_en_t0/init10/noise1",
+    "task_id": 0,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t00_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0092",
+    "instruction_id": "i009",
+    "source_key": "lc_test_one_transfer_en_t0/init11/noise0",
+    "task_id": 0,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t00_i01",
+    "historical_batch": "dev"
+  },
+  {
+    "condition_id": "c0093",
+    "instruction_id": "i009",
+    "source_key": "lc_test_one_transfer_en_t0/init11/noise1",
+    "task_id": 0,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t00_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0094",
+    "instruction_id": "i009",
+    "source_key": "lc_test_one_transfer_en_t0/init12/noise0",
+    "task_id": 0,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t00_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0095",
+    "instruction_id": "i009",
+    "source_key": "lc_test_one_transfer_en_t0/init12/noise1",
+    "task_id": 0,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t00_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0096",
+    "instruction_id": "i009",
+    "source_key": "lc_test_one_transfer_en_t0/init13/noise0",
+    "task_id": 0,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t00_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0097",
+    "instruction_id": "i009",
+    "source_key": "lc_test_one_transfer_en_t0/init13/noise1",
+    "task_id": 0,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t00_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0098",
+    "instruction_id": "i009",
+    "source_key": "lc_test_one_transfer_en_t0/init14/noise0",
+    "task_id": 0,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t00_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0099",
+    "instruction_id": "i009",
+    "source_key": "lc_test_one_transfer_en_t0/init14/noise1",
+    "task_id": 0,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t00_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0100",
+    "instruction_id": "i010",
+    "source_key": "lc_test_one_transfer_en_t1/init10/noise0",
+    "task_id": 1,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t01_i00",
+    "historical_batch": "dev"
+  },
+  {
+    "condition_id": "c0101",
+    "instruction_id": "i010",
+    "source_key": "lc_test_one_transfer_en_t1/init10/noise1",
+    "task_id": 1,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t01_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0102",
+    "instruction_id": "i010",
+    "source_key": "lc_test_one_transfer_en_t1/init11/noise0",
+    "task_id": 1,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t01_i01",
+    "historical_batch": "dev"
+  },
+  {
+    "condition_id": "c0103",
+    "instruction_id": "i010",
+    "source_key": "lc_test_one_transfer_en_t1/init11/noise1",
+    "task_id": 1,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t01_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0104",
+    "instruction_id": "i010",
+    "source_key": "lc_test_one_transfer_en_t1/init12/noise0",
+    "task_id": 1,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t01_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0105",
+    "instruction_id": "i010",
+    "source_key": "lc_test_one_transfer_en_t1/init12/noise1",
+    "task_id": 1,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t01_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0106",
+    "instruction_id": "i010",
+    "source_key": "lc_test_one_transfer_en_t1/init13/noise0",
+    "task_id": 1,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t01_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0107",
+    "instruction_id": "i010",
+    "source_key": "lc_test_one_transfer_en_t1/init13/noise1",
+    "task_id": 1,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t01_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0108",
+    "instruction_id": "i010",
+    "source_key": "lc_test_one_transfer_en_t1/init14/noise0",
+    "task_id": 1,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t01_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0109",
+    "instruction_id": "i010",
+    "source_key": "lc_test_one_transfer_en_t1/init14/noise1",
+    "task_id": 1,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t01_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0110",
+    "instruction_id": "i011",
+    "source_key": "lc_test_one_transfer_en_t2/init10/noise0",
+    "task_id": 2,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t02_i00",
+    "historical_batch": "dev"
+  },
+  {
+    "condition_id": "c0111",
+    "instruction_id": "i011",
+    "source_key": "lc_test_one_transfer_en_t2/init10/noise1",
+    "task_id": 2,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t02_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0112",
+    "instruction_id": "i011",
+    "source_key": "lc_test_one_transfer_en_t2/init11/noise0",
+    "task_id": 2,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t02_i01",
+    "historical_batch": "dev"
+  },
+  {
+    "condition_id": "c0113",
+    "instruction_id": "i011",
+    "source_key": "lc_test_one_transfer_en_t2/init11/noise1",
+    "task_id": 2,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t02_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0114",
+    "instruction_id": "i011",
+    "source_key": "lc_test_one_transfer_en_t2/init12/noise0",
+    "task_id": 2,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t02_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0115",
+    "instruction_id": "i011",
+    "source_key": "lc_test_one_transfer_en_t2/init12/noise1",
+    "task_id": 2,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t02_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0116",
+    "instruction_id": "i011",
+    "source_key": "lc_test_one_transfer_en_t2/init13/noise0",
+    "task_id": 2,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t02_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0117",
+    "instruction_id": "i011",
+    "source_key": "lc_test_one_transfer_en_t2/init13/noise1",
+    "task_id": 2,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t02_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0118",
+    "instruction_id": "i011",
+    "source_key": "lc_test_one_transfer_en_t2/init14/noise0",
+    "task_id": 2,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t02_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0119",
+    "instruction_id": "i011",
+    "source_key": "lc_test_one_transfer_en_t2/init14/noise1",
+    "task_id": 2,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t02_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0120",
+    "instruction_id": "i012",
+    "source_key": "lc_test_one_transfer_zh_t0/init10/noise0",
+    "task_id": 0,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t00_i00",
+    "historical_batch": "dev"
+  },
+  {
+    "condition_id": "c0121",
+    "instruction_id": "i012",
+    "source_key": "lc_test_one_transfer_zh_t0/init10/noise1",
+    "task_id": 0,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t00_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0122",
+    "instruction_id": "i012",
+    "source_key": "lc_test_one_transfer_zh_t0/init11/noise0",
+    "task_id": 0,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t00_i01",
+    "historical_batch": "dev"
+  },
+  {
+    "condition_id": "c0123",
+    "instruction_id": "i012",
+    "source_key": "lc_test_one_transfer_zh_t0/init11/noise1",
+    "task_id": 0,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t00_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0124",
+    "instruction_id": "i012",
+    "source_key": "lc_test_one_transfer_zh_t0/init12/noise0",
+    "task_id": 0,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t00_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0125",
+    "instruction_id": "i012",
+    "source_key": "lc_test_one_transfer_zh_t0/init12/noise1",
+    "task_id": 0,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t00_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0126",
+    "instruction_id": "i012",
+    "source_key": "lc_test_one_transfer_zh_t0/init13/noise0",
+    "task_id": 0,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t00_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0127",
+    "instruction_id": "i012",
+    "source_key": "lc_test_one_transfer_zh_t0/init13/noise1",
+    "task_id": 0,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t00_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0128",
+    "instruction_id": "i012",
+    "source_key": "lc_test_one_transfer_zh_t0/init14/noise0",
+    "task_id": 0,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t00_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0129",
+    "instruction_id": "i012",
+    "source_key": "lc_test_one_transfer_zh_t0/init14/noise1",
+    "task_id": 0,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t00_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0130",
+    "instruction_id": "i013",
+    "source_key": "lc_test_one_transfer_zh_t1/init10/noise0",
+    "task_id": 1,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t01_i00",
+    "historical_batch": "dev"
+  },
+  {
+    "condition_id": "c0131",
+    "instruction_id": "i013",
+    "source_key": "lc_test_one_transfer_zh_t1/init10/noise1",
+    "task_id": 1,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t01_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0132",
+    "instruction_id": "i013",
+    "source_key": "lc_test_one_transfer_zh_t1/init11/noise0",
+    "task_id": 1,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t01_i01",
+    "historical_batch": "dev"
+  },
+  {
+    "condition_id": "c0133",
+    "instruction_id": "i013",
+    "source_key": "lc_test_one_transfer_zh_t1/init11/noise1",
+    "task_id": 1,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t01_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0134",
+    "instruction_id": "i013",
+    "source_key": "lc_test_one_transfer_zh_t1/init12/noise0",
+    "task_id": 1,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t01_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0135",
+    "instruction_id": "i013",
+    "source_key": "lc_test_one_transfer_zh_t1/init12/noise1",
+    "task_id": 1,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t01_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0136",
+    "instruction_id": "i013",
+    "source_key": "lc_test_one_transfer_zh_t1/init13/noise0",
+    "task_id": 1,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t01_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0137",
+    "instruction_id": "i013",
+    "source_key": "lc_test_one_transfer_zh_t1/init13/noise1",
+    "task_id": 1,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t01_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0138",
+    "instruction_id": "i013",
+    "source_key": "lc_test_one_transfer_zh_t1/init14/noise0",
+    "task_id": 1,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t01_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0139",
+    "instruction_id": "i013",
+    "source_key": "lc_test_one_transfer_zh_t1/init14/noise1",
+    "task_id": 1,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t01_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0140",
+    "instruction_id": "i014",
+    "source_key": "lc_test_one_transfer_zh_t2/init10/noise0",
+    "task_id": 2,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t02_i00",
+    "historical_batch": "dev"
+  },
+  {
+    "condition_id": "c0141",
+    "instruction_id": "i014",
+    "source_key": "lc_test_one_transfer_zh_t2/init10/noise1",
+    "task_id": 2,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t02_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0142",
+    "instruction_id": "i014",
+    "source_key": "lc_test_one_transfer_zh_t2/init11/noise0",
+    "task_id": 2,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t02_i01",
+    "historical_batch": "dev"
+  },
+  {
+    "condition_id": "c0143",
+    "instruction_id": "i014",
+    "source_key": "lc_test_one_transfer_zh_t2/init11/noise1",
+    "task_id": 2,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t02_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0144",
+    "instruction_id": "i014",
+    "source_key": "lc_test_one_transfer_zh_t2/init12/noise0",
+    "task_id": 2,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t02_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0145",
+    "instruction_id": "i014",
+    "source_key": "lc_test_one_transfer_zh_t2/init12/noise1",
+    "task_id": 2,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t02_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0146",
+    "instruction_id": "i014",
+    "source_key": "lc_test_one_transfer_zh_t2/init13/noise0",
+    "task_id": 2,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t02_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0147",
+    "instruction_id": "i014",
+    "source_key": "lc_test_one_transfer_zh_t2/init13/noise1",
+    "task_id": 2,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t02_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0148",
+    "instruction_id": "i014",
+    "source_key": "lc_test_one_transfer_zh_t2/init14/noise0",
+    "task_id": 2,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t02_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0149",
+    "instruction_id": "i014",
+    "source_key": "lc_test_one_transfer_zh_t2/init14/noise1",
+    "task_id": 2,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t02_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0150",
+    "instruction_id": "i015",
+    "source_key": "train_direct_deposit_en_t0/init10/noise0",
+    "task_id": 0,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t00_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0151",
+    "instruction_id": "i015",
+    "source_key": "train_direct_deposit_en_t0/init10/noise1",
+    "task_id": 0,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t00_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0152",
+    "instruction_id": "i015",
+    "source_key": "train_direct_deposit_en_t0/init11/noise0",
+    "task_id": 0,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t00_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0153",
+    "instruction_id": "i015",
+    "source_key": "train_direct_deposit_en_t0/init11/noise1",
+    "task_id": 0,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t00_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0154",
+    "instruction_id": "i015",
+    "source_key": "train_direct_deposit_en_t0/init12/noise0",
+    "task_id": 0,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t00_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0155",
+    "instruction_id": "i015",
+    "source_key": "train_direct_deposit_en_t0/init12/noise1",
+    "task_id": 0,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t00_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0156",
+    "instruction_id": "i015",
+    "source_key": "train_direct_deposit_en_t0/init13/noise0",
+    "task_id": 0,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t00_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0157",
+    "instruction_id": "i015",
+    "source_key": "train_direct_deposit_en_t0/init13/noise1",
+    "task_id": 0,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t00_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0158",
+    "instruction_id": "i015",
+    "source_key": "train_direct_deposit_en_t0/init14/noise0",
+    "task_id": 0,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t00_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0159",
+    "instruction_id": "i015",
+    "source_key": "train_direct_deposit_en_t0/init14/noise1",
+    "task_id": 0,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t00_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0160",
+    "instruction_id": "i016",
+    "source_key": "train_direct_deposit_en_t1/init10/noise0",
+    "task_id": 1,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t01_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0161",
+    "instruction_id": "i016",
+    "source_key": "train_direct_deposit_en_t1/init10/noise1",
+    "task_id": 1,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t01_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0162",
+    "instruction_id": "i016",
+    "source_key": "train_direct_deposit_en_t1/init11/noise0",
+    "task_id": 1,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t01_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0163",
+    "instruction_id": "i016",
+    "source_key": "train_direct_deposit_en_t1/init11/noise1",
+    "task_id": 1,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t01_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0164",
+    "instruction_id": "i016",
+    "source_key": "train_direct_deposit_en_t1/init12/noise0",
+    "task_id": 1,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t01_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0165",
+    "instruction_id": "i016",
+    "source_key": "train_direct_deposit_en_t1/init12/noise1",
+    "task_id": 1,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t01_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0166",
+    "instruction_id": "i016",
+    "source_key": "train_direct_deposit_en_t1/init13/noise0",
+    "task_id": 1,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t01_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0167",
+    "instruction_id": "i016",
+    "source_key": "train_direct_deposit_en_t1/init13/noise1",
+    "task_id": 1,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t01_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0168",
+    "instruction_id": "i016",
+    "source_key": "train_direct_deposit_en_t1/init14/noise0",
+    "task_id": 1,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t01_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0169",
+    "instruction_id": "i016",
+    "source_key": "train_direct_deposit_en_t1/init14/noise1",
+    "task_id": 1,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t01_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0170",
+    "instruction_id": "i017",
+    "source_key": "train_direct_deposit_en_t2/init10/noise0",
+    "task_id": 2,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t02_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0171",
+    "instruction_id": "i017",
+    "source_key": "train_direct_deposit_en_t2/init10/noise1",
+    "task_id": 2,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t02_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0172",
+    "instruction_id": "i017",
+    "source_key": "train_direct_deposit_en_t2/init11/noise0",
+    "task_id": 2,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t02_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0173",
+    "instruction_id": "i017",
+    "source_key": "train_direct_deposit_en_t2/init11/noise1",
+    "task_id": 2,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t02_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0174",
+    "instruction_id": "i017",
+    "source_key": "train_direct_deposit_en_t2/init12/noise0",
+    "task_id": 2,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t02_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0175",
+    "instruction_id": "i017",
+    "source_key": "train_direct_deposit_en_t2/init12/noise1",
+    "task_id": 2,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t02_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0176",
+    "instruction_id": "i017",
+    "source_key": "train_direct_deposit_en_t2/init13/noise0",
+    "task_id": 2,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t02_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0177",
+    "instruction_id": "i017",
+    "source_key": "train_direct_deposit_en_t2/init13/noise1",
+    "task_id": 2,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t02_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0178",
+    "instruction_id": "i017",
+    "source_key": "train_direct_deposit_en_t2/init14/noise0",
+    "task_id": 2,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t02_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0179",
+    "instruction_id": "i017",
+    "source_key": "train_direct_deposit_en_t2/init14/noise1",
+    "task_id": 2,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t02_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0180",
+    "instruction_id": "i018",
+    "source_key": "train_direct_deposit_zh_t0/init10/noise0",
+    "task_id": 0,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t00_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0181",
+    "instruction_id": "i018",
+    "source_key": "train_direct_deposit_zh_t0/init10/noise1",
+    "task_id": 0,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t00_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0182",
+    "instruction_id": "i018",
+    "source_key": "train_direct_deposit_zh_t0/init11/noise0",
+    "task_id": 0,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t00_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0183",
+    "instruction_id": "i018",
+    "source_key": "train_direct_deposit_zh_t0/init11/noise1",
+    "task_id": 0,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t00_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0184",
+    "instruction_id": "i018",
+    "source_key": "train_direct_deposit_zh_t0/init12/noise0",
+    "task_id": 0,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t00_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0185",
+    "instruction_id": "i018",
+    "source_key": "train_direct_deposit_zh_t0/init12/noise1",
+    "task_id": 0,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t00_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0186",
+    "instruction_id": "i018",
+    "source_key": "train_direct_deposit_zh_t0/init13/noise0",
+    "task_id": 0,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t00_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0187",
+    "instruction_id": "i018",
+    "source_key": "train_direct_deposit_zh_t0/init13/noise1",
+    "task_id": 0,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t00_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0188",
+    "instruction_id": "i018",
+    "source_key": "train_direct_deposit_zh_t0/init14/noise0",
+    "task_id": 0,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t00_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0189",
+    "instruction_id": "i018",
+    "source_key": "train_direct_deposit_zh_t0/init14/noise1",
+    "task_id": 0,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t00_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0190",
+    "instruction_id": "i019",
+    "source_key": "train_direct_deposit_zh_t1/init10/noise0",
+    "task_id": 1,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t01_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0191",
+    "instruction_id": "i019",
+    "source_key": "train_direct_deposit_zh_t1/init10/noise1",
+    "task_id": 1,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t01_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0192",
+    "instruction_id": "i019",
+    "source_key": "train_direct_deposit_zh_t1/init11/noise0",
+    "task_id": 1,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t01_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0193",
+    "instruction_id": "i019",
+    "source_key": "train_direct_deposit_zh_t1/init11/noise1",
+    "task_id": 1,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t01_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0194",
+    "instruction_id": "i019",
+    "source_key": "train_direct_deposit_zh_t1/init12/noise0",
+    "task_id": 1,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t01_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0195",
+    "instruction_id": "i019",
+    "source_key": "train_direct_deposit_zh_t1/init12/noise1",
+    "task_id": 1,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t01_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0196",
+    "instruction_id": "i019",
+    "source_key": "train_direct_deposit_zh_t1/init13/noise0",
+    "task_id": 1,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t01_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0197",
+    "instruction_id": "i019",
+    "source_key": "train_direct_deposit_zh_t1/init13/noise1",
+    "task_id": 1,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t01_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0198",
+    "instruction_id": "i019",
+    "source_key": "train_direct_deposit_zh_t1/init14/noise0",
+    "task_id": 1,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t01_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0199",
+    "instruction_id": "i019",
+    "source_key": "train_direct_deposit_zh_t1/init14/noise1",
+    "task_id": 1,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t01_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0200",
+    "instruction_id": "i020",
+    "source_key": "train_direct_deposit_zh_t2/init10/noise0",
+    "task_id": 2,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t02_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0201",
+    "instruction_id": "i020",
+    "source_key": "train_direct_deposit_zh_t2/init10/noise1",
+    "task_id": 2,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t02_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0202",
+    "instruction_id": "i020",
+    "source_key": "train_direct_deposit_zh_t2/init11/noise0",
+    "task_id": 2,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t02_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0203",
+    "instruction_id": "i020",
+    "source_key": "train_direct_deposit_zh_t2/init11/noise1",
+    "task_id": 2,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t02_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0204",
+    "instruction_id": "i020",
+    "source_key": "train_direct_deposit_zh_t2/init12/noise0",
+    "task_id": 2,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t02_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0205",
+    "instruction_id": "i020",
+    "source_key": "train_direct_deposit_zh_t2/init12/noise1",
+    "task_id": 2,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t02_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0206",
+    "instruction_id": "i020",
+    "source_key": "train_direct_deposit_zh_t2/init13/noise0",
+    "task_id": 2,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t02_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0207",
+    "instruction_id": "i020",
+    "source_key": "train_direct_deposit_zh_t2/init13/noise1",
+    "task_id": 2,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t02_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0208",
+    "instruction_id": "i020",
+    "source_key": "train_direct_deposit_zh_t2/init14/noise0",
+    "task_id": 2,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t02_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0209",
+    "instruction_id": "i020",
+    "source_key": "train_direct_deposit_zh_t2/init14/noise1",
+    "task_id": 2,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t02_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0210",
+    "instruction_id": "i021",
+    "source_key": "train_now_put_en_t0/init10/noise0",
+    "task_id": 0,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t00_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0211",
+    "instruction_id": "i021",
+    "source_key": "train_now_put_en_t0/init10/noise1",
+    "task_id": 0,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t00_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0212",
+    "instruction_id": "i021",
+    "source_key": "train_now_put_en_t0/init11/noise0",
+    "task_id": 0,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t00_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0213",
+    "instruction_id": "i021",
+    "source_key": "train_now_put_en_t0/init11/noise1",
+    "task_id": 0,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t00_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0214",
+    "instruction_id": "i021",
+    "source_key": "train_now_put_en_t0/init12/noise0",
+    "task_id": 0,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t00_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0215",
+    "instruction_id": "i021",
+    "source_key": "train_now_put_en_t0/init12/noise1",
+    "task_id": 0,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t00_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0216",
+    "instruction_id": "i021",
+    "source_key": "train_now_put_en_t0/init13/noise0",
+    "task_id": 0,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t00_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0217",
+    "instruction_id": "i021",
+    "source_key": "train_now_put_en_t0/init13/noise1",
+    "task_id": 0,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t00_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0218",
+    "instruction_id": "i021",
+    "source_key": "train_now_put_en_t0/init14/noise0",
+    "task_id": 0,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t00_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0219",
+    "instruction_id": "i021",
+    "source_key": "train_now_put_en_t0/init14/noise1",
+    "task_id": 0,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t00_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0220",
+    "instruction_id": "i022",
+    "source_key": "train_now_put_en_t1/init10/noise0",
+    "task_id": 1,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t01_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0221",
+    "instruction_id": "i022",
+    "source_key": "train_now_put_en_t1/init10/noise1",
+    "task_id": 1,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t01_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0222",
+    "instruction_id": "i022",
+    "source_key": "train_now_put_en_t1/init11/noise0",
+    "task_id": 1,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t01_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0223",
+    "instruction_id": "i022",
+    "source_key": "train_now_put_en_t1/init11/noise1",
+    "task_id": 1,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t01_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0224",
+    "instruction_id": "i022",
+    "source_key": "train_now_put_en_t1/init12/noise0",
+    "task_id": 1,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t01_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0225",
+    "instruction_id": "i022",
+    "source_key": "train_now_put_en_t1/init12/noise1",
+    "task_id": 1,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t01_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0226",
+    "instruction_id": "i022",
+    "source_key": "train_now_put_en_t1/init13/noise0",
+    "task_id": 1,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t01_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0227",
+    "instruction_id": "i022",
+    "source_key": "train_now_put_en_t1/init13/noise1",
+    "task_id": 1,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t01_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0228",
+    "instruction_id": "i022",
+    "source_key": "train_now_put_en_t1/init14/noise0",
+    "task_id": 1,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t01_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0229",
+    "instruction_id": "i022",
+    "source_key": "train_now_put_en_t1/init14/noise1",
+    "task_id": 1,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t01_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0230",
+    "instruction_id": "i023",
+    "source_key": "train_now_put_en_t2/init10/noise0",
+    "task_id": 2,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t02_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0231",
+    "instruction_id": "i023",
+    "source_key": "train_now_put_en_t2/init10/noise1",
+    "task_id": 2,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t02_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0232",
+    "instruction_id": "i023",
+    "source_key": "train_now_put_en_t2/init11/noise0",
+    "task_id": 2,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t02_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0233",
+    "instruction_id": "i023",
+    "source_key": "train_now_put_en_t2/init11/noise1",
+    "task_id": 2,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t02_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0234",
+    "instruction_id": "i023",
+    "source_key": "train_now_put_en_t2/init12/noise0",
+    "task_id": 2,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t02_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0235",
+    "instruction_id": "i023",
+    "source_key": "train_now_put_en_t2/init12/noise1",
+    "task_id": 2,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t02_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0236",
+    "instruction_id": "i023",
+    "source_key": "train_now_put_en_t2/init13/noise0",
+    "task_id": 2,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t02_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0237",
+    "instruction_id": "i023",
+    "source_key": "train_now_put_en_t2/init13/noise1",
+    "task_id": 2,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t02_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0238",
+    "instruction_id": "i023",
+    "source_key": "train_now_put_en_t2/init14/noise0",
+    "task_id": 2,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t02_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0239",
+    "instruction_id": "i023",
+    "source_key": "train_now_put_en_t2/init14/noise1",
+    "task_id": 2,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t02_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0240",
+    "instruction_id": "i024",
+    "source_key": "train_now_put_zh_t0/init10/noise0",
+    "task_id": 0,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t00_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0241",
+    "instruction_id": "i024",
+    "source_key": "train_now_put_zh_t0/init10/noise1",
+    "task_id": 0,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t00_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0242",
+    "instruction_id": "i024",
+    "source_key": "train_now_put_zh_t0/init11/noise0",
+    "task_id": 0,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t00_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0243",
+    "instruction_id": "i024",
+    "source_key": "train_now_put_zh_t0/init11/noise1",
+    "task_id": 0,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t00_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0244",
+    "instruction_id": "i024",
+    "source_key": "train_now_put_zh_t0/init12/noise0",
+    "task_id": 0,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t00_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0245",
+    "instruction_id": "i024",
+    "source_key": "train_now_put_zh_t0/init12/noise1",
+    "task_id": 0,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t00_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0246",
+    "instruction_id": "i024",
+    "source_key": "train_now_put_zh_t0/init13/noise0",
+    "task_id": 0,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t00_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0247",
+    "instruction_id": "i024",
+    "source_key": "train_now_put_zh_t0/init13/noise1",
+    "task_id": 0,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t00_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0248",
+    "instruction_id": "i024",
+    "source_key": "train_now_put_zh_t0/init14/noise0",
+    "task_id": 0,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t00_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0249",
+    "instruction_id": "i024",
+    "source_key": "train_now_put_zh_t0/init14/noise1",
+    "task_id": 0,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t00_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0250",
+    "instruction_id": "i025",
+    "source_key": "train_now_put_zh_t1/init10/noise0",
+    "task_id": 1,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t01_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0251",
+    "instruction_id": "i025",
+    "source_key": "train_now_put_zh_t1/init10/noise1",
+    "task_id": 1,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t01_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0252",
+    "instruction_id": "i025",
+    "source_key": "train_now_put_zh_t1/init11/noise0",
+    "task_id": 1,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t01_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0253",
+    "instruction_id": "i025",
+    "source_key": "train_now_put_zh_t1/init11/noise1",
+    "task_id": 1,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t01_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0254",
+    "instruction_id": "i025",
+    "source_key": "train_now_put_zh_t1/init12/noise0",
+    "task_id": 1,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t01_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0255",
+    "instruction_id": "i025",
+    "source_key": "train_now_put_zh_t1/init12/noise1",
+    "task_id": 1,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t01_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0256",
+    "instruction_id": "i025",
+    "source_key": "train_now_put_zh_t1/init13/noise0",
+    "task_id": 1,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t01_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0257",
+    "instruction_id": "i025",
+    "source_key": "train_now_put_zh_t1/init13/noise1",
+    "task_id": 1,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t01_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0258",
+    "instruction_id": "i025",
+    "source_key": "train_now_put_zh_t1/init14/noise0",
+    "task_id": 1,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t01_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0259",
+    "instruction_id": "i025",
+    "source_key": "train_now_put_zh_t1/init14/noise1",
+    "task_id": 1,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t01_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0260",
+    "instruction_id": "i026",
+    "source_key": "train_now_put_zh_t2/init10/noise0",
+    "task_id": 2,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t02_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0261",
+    "instruction_id": "i026",
+    "source_key": "train_now_put_zh_t2/init10/noise1",
+    "task_id": 2,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t02_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0262",
+    "instruction_id": "i026",
+    "source_key": "train_now_put_zh_t2/init11/noise0",
+    "task_id": 2,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t02_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0263",
+    "instruction_id": "i026",
+    "source_key": "train_now_put_zh_t2/init11/noise1",
+    "task_id": 2,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t02_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0264",
+    "instruction_id": "i026",
+    "source_key": "train_now_put_zh_t2/init12/noise0",
+    "task_id": 2,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t02_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0265",
+    "instruction_id": "i026",
+    "source_key": "train_now_put_zh_t2/init12/noise1",
+    "task_id": 2,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t02_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0266",
+    "instruction_id": "i026",
+    "source_key": "train_now_put_zh_t2/init13/noise0",
+    "task_id": 2,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t02_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0267",
+    "instruction_id": "i026",
+    "source_key": "train_now_put_zh_t2/init13/noise1",
+    "task_id": 2,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t02_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0268",
+    "instruction_id": "i026",
+    "source_key": "train_now_put_zh_t2/init14/noise0",
+    "task_id": 2,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t02_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0269",
+    "instruction_id": "i026",
+    "source_key": "train_now_put_zh_t2/init14/noise1",
+    "task_id": 2,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t02_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0270",
+    "instruction_id": "i027",
+    "source_key": "train_pick_carry_place_en_t0/init10/noise0",
+    "task_id": 0,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t00_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0271",
+    "instruction_id": "i027",
+    "source_key": "train_pick_carry_place_en_t0/init10/noise1",
+    "task_id": 0,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t00_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0272",
+    "instruction_id": "i027",
+    "source_key": "train_pick_carry_place_en_t0/init11/noise0",
+    "task_id": 0,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t00_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0273",
+    "instruction_id": "i027",
+    "source_key": "train_pick_carry_place_en_t0/init11/noise1",
+    "task_id": 0,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t00_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0274",
+    "instruction_id": "i027",
+    "source_key": "train_pick_carry_place_en_t0/init12/noise0",
+    "task_id": 0,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t00_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0275",
+    "instruction_id": "i027",
+    "source_key": "train_pick_carry_place_en_t0/init12/noise1",
+    "task_id": 0,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t00_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0276",
+    "instruction_id": "i027",
+    "source_key": "train_pick_carry_place_en_t0/init13/noise0",
+    "task_id": 0,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t00_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0277",
+    "instruction_id": "i027",
+    "source_key": "train_pick_carry_place_en_t0/init13/noise1",
+    "task_id": 0,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t00_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0278",
+    "instruction_id": "i027",
+    "source_key": "train_pick_carry_place_en_t0/init14/noise0",
+    "task_id": 0,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t00_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0279",
+    "instruction_id": "i027",
+    "source_key": "train_pick_carry_place_en_t0/init14/noise1",
+    "task_id": 0,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t00_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0280",
+    "instruction_id": "i028",
+    "source_key": "train_pick_carry_place_en_t1/init10/noise0",
+    "task_id": 1,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t01_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0281",
+    "instruction_id": "i028",
+    "source_key": "train_pick_carry_place_en_t1/init10/noise1",
+    "task_id": 1,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t01_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0282",
+    "instruction_id": "i028",
+    "source_key": "train_pick_carry_place_en_t1/init11/noise0",
+    "task_id": 1,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t01_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0283",
+    "instruction_id": "i028",
+    "source_key": "train_pick_carry_place_en_t1/init11/noise1",
+    "task_id": 1,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t01_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0284",
+    "instruction_id": "i028",
+    "source_key": "train_pick_carry_place_en_t1/init12/noise0",
+    "task_id": 1,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t01_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0285",
+    "instruction_id": "i028",
+    "source_key": "train_pick_carry_place_en_t1/init12/noise1",
+    "task_id": 1,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t01_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0286",
+    "instruction_id": "i028",
+    "source_key": "train_pick_carry_place_en_t1/init13/noise0",
+    "task_id": 1,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t01_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0287",
+    "instruction_id": "i028",
+    "source_key": "train_pick_carry_place_en_t1/init13/noise1",
+    "task_id": 1,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t01_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0288",
+    "instruction_id": "i028",
+    "source_key": "train_pick_carry_place_en_t1/init14/noise0",
+    "task_id": 1,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t01_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0289",
+    "instruction_id": "i028",
+    "source_key": "train_pick_carry_place_en_t1/init14/noise1",
+    "task_id": 1,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t01_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0290",
+    "instruction_id": "i029",
+    "source_key": "train_pick_carry_place_en_t2/init10/noise0",
+    "task_id": 2,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t02_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0291",
+    "instruction_id": "i029",
+    "source_key": "train_pick_carry_place_en_t2/init10/noise1",
+    "task_id": 2,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t02_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0292",
+    "instruction_id": "i029",
+    "source_key": "train_pick_carry_place_en_t2/init11/noise0",
+    "task_id": 2,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t02_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0293",
+    "instruction_id": "i029",
+    "source_key": "train_pick_carry_place_en_t2/init11/noise1",
+    "task_id": 2,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t02_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0294",
+    "instruction_id": "i029",
+    "source_key": "train_pick_carry_place_en_t2/init12/noise0",
+    "task_id": 2,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t02_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0295",
+    "instruction_id": "i029",
+    "source_key": "train_pick_carry_place_en_t2/init12/noise1",
+    "task_id": 2,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t02_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0296",
+    "instruction_id": "i029",
+    "source_key": "train_pick_carry_place_en_t2/init13/noise0",
+    "task_id": 2,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t02_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0297",
+    "instruction_id": "i029",
+    "source_key": "train_pick_carry_place_en_t2/init13/noise1",
+    "task_id": 2,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t02_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0298",
+    "instruction_id": "i029",
+    "source_key": "train_pick_carry_place_en_t2/init14/noise0",
+    "task_id": 2,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t02_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0299",
+    "instruction_id": "i029",
+    "source_key": "train_pick_carry_place_en_t2/init14/noise1",
+    "task_id": 2,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t02_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0300",
+    "instruction_id": "i030",
+    "source_key": "train_pick_carry_place_zh_t0/init10/noise0",
+    "task_id": 0,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t00_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0301",
+    "instruction_id": "i030",
+    "source_key": "train_pick_carry_place_zh_t0/init10/noise1",
+    "task_id": 0,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t00_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0302",
+    "instruction_id": "i030",
+    "source_key": "train_pick_carry_place_zh_t0/init11/noise0",
+    "task_id": 0,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t00_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0303",
+    "instruction_id": "i030",
+    "source_key": "train_pick_carry_place_zh_t0/init11/noise1",
+    "task_id": 0,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t00_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0304",
+    "instruction_id": "i030",
+    "source_key": "train_pick_carry_place_zh_t0/init12/noise0",
+    "task_id": 0,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t00_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0305",
+    "instruction_id": "i030",
+    "source_key": "train_pick_carry_place_zh_t0/init12/noise1",
+    "task_id": 0,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t00_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0306",
+    "instruction_id": "i030",
+    "source_key": "train_pick_carry_place_zh_t0/init13/noise0",
+    "task_id": 0,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t00_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0307",
+    "instruction_id": "i030",
+    "source_key": "train_pick_carry_place_zh_t0/init13/noise1",
+    "task_id": 0,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t00_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0308",
+    "instruction_id": "i030",
+    "source_key": "train_pick_carry_place_zh_t0/init14/noise0",
+    "task_id": 0,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t00_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0309",
+    "instruction_id": "i030",
+    "source_key": "train_pick_carry_place_zh_t0/init14/noise1",
+    "task_id": 0,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t00_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0310",
+    "instruction_id": "i031",
+    "source_key": "train_pick_carry_place_zh_t1/init10/noise0",
+    "task_id": 1,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t01_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0311",
+    "instruction_id": "i031",
+    "source_key": "train_pick_carry_place_zh_t1/init10/noise1",
+    "task_id": 1,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t01_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0312",
+    "instruction_id": "i031",
+    "source_key": "train_pick_carry_place_zh_t1/init11/noise0",
+    "task_id": 1,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t01_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0313",
+    "instruction_id": "i031",
+    "source_key": "train_pick_carry_place_zh_t1/init11/noise1",
+    "task_id": 1,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t01_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0314",
+    "instruction_id": "i031",
+    "source_key": "train_pick_carry_place_zh_t1/init12/noise0",
+    "task_id": 1,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t01_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0315",
+    "instruction_id": "i031",
+    "source_key": "train_pick_carry_place_zh_t1/init12/noise1",
+    "task_id": 1,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t01_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0316",
+    "instruction_id": "i031",
+    "source_key": "train_pick_carry_place_zh_t1/init13/noise0",
+    "task_id": 1,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t01_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0317",
+    "instruction_id": "i031",
+    "source_key": "train_pick_carry_place_zh_t1/init13/noise1",
+    "task_id": 1,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t01_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0318",
+    "instruction_id": "i031",
+    "source_key": "train_pick_carry_place_zh_t1/init14/noise0",
+    "task_id": 1,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t01_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0319",
+    "instruction_id": "i031",
+    "source_key": "train_pick_carry_place_zh_t1/init14/noise1",
+    "task_id": 1,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t01_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0320",
+    "instruction_id": "i032",
+    "source_key": "train_pick_carry_place_zh_t2/init10/noise0",
+    "task_id": 2,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t02_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0321",
+    "instruction_id": "i032",
+    "source_key": "train_pick_carry_place_zh_t2/init10/noise1",
+    "task_id": 2,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t02_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0322",
+    "instruction_id": "i032",
+    "source_key": "train_pick_carry_place_zh_t2/init11/noise0",
+    "task_id": 2,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t02_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0323",
+    "instruction_id": "i032",
+    "source_key": "train_pick_carry_place_zh_t2/init11/noise1",
+    "task_id": 2,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t02_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0324",
+    "instruction_id": "i032",
+    "source_key": "train_pick_carry_place_zh_t2/init12/noise0",
+    "task_id": 2,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t02_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0325",
+    "instruction_id": "i032",
+    "source_key": "train_pick_carry_place_zh_t2/init12/noise1",
+    "task_id": 2,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t02_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0326",
+    "instruction_id": "i032",
+    "source_key": "train_pick_carry_place_zh_t2/init13/noise0",
+    "task_id": 2,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t02_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0327",
+    "instruction_id": "i032",
+    "source_key": "train_pick_carry_place_zh_t2/init13/noise1",
+    "task_id": 2,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t02_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0328",
+    "instruction_id": "i032",
+    "source_key": "train_pick_carry_place_zh_t2/init14/noise0",
+    "task_id": 2,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t02_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0329",
+    "instruction_id": "i032",
+    "source_key": "train_pick_carry_place_zh_t2/init14/noise1",
+    "task_id": 2,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t02_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0330",
+    "instruction_id": "i033",
+    "source_key": "train_polite_transfer_en_t0/init10/noise0",
+    "task_id": 0,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t00_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0331",
+    "instruction_id": "i033",
+    "source_key": "train_polite_transfer_en_t0/init10/noise1",
+    "task_id": 0,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t00_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0332",
+    "instruction_id": "i033",
+    "source_key": "train_polite_transfer_en_t0/init11/noise0",
+    "task_id": 0,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t00_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0333",
+    "instruction_id": "i033",
+    "source_key": "train_polite_transfer_en_t0/init11/noise1",
+    "task_id": 0,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t00_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0334",
+    "instruction_id": "i033",
+    "source_key": "train_polite_transfer_en_t0/init12/noise0",
+    "task_id": 0,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t00_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0335",
+    "instruction_id": "i033",
+    "source_key": "train_polite_transfer_en_t0/init12/noise1",
+    "task_id": 0,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t00_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0336",
+    "instruction_id": "i033",
+    "source_key": "train_polite_transfer_en_t0/init13/noise0",
+    "task_id": 0,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t00_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0337",
+    "instruction_id": "i033",
+    "source_key": "train_polite_transfer_en_t0/init13/noise1",
+    "task_id": 0,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t00_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0338",
+    "instruction_id": "i033",
+    "source_key": "train_polite_transfer_en_t0/init14/noise0",
+    "task_id": 0,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t00_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0339",
+    "instruction_id": "i033",
+    "source_key": "train_polite_transfer_en_t0/init14/noise1",
+    "task_id": 0,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t00_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0340",
+    "instruction_id": "i034",
+    "source_key": "train_polite_transfer_en_t1/init10/noise0",
+    "task_id": 1,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t01_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0341",
+    "instruction_id": "i034",
+    "source_key": "train_polite_transfer_en_t1/init10/noise1",
+    "task_id": 1,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t01_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0342",
+    "instruction_id": "i034",
+    "source_key": "train_polite_transfer_en_t1/init11/noise0",
+    "task_id": 1,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t01_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0343",
+    "instruction_id": "i034",
+    "source_key": "train_polite_transfer_en_t1/init11/noise1",
+    "task_id": 1,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t01_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0344",
+    "instruction_id": "i034",
+    "source_key": "train_polite_transfer_en_t1/init12/noise0",
+    "task_id": 1,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t01_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0345",
+    "instruction_id": "i034",
+    "source_key": "train_polite_transfer_en_t1/init12/noise1",
+    "task_id": 1,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t01_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0346",
+    "instruction_id": "i034",
+    "source_key": "train_polite_transfer_en_t1/init13/noise0",
+    "task_id": 1,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t01_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0347",
+    "instruction_id": "i034",
+    "source_key": "train_polite_transfer_en_t1/init13/noise1",
+    "task_id": 1,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t01_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0348",
+    "instruction_id": "i034",
+    "source_key": "train_polite_transfer_en_t1/init14/noise0",
+    "task_id": 1,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t01_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0349",
+    "instruction_id": "i034",
+    "source_key": "train_polite_transfer_en_t1/init14/noise1",
+    "task_id": 1,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t01_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0350",
+    "instruction_id": "i035",
+    "source_key": "train_polite_transfer_en_t2/init10/noise0",
+    "task_id": 2,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t02_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0351",
+    "instruction_id": "i035",
+    "source_key": "train_polite_transfer_en_t2/init10/noise1",
+    "task_id": 2,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t02_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0352",
+    "instruction_id": "i035",
+    "source_key": "train_polite_transfer_en_t2/init11/noise0",
+    "task_id": 2,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t02_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0353",
+    "instruction_id": "i035",
+    "source_key": "train_polite_transfer_en_t2/init11/noise1",
+    "task_id": 2,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t02_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0354",
+    "instruction_id": "i035",
+    "source_key": "train_polite_transfer_en_t2/init12/noise0",
+    "task_id": 2,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t02_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0355",
+    "instruction_id": "i035",
+    "source_key": "train_polite_transfer_en_t2/init12/noise1",
+    "task_id": 2,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t02_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0356",
+    "instruction_id": "i035",
+    "source_key": "train_polite_transfer_en_t2/init13/noise0",
+    "task_id": 2,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t02_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0357",
+    "instruction_id": "i035",
+    "source_key": "train_polite_transfer_en_t2/init13/noise1",
+    "task_id": 2,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t02_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0358",
+    "instruction_id": "i035",
+    "source_key": "train_polite_transfer_en_t2/init14/noise0",
+    "task_id": 2,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t02_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0359",
+    "instruction_id": "i035",
+    "source_key": "train_polite_transfer_en_t2/init14/noise1",
+    "task_id": 2,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t02_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0360",
+    "instruction_id": "i036",
+    "source_key": "train_polite_transfer_zh_t0/init10/noise0",
+    "task_id": 0,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t00_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0361",
+    "instruction_id": "i036",
+    "source_key": "train_polite_transfer_zh_t0/init10/noise1",
+    "task_id": 0,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t00_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0362",
+    "instruction_id": "i036",
+    "source_key": "train_polite_transfer_zh_t0/init11/noise0",
+    "task_id": 0,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t00_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0363",
+    "instruction_id": "i036",
+    "source_key": "train_polite_transfer_zh_t0/init11/noise1",
+    "task_id": 0,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t00_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0364",
+    "instruction_id": "i036",
+    "source_key": "train_polite_transfer_zh_t0/init12/noise0",
+    "task_id": 0,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t00_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0365",
+    "instruction_id": "i036",
+    "source_key": "train_polite_transfer_zh_t0/init12/noise1",
+    "task_id": 0,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t00_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0366",
+    "instruction_id": "i036",
+    "source_key": "train_polite_transfer_zh_t0/init13/noise0",
+    "task_id": 0,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t00_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0367",
+    "instruction_id": "i036",
+    "source_key": "train_polite_transfer_zh_t0/init13/noise1",
+    "task_id": 0,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t00_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0368",
+    "instruction_id": "i036",
+    "source_key": "train_polite_transfer_zh_t0/init14/noise0",
+    "task_id": 0,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t00_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0369",
+    "instruction_id": "i036",
+    "source_key": "train_polite_transfer_zh_t0/init14/noise1",
+    "task_id": 0,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t00_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0370",
+    "instruction_id": "i037",
+    "source_key": "train_polite_transfer_zh_t1/init10/noise0",
+    "task_id": 1,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t01_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0371",
+    "instruction_id": "i037",
+    "source_key": "train_polite_transfer_zh_t1/init10/noise1",
+    "task_id": 1,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t01_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0372",
+    "instruction_id": "i037",
+    "source_key": "train_polite_transfer_zh_t1/init11/noise0",
+    "task_id": 1,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t01_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0373",
+    "instruction_id": "i037",
+    "source_key": "train_polite_transfer_zh_t1/init11/noise1",
+    "task_id": 1,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t01_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0374",
+    "instruction_id": "i037",
+    "source_key": "train_polite_transfer_zh_t1/init12/noise0",
+    "task_id": 1,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t01_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0375",
+    "instruction_id": "i037",
+    "source_key": "train_polite_transfer_zh_t1/init12/noise1",
+    "task_id": 1,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t01_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0376",
+    "instruction_id": "i037",
+    "source_key": "train_polite_transfer_zh_t1/init13/noise0",
+    "task_id": 1,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t01_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0377",
+    "instruction_id": "i037",
+    "source_key": "train_polite_transfer_zh_t1/init13/noise1",
+    "task_id": 1,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t01_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0378",
+    "instruction_id": "i037",
+    "source_key": "train_polite_transfer_zh_t1/init14/noise0",
+    "task_id": 1,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t01_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0379",
+    "instruction_id": "i037",
+    "source_key": "train_polite_transfer_zh_t1/init14/noise1",
+    "task_id": 1,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t01_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0380",
+    "instruction_id": "i038",
+    "source_key": "train_polite_transfer_zh_t2/init10/noise0",
+    "task_id": 2,
+    "initialization_index": 10,
+    "noise_id": 0,
+    "cluster_id": "t02_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0381",
+    "instruction_id": "i038",
+    "source_key": "train_polite_transfer_zh_t2/init10/noise1",
+    "task_id": 2,
+    "initialization_index": 10,
+    "noise_id": 1,
+    "cluster_id": "t02_i00",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0382",
+    "instruction_id": "i038",
+    "source_key": "train_polite_transfer_zh_t2/init11/noise0",
+    "task_id": 2,
+    "initialization_index": 11,
+    "noise_id": 0,
+    "cluster_id": "t02_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0383",
+    "instruction_id": "i038",
+    "source_key": "train_polite_transfer_zh_t2/init11/noise1",
+    "task_id": 2,
+    "initialization_index": 11,
+    "noise_id": 1,
+    "cluster_id": "t02_i01",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0384",
+    "instruction_id": "i038",
+    "source_key": "train_polite_transfer_zh_t2/init12/noise0",
+    "task_id": 2,
+    "initialization_index": 12,
+    "noise_id": 0,
+    "cluster_id": "t02_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0385",
+    "instruction_id": "i038",
+    "source_key": "train_polite_transfer_zh_t2/init12/noise1",
+    "task_id": 2,
+    "initialization_index": 12,
+    "noise_id": 1,
+    "cluster_id": "t02_i02",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0386",
+    "instruction_id": "i038",
+    "source_key": "train_polite_transfer_zh_t2/init13/noise0",
+    "task_id": 2,
+    "initialization_index": 13,
+    "noise_id": 0,
+    "cluster_id": "t02_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0387",
+    "instruction_id": "i038",
+    "source_key": "train_polite_transfer_zh_t2/init13/noise1",
+    "task_id": 2,
+    "initialization_index": 13,
+    "noise_id": 1,
+    "cluster_id": "t02_i03",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0388",
+    "instruction_id": "i038",
+    "source_key": "train_polite_transfer_zh_t2/init14/noise0",
+    "task_id": 2,
+    "initialization_index": 14,
+    "noise_id": 0,
+    "cluster_id": "t02_i04",
+    "historical_batch": "full"
+  },
+  {
+    "condition_id": "c0389",
+    "instruction_id": "i038",
+    "source_key": "train_polite_transfer_zh_t2/init14/noise1",
+    "task_id": 2,
+    "initialization_index": 14,
+    "noise_id": 1,
+    "cluster_id": "t02_i04",
+    "historical_batch": "full"
+  }
+]

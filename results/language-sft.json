@@ -1,0 +1,543 @@
+{
+  "schema_version": 1,
+  "stage": "language-sft",
+  "title": "Staged bilingual judgment, same-language rewriting, then Chinese-to-English SFT",
+  "status": "historical_evidence_packaged_no_new_model_execution",
+  "evidence_type": "Verified compact summary and fingerprints of completed original evidence; no weights or token dumps.",
+  "metrics": {
+    "decision_correct": 84,
+    "decision_denominator": 84,
+    "baseline_zh_rewrite_correct": 0,
+    "selected_zh_rewrite_correct": 21,
+    "zh_rewrite_denominator": 24,
+    "selected_en_rewrite_correct": 21,
+    "en_rewrite_denominator": 24,
+    "selected_pipeline_rewrite_correct": 42,
+    "rewrite_denominator": 48,
+    "selected_epoch": 9,
+    "canonical_flow_ratio": 1.0169767866025428
+  },
+  "lineage": [
+    {
+      "stage": "P0",
+      "input": "official pretrained SmolVLA",
+      "selected_node": "official checkpoint",
+      "source_ids": [
+        "p0_loader"
+      ]
+    },
+    {
+      "stage": "A",
+      "input": "P0 plus fresh LoRA",
+      "selected_node": "decision epoch 10",
+      "adapter_sha256": "07821c5b6d3fff3dd4baca6b053aad107682fbbe8f843a9953b8794b96370e12",
+      "source_ids": [
+        "a_selection"
+      ]
+    },
+    {
+      "stage": "B",
+      "input": "A10",
+      "selected_node": "same-language rewrite epoch 15",
+      "adapter_sha256": "574633963b882f8fac35cdee77448565e7eb6529c44a907bd4b574a0cfa5b66d",
+      "source_ids": [
+        "b_selection"
+      ]
+    },
+    {
+      "stage": "C",
+      "input": "B15",
+      "selected_node": "action expert step 6000",
+      "adapter_sha256": "74ad3f69843a7d79b1a7eb1505e00ae7b004e2d5c086408f9660585e5149191d",
+      "source_ids": [
+        "c_summary"
+      ]
+    },
+    {
+      "stage": "E",
+      "input": "C6000 complete checkpoint",
+      "selected_node": "Chinese-to-English language epoch 9",
+      "adapter_sha256": "eae6ec3bfbb13d8bfc614486bcb4a8bbb4af22f40441995d423e5d4dabfd3267",
+      "source_ids": [
+        "e_selection"
+      ]
+    }
+  ],
+  "datasets": {
+    "judgment": {
+      "train_rows": 171,
+      "train_en": 87,
+      "train_zh": 84,
+      "train_execute": 99,
+      "train_refuse": 72,
+      "development_rows": 84,
+      "development_en": 42,
+      "development_zh": 42,
+      "development_execute": 48,
+      "development_refuse": 36,
+      "source_ids": [
+        "a_train",
+        "a_dev"
+      ]
+    },
+    "same_language_and_translation": {
+      "train_judgment_rows": 171,
+      "train_rewrite_rows": 99,
+      "train_rewrite_en": 51,
+      "train_rewrite_zh": 48,
+      "train_total_task_rows": 270,
+      "train_distinct_original_input_strings": 219,
+      "development_judgment_rows": 84,
+      "development_positive_rewrite_rows": 48,
+      "development_rewrite_en": 24,
+      "development_rewrite_zh": 24,
+      "development_total_task_rows": 132,
+      "development_distinct_original_input_strings": 84,
+      "source_ids": [
+        "b_train",
+        "b_dev",
+        "e_train",
+        "e_dev"
+      ]
+    },
+    "change_B_to_E": {
+      "original_ids_text_order_and_splits_identical": true,
+      "changed_train_targets": 48,
+      "changed_development_targets": 24,
+      "only_Chinese_rewrite_targets_changed_to_English": true,
+      "English_targets_and_judgment_labels_unchanged": true,
+      "exact_train_development_original_overlap": 0,
+      "source_ids": [
+        "b_train",
+        "b_dev",
+        "e_train",
+        "e_dev"
+      ]
+    }
+  },
+  "model": {
+    "model_repo": "lerobot/smolvla_libero",
+    "model_revision": "31d453f7edd78c839a8bbc39744a292686daf0de",
+    "vlm_repo": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+    "vlm_revision": "7b375e1b73b11138ff12fe22c8f2822d8fe03467",
+    "tokenizer_size": 49280,
+    "tokenizer_or_embedding_replaced": false,
+    "shared_action_language_layers": 16,
+    "auxiliary_text_decoder_layers": 32,
+    "frozen_auxiliary_tail_layers": 16,
+    "lora_rank": 32,
+    "lora_alpha": 16,
+    "lora_dropout": 0.0,
+    "trainable_language_lora_tensors": 62,
+    "frozen_action_expert_lora_tensors": 64,
+    "saved_complete_adapter_tensors": 126,
+    "source_ids": [
+      "p0_loader",
+      "shared_bridge",
+      "e_protocol"
+    ]
+  },
+  "training": {
+    "common": {
+      "seed": 20261018,
+      "micro_batch": 1,
+      "accumulation": 4,
+      "optimizer": "AdamW",
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.0,
+      "clip_norm": 1.0,
+      "max_context_tokens": 768,
+      "supervised_positions": "Reply tokens plus EOS; prompt and padding labels -100.",
+      "fresh_optimizer_per_stage": true,
+      "temporary_engineering_update_inherited": false,
+      "source_ids": [
+        "a_protocol",
+        "b_protocol",
+        "e_protocol"
+      ]
+    },
+    "A": {
+      "task": "decision only",
+      "learning_rate": 0.0001,
+      "exposures_per_epoch": 171,
+      "updates_per_epoch": 43,
+      "min_epochs": 10,
+      "max_epochs": 50,
+      "patience": 5,
+      "min_delta": 0.001,
+      "early_stop_metric": "Mean answer-plus-EOS CE over all 84 development cases.",
+      "stopped_epoch": 14,
+      "selected_epoch": 10,
+      "formal_consumed_updates": 602,
+      "formal_consumed_exposures": 2394,
+      "selected_checkpoint_updates": 430,
+      "selected_checkpoint_exposures": 1710,
+      "source_ids": [
+        "a_protocol",
+        "a_summary",
+        "a_selection"
+      ]
+    },
+    "B": {
+      "task": "same-language rewrite plus judgment replay",
+      "learning_rate": 3e-05,
+      "judgment_exposures_per_epoch": 171,
+      "rewrite_exposures_per_epoch": 171,
+      "total_exposures_per_epoch": 342,
+      "updates_per_epoch": 86,
+      "min_epochs": 10,
+      "max_epochs": 50,
+      "patience": 5,
+      "min_delta": 0.001,
+      "early_stop_metric": "Half judgment development mean CE plus half positive rewrite development mean CE.",
+      "stopped_epoch": 15,
+      "lowest_CE_epoch": 10,
+      "selected_epoch": 15,
+      "formal_consumed_updates": 1290,
+      "formal_consumed_exposures": 5130,
+      "source_ids": [
+        "b_protocol",
+        "b_selection",
+        "b_done"
+      ]
+    },
+    "E": {
+      "task": "standard-English rewriting plus judgment replay after action training",
+      "learning_rate": 3e-05,
+      "judgment_exposures_per_epoch": 171,
+      "rewrite_exposures_per_epoch": 171,
+      "total_exposures_per_epoch": 342,
+      "updates_per_epoch": 86,
+      "min_epochs": 5,
+      "max_epochs": 20,
+      "patience": 3,
+      "min_delta": 0.001,
+      "early_stop_metric": "Half judgment development mean CE plus half positive rewrite development mean CE.",
+      "stopped_epoch": 12,
+      "selected_epoch": 9,
+      "formal_consumed_updates": 1032,
+      "formal_consumed_exposures": 4104,
+      "selected_checkpoint_updates": 774,
+      "selected_checkpoint_exposures": 3078,
+      "frozen_expert_unchanged": true,
+      "source_ids": [
+        "e_protocol",
+        "e_done",
+        "e_cpu"
+      ]
+    }
+  },
+  "prompts": {
+    "system_language": "Chinese throughout this historical mainline",
+    "decision_user_prompt_language": "Chinese throughout A/B/E",
+    "B_rewrite_user_prompt_language": "Chinese; preserve the original instruction language",
+    "E_rewrite_user_prompt_language": "English; request a standard-English command for either input language",
+    "baseline_translation_probe_uses_same_English_rewrite_prompt_as_E": true,
+    "chat_template": "Original model chat template; unchanged vocabulary and special tokens",
+    "note": "The English rewrite user prompt does not mean the system prompt or decision prompt was also English."
+  },
+  "evaluation": {
+    "decoding": "Greedy independent checkpoint audit",
+    "decision_max_new_tokens": 8,
+    "rewrite_max_new_tokens": 128,
+    "missing_EOS": "Model failure without regeneration.",
+    "pipeline": "Actual EXECUTE triggers the rewrite used by the pipeline. An extra rewrite after a false refusal is oracle-only.",
+    "negative_examples": "Text-only; zero action/environment calls, including false execution predictions.",
+    "semantic_review": "Assistant read actual outputs; accepts meaning-preserving synonyms; not exact target matching and not independent human annotation.",
+    "E_candidate_epochs": [
+      0,
+      5,
+      9,
+      10,
+      12
+    ],
+    "E_eligibility": "84/84 correct decisions and 84/84 valid formats; action guard; EN strict >=21/24, ZH strict >0/24 and total strict >21/48.",
+    "E_ranking": "Highest actual-pipeline strict preservation, lower rewrite CE, then earlier epoch.",
+    "selected_action_guard": {
+      "passed": true,
+      "canonical_macro": 0.04165270451145867,
+      "parent_canonical_macro": 0.0409573798145478,
+      "canonical_macro_ratio": 1.0169767866025428,
+      "macro_ratio_limit": 1.05,
+      "per_task_ratio_limit": 1.1,
+      "per_task_ratios": {
+        "task0_canonical": 1.007871565340109,
+        "task2_canonical": 1.0271211721447373,
+        "task1_canonical": 1.0160642531929949
+      },
+      "source_ids": [
+        "e_guard",
+        "e_protocol"
+      ]
+    },
+    "B15_same_language_result": {
+      "decision_correct": 84,
+      "format_valid": 84,
+      "en_strict": 24,
+      "zh_strict": 20,
+      "rewrite_denominator": 48,
+      "total_strict": 44
+    },
+    "E9_translation_result": {
+      "decision_correct": 84,
+      "format_valid": 84,
+      "en_strict": 21,
+      "zh_strict": 21,
+      "rewrite_denominator": 48,
+      "total_strict": 42
+    }
+  },
+  "claims": [
+    {
+      "id": "decision_retained",
+      "value": 84,
+      "unit": "correct decisions",
+      "denominator": 84,
+      "split": "E-stage development",
+      "source_ids": [
+        "e_selection",
+        "e_cpu"
+      ],
+      "note": "Format is separately 84/84. This is not an unseen-language accuracy estimate."
+    },
+    {
+      "id": "translation_probe_chinese",
+      "value": 0,
+      "unit": "strict-preserving actual-pipeline rewrites",
+      "denominator": 24,
+      "split": "Chinese positive development before E updates",
+      "source_ids": [
+        "probe_review",
+        "probe_cpu"
+      ],
+      "note": "Baseline is C6000 with the English rewrite prompt, not bare P0 or B15 same-language rewriting."
+    },
+    {
+      "id": "translation_selected_chinese",
+      "value": 21,
+      "unit": "strict-preserving actual-pipeline rewrites",
+      "denominator": 24,
+      "split": "Chinese positive development at E9",
+      "source_ids": [
+        "e_selection",
+        "e_cpu"
+      ],
+      "note": "Same 24 Chinese inputs; three destination-relation failures remain."
+    },
+    {
+      "id": "translation_selected_english",
+      "value": 21,
+      "unit": "strict-preserving actual-pipeline rewrites",
+      "denominator": 24,
+      "split": "English positive development at E9",
+      "source_ids": [
+        "e_selection"
+      ],
+      "note": "No claim of 48/48 perfect rewriting."
+    },
+    {
+      "id": "translation_selected_all",
+      "value": 42,
+      "unit": "strict-preserving actual-pipeline rewrites",
+      "denominator": 48,
+      "split": "All positive development at E9",
+      "source_ids": [
+        "e_selection",
+        "e_cpu"
+      ],
+      "note": "Semantic quality and decision format are distinct metrics."
+    },
+    {
+      "id": "canonical_action_guard_ratio",
+      "value": 1.0169767866025428,
+      "unit": "ratio to C6000 canonical-English Flow macro",
+      "denominator": null,
+      "split": "Fixed offline action development",
+      "source_ids": [
+        "e_guard"
+      ],
+      "note": "Expert freezing does not guarantee unchanged action predictions when shared language layers are updated."
+    }
+  ],
+  "source_artifacts": [
+    {
+      "id": "p0_loader",
+      "file": "source-artifacts/shared/p0-loader.py",
+      "sha256": "492a5dd08c078b8f2ab3a93e54757ebcec45f0adb170ebbfafa24fa7114bdd51",
+      "availability": "provenance_only_not_bundled",
+      "description": "Original pinned P0 loader and rank/alpha/full-adapter checks; code fingerprint only."
+    },
+    {
+      "id": "shared_bridge",
+      "file": "source-artifacts/shared/smolvla-bridge.py",
+      "sha256": "d6bfdecad3262500bceb92d903451180943f02337529cdbb30a15d86f3571072",
+      "availability": "provenance_only_not_bundled",
+      "description": "Original shared-object checks and masked reply boundary checks."
+    },
+    {
+      "id": "a_protocol",
+      "file": "source-artifacts/language/decision/protocol.json",
+      "sha256": "f5fd6503518c227f5f2df26f597eb086b06bb819b64a5889e87d7d4b83ad2fe6",
+      "availability": "provenance_only_not_bundled",
+      "description": "Frozen decision-only SFT settings."
+    },
+    {
+      "id": "a_selection",
+      "file": "source-artifacts/language/decision/selection.json",
+      "sha256": "df07f4aa30cf84f2acc1691e83ffd01d0e4202806733ac21165493f19f823113",
+      "availability": "provenance_only_not_bundled",
+      "description": "A10 selected behavior and exact 84-case denominator."
+    },
+    {
+      "id": "a_summary",
+      "file": "source-artifacts/language/decision/final-summary.json",
+      "sha256": "b215f3108946ae122fbc8c4040755e80d524c9f2a045fa86de5f8b0b3a94590a",
+      "availability": "provenance_only_not_bundled",
+      "description": "A14 stopped run budget, distinct from inherited A10 state."
+    },
+    {
+      "id": "a_train",
+      "file": "source-artifacts/language/decision/train.json",
+      "sha256": "486272b0f368e4fa5261eb3c06122c84555d0666883faa56aa5170681ba2256e",
+      "availability": "provenance_only_not_bundled",
+      "description": "Self-authored historical text set fingerprint; contents not bundled."
+    },
+    {
+      "id": "a_dev",
+      "file": "source-artifacts/language/decision/development.json",
+      "sha256": "e65dce308a9f1664f0e4664642ff98981ea95e483ecd70fdf322b3d8745f6182",
+      "availability": "provenance_only_not_bundled",
+      "description": "Historical development text-set fingerprint; contents not bundled."
+    },
+    {
+      "id": "a_final",
+      "file": "source-artifacts/language/decision/final-verification.json",
+      "sha256": "41bfd7601482bcd25aaa0e33f0233c75404ead189da5169889f1c5c0ba62df3d",
+      "availability": "provenance_only_not_bundled",
+      "description": "Completed decision-stage verification."
+    },
+    {
+      "id": "b_protocol",
+      "file": "source-artifacts/language/same-language/protocol.json",
+      "sha256": "5d6e144e4347eec2e73cef607d0217e1f06b9ae5b64cf059f2035bc730c292b1",
+      "availability": "provenance_only_not_bundled",
+      "description": "Frozen staged same-language rewrite and judgment replay settings."
+    },
+    {
+      "id": "b_selection",
+      "file": "source-artifacts/language/same-language/selection.json",
+      "sha256": "8d95319e38d2c1536d5b841ac031fa9e0e8dcbfa5d8a17d182f8ae871e93a3d8",
+      "availability": "provenance_only_not_bundled",
+      "description": "B15 selected: 44/48 original strict-preservation score, not E9 translation result."
+    },
+    {
+      "id": "b_train",
+      "file": "source-artifacts/language/same-language/train.json",
+      "sha256": "c057929ba37c9ce653f08bfd4ef1ebf830f18ba56daf470cb145d3663d3fbfd2",
+      "availability": "provenance_only_not_bundled",
+      "description": "270 historical task rows over 219 distinct original input strings; no text release."
+    },
+    {
+      "id": "b_dev",
+      "file": "source-artifacts/language/same-language/development.json",
+      "sha256": "244eeb2476f91e63f1ac27640f833e10fa3b9d406abcf60c31a3ea757d8db6d4",
+      "availability": "provenance_only_not_bundled",
+      "description": "132 development task rows over 84 distinct original inputs; no text release."
+    },
+    {
+      "id": "b_done",
+      "file": "source-artifacts/language/same-language/execution-complete.json",
+      "sha256": "2c5714632f9f3cd4ec279b485baa3f04c815dde4679374be0ccd2a1426044dc9",
+      "availability": "provenance_only_not_bundled",
+      "description": "B15 stopped training and budget."
+    },
+    {
+      "id": "c_summary",
+      "file": "source-artifacts/action/final-summary.json",
+      "sha256": "7383c23572aa7ebac6d1093f6adc656b7339994d3bffe59f01852e9f5e6ee7c9",
+      "availability": "provenance_only_not_bundled",
+      "description": "C6000 complete model lineage and independently audited action curve."
+    },
+    {
+      "id": "probe_review",
+      "file": "source-artifacts/language/translation-probe/assistant-semantic-review.json",
+      "sha256": "df8195b8c191b323d143b95c62875024124ced497fda4486a58564230681f8bd",
+      "availability": "provenance_only_not_bundled",
+      "description": "Actual English-prompt translation probe before E SFT; assistant review, not independent human annotation."
+    },
+    {
+      "id": "probe_cpu",
+      "file": "source-artifacts/language/translation-probe/cpu-verification.json",
+      "sha256": "ef7cb278cdb85e8c7ab7136c6fcc9ab23004a28d252affdcd253b0ba3ead83f3",
+      "availability": "provenance_only_not_bundled",
+      "description": "Original prompt/token/EOS audit marker; no token dump is released."
+    },
+    {
+      "id": "e_protocol",
+      "file": "source-artifacts/language/translation/protocol.json",
+      "sha256": "46a435a4ac0abdebea5652fb63b737a17662a0ad0c774aab88a2a77d37a66729",
+      "availability": "provenance_only_not_bundled",
+      "description": "E-stage source, sampling, original action guard and selection rules."
+    },
+    {
+      "id": "e_selection",
+      "file": "source-artifacts/language/translation/selection.json",
+      "sha256": "502d62ab04811e853b99465003de2ef1a007569cc70e7e23bdcb700c42f599e6",
+      "availability": "provenance_only_not_bundled",
+      "description": "All five evaluated candidate results and fixed E9 selection."
+    },
+    {
+      "id": "e_train",
+      "file": "source-artifacts/language/translation/train.json",
+      "sha256": "bf80c3c7f8a837443c9cec1dd09d094e88274063039e851893a9c06932926552",
+      "availability": "provenance_only_not_bundled",
+      "description": "Same original input identities as B; 48 Chinese training rewrite targets changed to English."
+    },
+    {
+      "id": "e_dev",
+      "file": "source-artifacts/language/translation/development.json",
+      "sha256": "2930ee998d46c5640f7277dd661ea5e1b0b56296f93b8286d74fb43beb5b36d6",
+      "availability": "provenance_only_not_bundled",
+      "description": "Same development inputs as B; 24 Chinese rewrite targets changed to English."
+    },
+    {
+      "id": "e_done",
+      "file": "source-artifacts/language/translation/execution-complete.json",
+      "sha256": "324e3d83791fc17ff9d31aa4753a138af35e6e7ee26a7fcb3d24817b43c92049",
+      "availability": "provenance_only_not_bundled",
+      "description": "E12 early-stopped budget, not inherited E9 budget."
+    },
+    {
+      "id": "e_guard",
+      "file": "source-artifacts/language/translation/e9-action-guard.json",
+      "sha256": "66def75d20094e53acab755cd74fb0096cc0893d2d6a87b4e3870ac5cbf30f35",
+      "availability": "provenance_only_not_bundled",
+      "description": "Canonical-English macro/per-task Flow guard against C6000."
+    },
+    {
+      "id": "e_cpu",
+      "file": "source-artifacts/language/translation/cpu-verification.json",
+      "sha256": "e0b641690b6a7e4f5abe44db5635a30ac7318409f45ef335f2f9aa9530d673a3",
+      "availability": "provenance_only_not_bundled",
+      "description": "Independent CPU historical audit of training, selection, frozen expert and actual output evidence."
+    }
+  ],
+  "provenance_policy": "source_artifacts.file values are project-relative descriptive aliases for original private study artifacts. They are not claims that those original files are shipped. SHA values fingerprint actual original files; the public summary cannot independently re-decode unavailable token dumps.",
+  "assumptions": [
+    "Counts are task records, not all distinct instructions: 270 training rows cover 219 original input strings.",
+    "Reply masking follows the recorded original chat-template boundary, including EOS.",
+    "All stated scores use the historical selected nodes and original strict-preservation rubric."
+  ],
+  "limitations": [
+    "These small development banks were used for early stopping and selection; they are not blind generalization tests.",
+    "Input strings are exactly train/dev-disjoint, but objects, semantic families and many answer forms are shared.",
+    "Semantic review was by the assistant, not independent human annotators.",
+    "The E9 guard allows bounded offline drift and does not establish unchanged robot behavior.",
+    "Model weights, full historical language data and raw prompt/output tokens are intentionally absent. Full GPU replay requires separately obtained upstream dependencies and original approved inputs.",
+    "No new model training, generation or environment evaluation was run to package this public evidence."
+  ]
+}

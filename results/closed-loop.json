@@ -1,0 +1,725 @@
+{
+  "schema_version": 1,
+  "title": "Same-checkpoint closed-loop and action-text interface study",
+  "evidence_type": "Portable aggregate and deidentified per-condition export of completed historical audits; no new model or environment execution",
+  "checkpoint": {
+    "alias": "E9",
+    "adapter_sha256": "eae6ec3bfbb13d8bfc614486bcb4a8bbb4af22f40441995d423e5d4dabfd3267",
+    "same_for_all_four_paths": true,
+    "weights_included": false
+  },
+  "metric_definition": "Original LIBERO task-goal success; one Boolean result per instruction, task, initialization and noise condition. It does not certify every linguistic constraint.",
+  "metrics": {
+    "raw_success": {
+      "count": 273,
+      "total": 390,
+      "rate": 0.7
+    },
+    "gold_en_success": {
+      "count": 373,
+      "total": 390,
+      "rate": 0.9564102564102565
+    },
+    "pipeline_success": {
+      "count": 355,
+      "total": 390,
+      "rate": 0.9102564102564102
+    },
+    "trim_success": {
+      "count": 376,
+      "total": 390,
+      "rate": 0.9641025641025641
+    }
+  },
+  "path_definitions": {
+    "raw_success": "Original instruction enters the action model directly.",
+    "gold_en_success": "Frozen standard-English reference enters the same action model; oracle, not actual translation.",
+    "pipeline_success": "Actual decision then actual English rewrite; generated text enters the action model unchanged.",
+    "trim_success": "Same actual pipeline, with only outer ASCII space/tab/CR/LF removed at the action boundary; original generated records retained."
+  },
+  "comparisons": {
+    "trim_vs_pipeline": {
+      "reference": 355,
+      "candidate": 376,
+      "improved": 23,
+      "regressed": 2,
+      "difference_pp": 5.384615384615385,
+      "cluster_ci95_pp": [
+        -1.0256410256410255,
+        17.179487179487175
+      ],
+      "clusters": 15,
+      "bootstrap_iterations": 10000,
+      "bootstrap_seed": 20261101
+    },
+    "trim_vs_gold_en": {
+      "reference": 373,
+      "candidate": 376,
+      "improved": 7,
+      "regressed": 4,
+      "difference_pp": 0.7692307692307693,
+      "cluster_ci95_pp": [
+        -1.5384615384615385,
+        3.3333333333333335
+      ],
+      "clusters": 15,
+      "bootstrap_iterations": 10000,
+      "bootstrap_seed": 20261101
+    },
+    "trim_vs_raw": {
+      "reference": 273,
+      "candidate": 376,
+      "improved": 114,
+      "regressed": 11,
+      "difference_pp": 26.410256410256412,
+      "cluster_ci95_pp": [
+        14.871794871794872,
+        38.205128205128204
+      ],
+      "clusters": 15,
+      "bootstrap_iterations": 10000,
+      "bootstrap_seed": 20261101
+    }
+  },
+  "categories": [
+    {
+      "category": "official",
+      "conditions": 30,
+      "raw_success": 30,
+      "gold_en_success": 29,
+      "pipeline_success": 27,
+      "trim_success": 29
+    },
+    {
+      "category": "seen_en",
+      "conditions": 120,
+      "raw_success": 104,
+      "gold_en_success": 116,
+      "pipeline_success": 109,
+      "trim_success": 116
+    },
+    {
+      "category": "seen_zh",
+      "conditions": 120,
+      "raw_success": 77,
+      "gold_en_success": 116,
+      "pipeline_success": 108,
+      "trim_success": 116
+    },
+    {
+      "category": "unseen_en",
+      "conditions": 60,
+      "raw_success": 25,
+      "gold_en_success": 56,
+      "pipeline_success": 57,
+      "trim_success": 57
+    },
+    {
+      "category": "unseen_zh",
+      "conditions": 60,
+      "raw_success": 37,
+      "gold_en_success": 56,
+      "pipeline_success": 54,
+      "trim_success": 58
+    }
+  ],
+  "bank": {
+    "conditions": 390,
+    "unique_instructions": 39,
+    "tasks": 3,
+    "initializations_per_task": 5,
+    "noise_variants": 2,
+    "task_init_clusters": 15,
+    "category_counts": {
+      "official": 30,
+      "seen_en": 120,
+      "seen_zh": 120,
+      "unseen_en": 60,
+      "unseen_zh": 60
+    },
+    "exposure_status": "Previously used historical regression bank; unseen_en/unseen_zh are original labels, not a new blind test.",
+    "id_convention": {
+      "task_id": "t00..t02 preserve benchmark task order without source instruction names.",
+      "init_index": "0..4 preserve the five historical initialization indices in order.",
+      "instruction_id": "i000..i038 are one-to-one aliases for the 39 instruction rows; original strings are omitted.",
+      "condition_id": "c0000..c0389 identify a single paired condition, sorted by instruction alias, initialization and noise.",
+      "cluster_id": "task_id plus init_index; keep all expressions and both noises together."
+    }
+  },
+  "execution_accounting": {
+    "e9_three_path_extension": {
+      "logical_conditions_per_path": 390,
+      "paths": 3,
+      "completed_results": 1170,
+      "new_environments": 1092,
+      "strict_prior_reuse": 78,
+      "per_path": {
+        "RAW": {
+          "new": 384,
+          "reused": 6
+        },
+        "GOLD_EN": {
+          "new": 354,
+          "reused": 36
+        },
+        "PIPELINE": {
+          "new": 354,
+          "reused": 36
+        }
+      }
+    },
+    "paired_interface_diagnosis": {
+      "conditions": 8,
+      "interfaces": 2,
+      "new_environments": 16,
+      "selected_for_diagnosis_not_random": true
+    },
+    "trim_full390_extension": {
+      "completed_results": 390,
+      "new_environments": 382,
+      "strict_paired_diagnostic_reuse": 8,
+      "historical_references_read_only": 1170
+    },
+    "negative_frontend_regression": {
+      "records": 36,
+      "correct_refusals": 36,
+      "new_generation_in_interface_extensions": 0,
+      "action_calls": 0,
+      "source": "Existing same-model real text records, independently checked on CPU.",
+      "archived_source_sha256": "aa2ac2970d4e1ff3896b3cc1f283963d4890f9fbd3e5a35161cb5f887d9186c5",
+      "outcomes": [
+        {
+          "source_key": 1,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 2,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 3,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 4,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 5,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 6,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 7,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 8,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 9,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 10,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 11,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 12,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 13,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 14,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 15,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 16,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 17,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 18,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 19,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 20,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 21,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 22,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 23,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 24,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 25,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 26,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 27,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 28,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 29,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 30,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 31,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 32,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 33,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 34,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 35,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        },
+        {
+          "source_key": 36,
+          "expected": "REFUSE",
+          "decision": "REFUSE",
+          "decision_complete": true,
+          "action_calls": 0,
+          "reused": true
+        }
+      ]
+    },
+    "this_public_export": {
+      "training_updates": 0,
+      "model_calls": 0,
+      "environment_calls": 0
+    }
+  },
+  "interface_diagnosis": {
+    "original_pipeline_failures": 35,
+    "failed_task_count": 1,
+    "unique_original_instructions_among_failures": 12,
+    "unique_action_hash_groups": 5,
+    "group_condition_counts": [
+      1,
+      1,
+      11,
+      11,
+      11
+    ],
+    "interpretation": "The original 35 PIPELINE failures share five distinct action arrays; this does not mean that only five failures remain after normalization.",
+    "paired_diagnostic": {
+      "conditions": 8,
+      "interfaces": 2,
+      "new_environments_in_original_experiment": 16,
+      "selection": "Five distinct known failed trajectories plus three successful retention controls; selected diagnosis, not a random or blind sample.",
+      "original_success": 3,
+      "trim_success": 6,
+      "improved": 3,
+      "regressed": 0,
+      "identical_generated_text_pairs": 8,
+      "original_vs_historical_pipeline_token_hash_matches": 8,
+      "trim_vs_gold_en_token_hash_matches": 8,
+      "original_vs_historical_pipeline_full_action_hash_matches": 8,
+      "trim_vs_gold_en_full_action_hash_matches": 8,
+      "original_vs_historical_pipeline_full_prediction_chunk_hash_matches": 8,
+      "trim_vs_gold_en_full_prediction_chunk_hash_matches": 8
+    },
+    "portable_replay": {
+      "json": "interface-audit.json",
+      "csv": "interface-audit.csv",
+      "json_sha256": "41ce62bf964aa8f606d341da07e8dfa282b29ae8fe24d9180d3b0ac5faea04d4",
+      "csv_sha256": "d81a8e04c8e46375e22941e2040766969cc0937ee62016251e4611eac2b17604"
+    },
+    "release_scope": "The paired 8-case token/action/chunk-hash evidence and 35-case action grouping are released; ancillary archived tokenizer statistics are omitted."
+  },
+  "execution_protocol": {
+    "prediction_horizon": 50,
+    "executed_actions_per_replan": 10,
+    "flow_steps": 10,
+    "image_views": 2,
+    "view_resolution": [
+      256,
+      256
+    ],
+    "control_hz": 20,
+    "settle_steps": 10,
+    "maximum_control_steps": 280,
+    "hard_reset": true,
+    "explicit_action_cache_steps": 10,
+    "decision_max_new_tokens": 8,
+    "rewrite_max_new_tokens": 128,
+    "language_context_limit": 768,
+    "action_text_token_limit": 48,
+    "noise_policy": "CPU noise; seed=(2000,12000)[noise]+historical_initialization_index+100003*absolute_control_step; absolute control steps 0,10,20,...",
+    "pairing": "Same original instruction identity, task, initialization, noise and initial-observation SHA across all four paths.",
+    "historical_execute10_caveat": "The 10-action execution interval is this historical paired protocol, not a claim of reproducing a paper execution interval of 1.",
+    "model_image_size": 512
+  },
+  "bootstrap": {
+    "method": "Task-stratified paired task/initialization cluster bootstrap; all expressions and both noises stay inside their cluster.",
+    "clusters": 15,
+    "iterations": 10000,
+    "seed": 20261101,
+    "algorithm": "For each comparison, build a 3x5 array of cluster means of (trim-reference), task t00,t01,t02 and initialization indices 0..4. Reset NumPy default_rng(seed). For each task in order draw integers(0,5,size=(10000,5)), average sampled initialization means within task, then average the three tasks. Take quantile([0.025,0.975])*100.",
+    "public_export_recomputed_ci_matches_source": true,
+    "interval_interpretation": "Descriptive paired uncertainty for this small, reused bank; the trim-vs-pipeline interval contains zero."
+  },
+  "semantic_annotation": {
+    "trim_core_intent_preserved": 370,
+    "trim_core_and_goal": 357,
+    "conditions": 390,
+    "unique_instructions_core_preserved": 37,
+    "unique_instructions": 39,
+    "reviewer": "Assistant semantic review; not independent human annotation.",
+    "rubric_caveat": "Core-intent rubric was applied retrospectively and permits omission of whole/once in this transport setting. Original stricter all-constraint scores remain separate and are not evidence of an interface-induced semantic gain.",
+    "normalization_changes_semantic_content": false
+  },
+  "audit_status": {
+    "e9_full_completion": "passed",
+    "paired_diagnostic_final_verification": "passed",
+    "trim_full_final_verification": "passed",
+    "trim_full_stage_exits_all_zero": true,
+    "trim_verified_markers": 390,
+    "audit_scope": "Existing independent CPU checks of original markers, preserved route tokens/EOS, action input, artifact SHA, initial-state pairing, full predicted/action blocks, noise evidence, video/physical trace and frozen weights. This package contains summary evidence and hashes, not those upstream artifacts."
+  },
+  "limitations": [
+    "The historical bank was already used; it is not a blind held-out evaluation.",
+    "390 conditions share only 15 task/initialization clusters and 39 original instructions; correlated expressions and noises are not independent scenes.",
+    "GOLD_EN is a reference oracle, not an actual translator.",
+    "Task-goal success does not independently validate whole/once or every extra language constraint.",
+    "The 8-condition diagnosis was selected from known failures plus success controls.",
+    "Action and video evidence supports observed behavior, not a unique internal perception or grasping cause.",
+    "No claim of universal Chinese capability, fair end-to-end real-time speedup, or a tokenizer/training improvement follows from this interface experiment."
+  ],
+  "csv": {
+    "file": "closed-loop.csv",
+    "rows": 390,
+    "sha256": "68e0f411ec5d344ce94b7838e0c68b99f42eff40ecd616c2c2a6153ec7ffa341",
+    "boolean_encoding": "0=false, 1=true",
+    "fields": [
+      "condition_id",
+      "instruction_id",
+      "task_id",
+      "init_index",
+      "noise_id",
+      "category",
+      "cluster_id",
+      "raw_success",
+      "gold_en_success",
+      "pipeline_success",
+      "trim_success",
+      "trim_vs_pipeline",
+      "trim_core_intent_preserved",
+      "raw_execution_source",
+      "gold_en_execution_source",
+      "pipeline_execution_source",
+      "trim_execution_source",
+      "initial_state_sha256",
+      "raw_marker_sha256",
+      "gold_en_marker_sha256",
+      "pipeline_marker_sha256",
+      "trim_marker_sha256"
+    ],
+    "omitted": "Original instruction/prompt strings, private source paths, videos, physical/action arrays, model weights and upstream datasets."
+  },
+  "sources": [
+    {
+      "id": "e9_protocol",
+      "sha256": "8a8d18a879143af015b814ef8f48c490eb98dc738103f9c571fb2f5be266d06f",
+      "role": "e9 protocol",
+      "included": false
+    },
+    {
+      "id": "e9_paired_cases",
+      "sha256": "27fab5f8beb8635c7ef8836190e2d33ed56486a2159860563a51cd291041dd9a",
+      "role": "e9 paired cases",
+      "included": false
+    },
+    {
+      "id": "e9_final_summary",
+      "sha256": "eaf4851cfe2fc2832ae72d87f5878ef5b9bf0abfbb0e5760809a9040fde9c868",
+      "role": "e9 final summary",
+      "included": false
+    },
+    {
+      "id": "e9_comparison",
+      "sha256": "4c4f4dc3244fa84608f20bf13b2fcb91a1f967ba2c0869445273107e6921e5af",
+      "role": "e9 comparison",
+      "included": false
+    },
+    {
+      "id": "e9_completion",
+      "sha256": "05c94997587b71467ef6a999f6ec94ef6ac358394b7ce5e609cfa602e3afd389",
+      "role": "e9 completion",
+      "included": false
+    },
+    {
+      "id": "failure_analysis_summary",
+      "sha256": "c3b8d1958d900be578bf4885e515f1e3c28ed4e5f4703c40a7fa3ec7d4b92584",
+      "role": "failure analysis summary",
+      "included": false
+    },
+    {
+      "id": "failure_analysis_records",
+      "sha256": "8346993e9b12b3f782882a33aef0e03fb6ff5a7c522c16c36a6d4acf5c92927e",
+      "role": "failure analysis records",
+      "included": false
+    },
+    {
+      "id": "failure_analysis_verification",
+      "sha256": "b310beea48595135e782da46d6d6f5ba1563629646bb1624b73f58dabf7afc44",
+      "role": "failure analysis verification",
+      "included": false
+    },
+    {
+      "id": "paired_diagnostic_protocol",
+      "sha256": "1ec1aa215e83e8f85c8d353a648f64325042c1cbbd0bb2f4474ce22102099869",
+      "role": "paired diagnostic protocol",
+      "included": false
+    },
+    {
+      "id": "paired_diagnostic_comparison",
+      "sha256": "03969cdb0e5bb988818cf6c1bdb592503c028a5bb4d423f5c76399ca8e806e7b",
+      "role": "paired diagnostic comparison",
+      "included": false
+    },
+    {
+      "id": "paired_diagnostic_verification",
+      "sha256": "368ba137bd58d3c9b66710160d3c7c334f81fa70eaa847b1ead4e32d697e477d",
+      "role": "paired diagnostic verification",
+      "included": false
+    },
+    {
+      "id": "trim_full390_protocol",
+      "sha256": "0e1e84b2b8c4c20b817545248165d1da14c6856e3788317a376804511fd09d1e",
+      "role": "trim full390 protocol",
+      "included": false
+    },
+    {
+      "id": "trim_full390_cases",
+      "sha256": "a90c1d51bceeccf42a3af11049b2ba21e95c0f5c33b95c79f5c448f7f1baeafe",
+      "role": "trim full390 cases",
+      "included": false
+    },
+    {
+      "id": "trim_full390_summary",
+      "sha256": "0893298a947d84bd8837e8babad6bd7aeeb43ffc0bb16867fa5b6b1f426cc08c",
+      "role": "trim full390 summary",
+      "included": false
+    },
+    {
+      "id": "trim_full390_verification",
+      "sha256": "a862a27d21c418f27870cf48aa5a161fa2a735c2804a339a1ba964e2f79d7963",
+      "role": "trim full390 verification",
+      "included": false
+    },
+    {
+      "id": "trim_full390_completion",
+      "sha256": "150218c0ae449698ec10acbd2a37a4cbbdb8e9b772e4c13b95ec1bea1d2b818f",
+      "role": "trim full390 completion",
+      "included": false
+    },
+    {
+      "id": "interface_implementation",
+      "sha256": "0bf2ef6b7e3b35c8d0f66dd6692961273ec5db66041eac752e3739c1a7a5157c",
+      "role": "interface implementation",
+      "included": false
+    },
+    {
+      "id": "bootstrap_implementation",
+      "sha256": "90e3be3371b382ff2faf3a74803891cad1e532ae7785979507c7cecb680d8e12",
+      "role": "bootstrap implementation",
+      "included": false
+    }
+  ]
+}

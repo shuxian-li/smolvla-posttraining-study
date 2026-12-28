@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "dataset_repo": "lerobot/libero",
+  "dataset_revision": "a1aaacb7f6cd6ee5fb43120f673cebb0cfea7dd4",
+  "action_map_sha256": "767c0cf72ef3139285b1cc593f2bd580caa5262eb8e8f8493129ccb58952c062",
+  "precomputed_inputs": {
+    "A2/exposures.json": "dc7c3cb5ed1751613f0ebe7b2b76f21d079ac3679438575f0ee01eda92d45c9e",
+    "flow_noise.npy": "e586d287f51b40610a8e368592e584bf72a88083c8d1faa8a55ddda6cd40c4e6",
+    "flow_times.npy": "2cfe502833b55798a7827a6c1185a6aef1fa884adfd21e6baeee2dd39ead6702",
+    "images.npy": "2d7b56c8aa0eaecc212437daf51bd6afdcf23191c83b3f27b78f48a83a7a6c18",
+    "language.json": "6303f2fc47e28ba85c5236c74b5c452d001a4ffca7a16d0eb144cc12add6257f",
+    "numeric.npz": "2d64ba46c7266b2c9edf4ad2f77f6121c7250a037360536be345c5b088d9bd0e",
+    "order.npy": "0eb7483376236b264d5114ee45e5c42f93504447d73ba22c97a19fa964f7a1a1",
+    "records.json": "75e0c280e8699c7fdfe4cbad0f6ed2eb71942baf2fe1f334c5ada2add12e6a51",
+    "vision.npy": "fe33c88bb2d79da40f602234215740d4230da846fddce28e4696637b11918313",
+    "vision_cache.json": "56f2c6288d2e2ef94ef53ed8b02a9c62d666faa85f49d4bb48f082973087b5c6"
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "environment": "existing local WSL CUDA environment with pinned original snapshots and archived input assets",
+  "model_loader": {
+    "passed": true,
+    "checkpoint": "E9",
+    "real_judgment": "EXECUTE",
+    "chinese_probe": "把字母汤放进篮子。",
+    "english_action_text": "Put the alphabet soup in the basket.",
+    "policy_and_vlm_files_verified": 18,
+    "action_tokenizer_uses_explicit_local_vlm_revision": true
+  },
+  "action_smoke": {
+    "passed": true,
+    "smoke": true,
+    "updates": 1,
+    "views": {
+      "original": 4,
+      "rewrite": 4
+    },
+    "expert_changed": 32,
+    "full_offline_validation": false,
+    "parent": "B15",
+    "did_not_resume_historical_run": true,
+    "input_kind": "historical_archive"
+  },
+  "simulation_smoke": {
+    "preflight": {
+      "status": "passed",
+      "actions": 20,
+      "distinct_noise_blocks": 2,
+      "bitwise_equal": true,
+      "environment_instances": 0,
+      "optimizer_updates": 0,
+      "model_forward_execution": true,
+      "fixed_batch_sha256": "91ba119d15fc7561495904ac01103fdb9cb27bfe85fc6d753544de9a0f607b32",
+      "fixed_noises_sha256": "e5a331ad7faa1b5138b1001e91cece462cf964778cf6325e8505a6ea878404e4",
+      "native_actions_sha256": "533684e4db3129c2f5bcaafc63674bba4128d6d9bb1f14c367a4a47eb0f96fbf",
+      "explicit_actions_sha256": "533684e4db3129c2f5bcaafc63674bba4128d6d9bb1f14c367a4a47eb0f96fbf"
+    },
+    "real_episodes": 1,
+    "case_id": "c0000",
+    "reference_initial_state_matched": true,
+    "goal_success": true,
+    "control_steps": 129,
+    "predicted_chunks": 13,
+    "cpu_audit": {
+      "status": "passed",
+      "independent_CPU": true,
+      "policy_loads": 0,
+      "environment_instances": 0,
+      "steps": 129,
+      "executed_actions_sha256": "48b24c9fe701ffaff5b7fa7bdbb55b7bf244e1d250fd46b94947929bcbe4f259",
+      "predicted_chunks_sha256": "7f26d621eb96c22304b8dade05a9b01c509aa368a69f910ee878a4aae6276003"
+    },
+    "complete_stage_F_G1_G2_runs": false,
+    "fixed_inputs_rebuild": {
+      "passed": true,
+      "files_sha256": {
+        "fixed_batch.pt": "91ba119d15fc7561495904ac01103fdb9cb27bfe85fc6d753544de9a0f607b32",
+        "noises.npy": "e5a331ad7faa1b5138b1001e91cece462cf964778cf6325e8505a6ea878404e4"
+      },
+      "expected_sha256": {
+        "fixed_batch.pt": "91ba119d15fc7561495904ac01103fdb9cb27bfe85fc6d753544de9a0f607b32",
+        "noises.npy": "e5a331ad7faa1b5138b1001e91cece462cf964778cf6325e8505a6ea878404e4"
+      },
+      "observation_index": 11713,
+      "model_forwards": 0,
+      "environment_instances": 0
+    },
+    "public_preflight_entrypoint_passed": true
+  },
+  "verified_source_sha256": {
+    "action/data_runtime.py": "de44f9c2d9f7bd08584b253891f67816c1a294b7c059da0b72e2b7efe74f001f",
+    "action/train.py": "ea150697ff296b3227fcc6001bc71df2a755916260a9af5dc986c56aad871c71",
+    "assets.py": "7c0b94a6fe95b5917b4596bffd7cda857f7625767f046644aaa2dfda35bc77e2",
+    "runtime/model.py": "15d0c6f1b5822896ff4a6e39075cdce0b8e2f156e00e1b0c82350bebe3cb9f91",
+    "simulation/backend.py": "3c15537564ff314994fe12ff143adf54d1b10adb17ec4b41ceb5594f328edda5",
+    "simulation/evaluate.py": "af1dd0704032262830a230727987528bd1d8deefc5848f8f1b488191343294d4",
+    "simulation/frontend.py": "7e2eccf8f8fbe52aa250d04c589d5da9b438c995dc9136683eee1847bc592495",
+    "language/run.py": "9112fc7aa459d876c01ab7122d819b3d62ae9897a6648d8788db112c23c48959",
+    "language/audit.py": "1f106b59778da7bd6c26dc77b145540be542280c4169bc8a99b9fb6a8c8d43b2",
+    "action/rebuild_inputs.py": "1d60abef3a9f0584a78b5ff7331b8cccdcdf0f8267da6cc7c2cc41b3e472eb0f",
+    "dpo/ancestor.py": "1c93dbef3e23ac0ed1639fc8c4147597adf1a9e073111947d73e02e5321f1bd7",
+    "dpo/data.py": "f509d107b0b6660c5d3d0c8d42209a646211c15dafde95116688b176f14dbd44",
+    "dpo/run.py": "905d1ade6a677d72e1d6345fd2c4373ed7d618c5026c5cfdbe5759e30ec538b8",
+    "dpo/report.py": "02a63d323b0cce4bb3ca109847cf7a505aec0a40f8b642f2debbf442ca64be8e"
+  },
+  "full_cross_machine_workflow_verified": false,
+  "source_data_smoke": {
+    "passed": true,
+    "observations": 18,
+    "images_bitwise_equal": 18,
+    "numeric_rows_equal": 18,
+    "numeric_frames": 832,
+    "verified_parquet_shards": 6,
+    "verified_video_shards": 8,
+    "scope": "smoke_not_training_ready",
+    "full_gpu_cache_completed": false,
+    "gpu_vision": {
+      "vision_matched": 18,
+      "vision_observations": 18,
+      "noise_prefix_bitwise_equal": true,
+      "noise_rows": 24,
+      "time_rows": 24,
+      "time_range_valid": true
+    },
+    "full_sampler_exposure_identities_match": 24000
+  },
+  "language_smoke": {
+    "A": {
+      "passed": true,
+      "smoke": true,
+      "stage": "A",
+      "updates": 1,
+      "exposures": 4,
+      "frozen_joint_sha256": "6b0839097c7979dd59f3aa16463605766d940dcf605938d2e73f523ae67e7eba",
+      "changed_language_tensors": 31,
+      "cpu_saved_state_audit": {
+        "passed": true,
+        "optimizer_tensors": 62
+      }
+    },
+    "B": {
+      "passed": true,
+      "smoke": true,
+      "stage": "B",
+      "updates": 1,
+      "exposures": 4,
+      "frozen_joint_sha256": "6b0839097c7979dd59f3aa16463605766d940dcf605938d2e73f523ae67e7eba",
+      "changed_language_tensors": 62,
+      "cpu_saved_state_audit": {
+        "passed": true,
+        "optimizer_tensors": 62
+      }
+    },
+    "E": {
+      "passed": true,
+      "smoke": true,
+      "stage": "E",
+      "updates": 1,
+      "exposures": 4,
+      "frozen_joint_sha256": "be1ee379b7e0f6a2007ea8f4a41f093d6c2befdaf012723a7d504408ef516658",
+      "changed_language_tensors": 62,
+      "cpu_saved_state_audit": {
+        "passed": true,
+        "optimizer_tensors": 62
+      }
+    },
+    "english_A": {
+      "passed": true,
+      "smoke": true,
+      "stage": "A",
+      "updates": 1,
+      "exposures": 4,
+      "frozen_joint_sha256": "6b0839097c7979dd59f3aa16463605766d940dcf605938d2e73f523ae67e7eba"
+    },
+    "english_B": {
+      "passed": true,
+      "smoke": true,
+      "stage": "B",
+      "updates": 1,
+      "exposures": 4,
+      "frozen_joint_sha256": "6b0839097c7979dd59f3aa16463605766d940dcf605938d2e73f523ae67e7eba"
+    }
+  },
+  "dpo_validation": {
+    "repair_dpo_single_real_update": {
+      "adapter_sha256": "3e710e62debcc7a9d87c197a3ce49db091f047e9da7661f56fc4190930933cb6",
+      "state_sha256": "9b207c8df671913613e4a83e63f69435d4db479639c118f33fead29b2cd5ee67",
+      "changed_language_tensors": 62,
+      "frozen_parameters": "6b0839097c7979dd59f3aa16463605766d940dcf605938d2e73f523ae67e7eba",
+      "frozen_buffers": "321514607bc0a27b6c9815ca0e02f130af80ba2e65b5b2d1743914057194bd14",
+      "updates": 1,
+      "exposures": 7,
+      "reference_sha256": "6c7dea2f1460eef4a517157c4bb727f4cf3d354848e3faea5e3152e99725e92b",
+      "parent_sha256": "c343a1e9b705a6232141ac648e942ec89c1cb6141975321302079d2de9bc0df0",
+      "passed": true,
+      "smoke": true,
+      "arm": "REPAIR_DPO",
+      "seed": 20261123,
+      "active": {
+        "kl": 5,
+        "dpo": 2,
+        "alternative_ce": 2
+      },
+      "environments": 0
+    },
+    "reference_scalars_exact": 6,
+    "teacher_files_rebuilt_for_smoke": 5,
+    "archived_B17_fresh_confirmation": {
+      "passed": true,
+      "key": "BASE",
+      "bank": "confirmation",
+      "checkpoint_sha256": "c343a1e9b705a6232141ac648e942ec89c1cb6141975321302079d2de9bc0df0",
+      "records_sha256": "a3340905adf48858a81f10c654cf0c9814784c2ebbeaa29437f234706e362c4b",
+      "judgments": 108,
+      "benchmark_judgments": 108,
+      "positive_rewrites": 72,
+      "format_valid": 107,
+      "decision_correct": 107,
+      "negative_allow": 0,
+      "semantic_review_pending": true,
+      "environments": 0,
+      "comparison_to_archive_tokens": {
+        "decision_generation": {
+          "compared": 108,
+          "exact_output_tokens": 108
+        },
+        "rewrite_generation": {
+          "compared": 72,
+          "exact_output_tokens": 72
+        }
+      }
+    },
+    "report_arithmetic_replayed_all_contrasts_and_interaction": true,
+    "full_retraining_and_evaluation_of_12_arms": false
+  }
+}

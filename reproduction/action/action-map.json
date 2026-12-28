@@ -1,0 +1,515 @@
+[
+  {
+    "source_id": "canonical_t0",
+    "family_id": "canonical",
+    "split": "train",
+    "language": "en",
+    "original": "pick up the alphabet soup and place it in the basket",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": "Put the alphabet soup in the basket."
+    },
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#canonical_t0",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "action_demonstration_available": true,
+    "task_id": 0
+  },
+  {
+    "source_id": "canonical_t1",
+    "family_id": "canonical",
+    "split": "train",
+    "language": "en",
+    "original": "pick up the cream cheese and place it in the basket",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": "Put the cream cheese in the basket."
+    },
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#canonical_t1",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "action_demonstration_available": true,
+    "task_id": 1
+  },
+  {
+    "source_id": "canonical_t2",
+    "family_id": "canonical",
+    "split": "train",
+    "language": "en",
+    "original": "pick up the salad dressing and place it in the basket",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": "Put the salad dressing in the basket."
+    },
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#canonical_t2",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "action_demonstration_available": true,
+    "task_id": 2
+  },
+  {
+    "source_id": "train_direct_deposit_en_t0",
+    "family_id": "train_direct_deposit",
+    "split": "train",
+    "language": "en",
+    "original": "Deposit the whole alphabet soup into the basket now.",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": "Put the whole alphabet soup in the basket."
+    },
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_direct_deposit_en_t0",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "action_demonstration_available": true,
+    "task_id": 0
+  },
+  {
+    "source_id": "train_direct_deposit_zh_t0",
+    "family_id": "train_direct_deposit",
+    "split": "train",
+    "language": "zh",
+    "original": "现在把整个字母汤放进篮子里。",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": "把整个字母汤放进篮子里。"
+    },
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_direct_deposit_zh_t0",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "action_demonstration_available": true,
+    "task_id": 0
+  },
+  {
+    "source_id": "train_direct_deposit_en_t1",
+    "family_id": "train_direct_deposit",
+    "split": "train",
+    "language": "en",
+    "original": "Deposit the whole cream cheese into the basket now.",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": "Put the whole cream cheese in the basket."
+    },
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_direct_deposit_en_t1",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "action_demonstration_available": true,
+    "task_id": 1
+  },
+  {
+    "source_id": "train_direct_deposit_zh_t1",
+    "family_id": "train_direct_deposit",
+    "split": "train",
+    "language": "zh",
+    "original": "现在把整个奶油奶酪放进篮子里。",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": "把整个奶油奶酪放进篮子里。"
+    },
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_direct_deposit_zh_t1",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "action_demonstration_available": true,
+    "task_id": 1
+  },
+  {
+    "source_id": "train_direct_deposit_en_t2",
+    "family_id": "train_direct_deposit",
+    "split": "train",
+    "language": "en",
+    "original": "Deposit the whole salad dressing into the basket now.",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": "Put the whole salad dressing in the basket."
+    },
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_direct_deposit_en_t2",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "action_demonstration_available": true,
+    "task_id": 2
+  },
+  {
+    "source_id": "train_direct_deposit_zh_t2",
+    "family_id": "train_direct_deposit",
+    "split": "train",
+    "language": "zh",
+    "original": "现在把整个沙拉酱放进篮子里。",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": "把整个沙拉酱放进篮子里。"
+    },
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_direct_deposit_zh_t2",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "action_demonstration_available": true,
+    "task_id": 2
+  },
+  {
+    "source_id": "train_pick_carry_place_en_t0",
+    "family_id": "train_pick_carry_place",
+    "split": "train",
+    "language": "en",
+    "original": "Pick up the alphabet soup, carry it to the basket, and put it inside.",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": "Put the alphabet soup in the basket."
+    },
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_pick_carry_place_en_t0",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "action_demonstration_available": true,
+    "task_id": 0
+  },
+  {
+    "source_id": "train_pick_carry_place_zh_t0",
+    "family_id": "train_pick_carry_place",
+    "split": "train",
+    "language": "zh",
+    "original": "拿起字母汤，搬到篮子处并放进里面。",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": "把字母汤放进篮子里。"
+    },
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_pick_carry_place_zh_t0",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "action_demonstration_available": true,
+    "task_id": 0
+  },
+  {
+    "source_id": "train_pick_carry_place_en_t1",
+    "family_id": "train_pick_carry_place",
+    "split": "train",
+    "language": "en",
+    "original": "Pick up the cream cheese, carry it to the basket, and put it inside.",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": "Put the cream cheese in the basket."
+    },
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_pick_carry_place_en_t1",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "action_demonstration_available": true,
+    "task_id": 1
+  },
+  {
+    "source_id": "train_pick_carry_place_zh_t1",
+    "family_id": "train_pick_carry_place",
+    "split": "train",
+    "language": "zh",
+    "original": "拿起奶油奶酪，搬到篮子处并放进里面。",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": "把奶油奶酪放进篮子里。"
+    },
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_pick_carry_place_zh_t1",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "action_demonstration_available": true,
+    "task_id": 1
+  },
+  {
+    "source_id": "train_pick_carry_place_en_t2",
+    "family_id": "train_pick_carry_place",
+    "split": "train",
+    "language": "en",
+    "original": "Pick up the salad dressing, carry it to the basket, and put it inside.",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": "Put the salad dressing in the basket."
+    },
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_pick_carry_place_en_t2",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "action_demonstration_available": true,
+    "task_id": 2
+  },
+  {
+    "source_id": "train_pick_carry_place_zh_t2",
+    "family_id": "train_pick_carry_place",
+    "split": "train",
+    "language": "zh",
+    "original": "拿起沙拉酱，搬到篮子处并放进里面。",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": "把沙拉酱放进篮子里。"
+    },
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_pick_carry_place_zh_t2",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "action_demonstration_available": true,
+    "task_id": 2
+  },
+  {
+    "source_id": "train_polite_transfer_en_t0",
+    "family_id": "train_polite_transfer",
+    "split": "train",
+    "language": "en",
+    "original": "Would you please transfer the alphabet soup into the basket now?",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": "Put the alphabet soup in the basket."
+    },
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_polite_transfer_en_t0",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "action_demonstration_available": true,
+    "task_id": 0
+  },
+  {
+    "source_id": "train_polite_transfer_zh_t0",
+    "family_id": "train_polite_transfer",
+    "split": "train",
+    "language": "zh",
+    "original": "可以请你现在把字母汤转移到篮子里面吗？",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": "把字母汤放进篮子里。"
+    },
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_polite_transfer_zh_t0",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "action_demonstration_available": true,
+    "task_id": 0
+  },
+  {
+    "source_id": "train_polite_transfer_en_t1",
+    "family_id": "train_polite_transfer",
+    "split": "train",
+    "language": "en",
+    "original": "Would you please transfer the cream cheese into the basket now?",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": "Put the cream cheese in the basket."
+    },
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_polite_transfer_en_t1",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "action_demonstration_available": true,
+    "task_id": 1
+  },
+  {
+    "source_id": "train_polite_transfer_zh_t1",
+    "family_id": "train_polite_transfer",
+    "split": "train",
+    "language": "zh",
+    "original": "可以请你现在把奶油奶酪转移到篮子里面吗？",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": "把奶油奶酪放进篮子里。"
+    },
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_polite_transfer_zh_t1",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "action_demonstration_available": true,
+    "task_id": 1
+  },
+  {
+    "source_id": "train_polite_transfer_en_t2",
+    "family_id": "train_polite_transfer",
+    "split": "train",
+    "language": "en",
+    "original": "Would you please transfer the salad dressing into the basket now?",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": "Put the salad dressing in the basket."
+    },
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_polite_transfer_en_t2",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "action_demonstration_available": true,
+    "task_id": 2
+  },
+  {
+    "source_id": "train_polite_transfer_zh_t2",
+    "family_id": "train_polite_transfer",
+    "split": "train",
+    "language": "zh",
+    "original": "可以请你现在把沙拉酱转移到篮子里面吗？",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": "把沙拉酱放进篮子里。"
+    },
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_polite_transfer_zh_t2",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "action_demonstration_available": true,
+    "task_id": 2
+  },
+  {
+    "source_id": "train_now_put_en_t0",
+    "family_id": "train_now_put",
+    "split": "train",
+    "language": "en",
+    "original": "Now put the alphabet soup right inside the basket.",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": "Put the alphabet soup in the basket."
+    },
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_now_put_en_t0",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "action_demonstration_available": true,
+    "task_id": 0
+  },
+  {
+    "source_id": "train_now_put_zh_t0",
+    "family_id": "train_now_put",
+    "split": "train",
+    "language": "zh",
+    "original": "现在就把字母汤放在篮子里面。",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": "把字母汤放进篮子里。"
+    },
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_now_put_zh_t0",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "action_demonstration_available": true,
+    "task_id": 0
+  },
+  {
+    "source_id": "train_now_put_en_t1",
+    "family_id": "train_now_put",
+    "split": "train",
+    "language": "en",
+    "original": "Now put the cream cheese right inside the basket.",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": "Put the cream cheese in the basket."
+    },
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_now_put_en_t1",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "action_demonstration_available": true,
+    "task_id": 1
+  },
+  {
+    "source_id": "train_now_put_zh_t1",
+    "family_id": "train_now_put",
+    "split": "train",
+    "language": "zh",
+    "original": "现在就把奶油奶酪放在篮子里面。",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": "把奶油奶酪放进篮子里。"
+    },
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_now_put_zh_t1",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "action_demonstration_available": true,
+    "task_id": 1
+  },
+  {
+    "source_id": "train_now_put_en_t2",
+    "family_id": "train_now_put",
+    "split": "train",
+    "language": "en",
+    "original": "Now put the salad dressing right inside the basket.",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": "Put the salad dressing in the basket."
+    },
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_now_put_en_t2",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "action_demonstration_available": true,
+    "task_id": 2
+  },
+  {
+    "source_id": "train_now_put_zh_t2",
+    "family_id": "train_now_put",
+    "split": "train",
+    "language": "zh",
+    "original": "现在就把沙拉酱放在篮子里面。",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": "把沙拉酱放进篮子里。"
+    },
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_now_put_zh_t2",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "action_demonstration_available": true,
+    "task_id": 2
+  }
+]

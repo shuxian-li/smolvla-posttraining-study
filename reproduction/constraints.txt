@@ -1,0 +1,15 @@
+torch==2.11.0
+transformers==5.5.4
+lerobot==0.6.2
+peft==0.21.2
+safetensors==0.8.0
+numpy==2.2.6
+hf-libero==0.1.4
+mujoco==3.8.1
+robosuite==1.4.0
+pyarrow==26.0.0
+pandas==2.3.3
+av==15.1.0
+imageio==2.38.1
+imageio-ffmpeg==0.6.0
+huggingface-hub==1.33.0

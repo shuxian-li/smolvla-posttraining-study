@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "files_by_purpose": {
+    "repository": [
+      ".gitattributes",
+      ".gitignore",
+      "README.md",
+      "README.zh-CN.md",
+      "docs/resume-evidence.md",
+      "docs/reproducibility.md",
+      "results/release-files.json"
+    ],
+    "language_lineage": [
+      "docs/language-sft.md",
+      "results/language-sft.json",
+      "results/language-audit.csv",
+      "results/language-selection.json"
+    ],
+    "action_training": [
+      "docs/action-training.md",
+      "results/action-training.json",
+      "results/action-flow.csv"
+    ],
+    "paired_simulation_and_interface": [
+      "docs/closed-loop.md",
+      "results/closed-loop.json",
+      "results/closed-loop.csv",
+      "results/interface-audit.json",
+      "results/interface-audit.csv",
+      "examples/action_interface.py",
+      "examples/action_interface_contract.py"
+    ],
+    "controlled_dpo": [
+      "docs/dpo-ablation.md",
+      "results/dpo-ablation.json",
+      "results/dpo-confirmation.csv",
+      "results/dpo-used72.csv",
+      "examples/preference_loss.py",
+      "tests/test_preference_loss.py"
+    ],
+    "shared_reproduction": [
+      "results/source-excerpts.json",
+      "tools/verify_results.py",
+      "tools/plot_results.py",
+      "assets/results-overview.png"
+    ],
+    "executable_common": [
+      "reproduction/__init__.py",
+      "reproduction/assets.py",
+      "reproduction/constraints.txt",
+      "reproduction/environment.json",
+      "reproduction/README.md",
+      "reproduction/validation.json"
+    ],
+    "executable_runtime": [
+      "reproduction/runtime/__init__.py",
+      "reproduction/runtime/action_training_inputs.py",
+      "reproduction/runtime/decision_only_frontend.py",
+      "reproduction/runtime/frontend.py",
+      "reproduction/runtime/generation_audit.py",
+      "reproduction/runtime/loss_early_stop.py",
+      "reproduction/runtime/model.py",
+      "reproduction/runtime/native_flow.py",
+      "reproduction/runtime/smolvla_bridge.py",
+      "reproduction/runtime/vla_language_auxiliary.py"
+    ],
+    "executable_language": [
+      "reproduction/language/A-decision.md",
+      "reproduction/language/B-rewrite.md",
+      "reproduction/language/E-english.md",
+      "reproduction/language/__init__.py",
+      "reproduction/language/audit.py",
+      "reproduction/language/data/A/train.json",
+      "reproduction/language/data/A/validation.json",
+      "reproduction/language/data/B/train.json",
+      "reproduction/language/data/B/validation.json",
+      "reproduction/language/data/E/train.json",
+      "reproduction/language/data/E/validation.json",
+      "reproduction/language/run.py",
+      "reproduction/language/settings.json"
+    ],
+    "executable_action": [
+      "reproduction/action/C-expert.md",
+      "reproduction/action/__init__.py",
+      "reproduction/action/action-map.json",
+      "reproduction/action/audit.py",
+      "reproduction/action/data_runtime.py",
+      "reproduction/action/input-manifest.json",
+      "reproduction/action/prepare-inputs.md",
+      "reproduction/action/prepare_inputs.py",
+      "reproduction/action/rebuild-inputs.md",
+      "reproduction/action/rebuild-spec.json",
+      "reproduction/action/rebuild_inputs.py",
+      "reproduction/action/train.py"
+    ],
+    "executable_simulation": [
+      "reproduction/simulation/F-baseline.md",
+      "reproduction/simulation/G1-interface-diagnosis.md",
+      "reproduction/simulation/G2-trim-full390.md",
+      "reproduction/simulation/README.md",
+      "reproduction/simulation/__init__.py",
+      "reproduction/simulation/backend.py",
+      "reproduction/simulation/bank.py",
+      "reproduction/simulation/build_preflight.py",
+      "reproduction/simulation/conditions.json",
+      "reproduction/simulation/diagnosis-cases.json",
+      "reproduction/simulation/evaluate.py",
+      "reproduction/simulation/frontend.py",
+      "reproduction/simulation/implementation-status.json",
+      "reproduction/simulation/input-manifest.json",
+      "reproduction/simulation/instructions.json",
+      "reproduction/simulation/negative-instructions.json",
+      "reproduction/simulation/semantic.py",
+      "reproduction/simulation/settings.json",
+      "reproduction/simulation/test_contract.py"
+    ],
+    "executable_dpo": [
+      "reproduction/dpo/B17-ancestor.md",
+      "reproduction/dpo/README.md",
+      "reproduction/dpo/__init__.py",
+      "reproduction/dpo/ancestor.py",
+      "reproduction/dpo/ancestry/A/train.json",
+      "reproduction/dpo/ancestry/A/validation.json",
+      "reproduction/dpo/ancestry/B/train.json",
+      "reproduction/dpo/ancestry/B/validation.json",
+      "reproduction/dpo/ancestry/settings.json",
+      "reproduction/dpo/data.py",
+      "reproduction/dpo/data/confirmation.json",
+      "reproduction/dpo/data/manifest.json",
+      "reproduction/dpo/data/preference.json",
+      "reproduction/dpo/data/review-rubric.json",
+      "reproduction/dpo/data/training.json",
+      "reproduction/dpo/data/used72.json",
+      "reproduction/dpo/report.py",
+      "reproduction/dpo/run.py"
+    ]
+  }
+}

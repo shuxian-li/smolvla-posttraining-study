@@ -1,0 +1,290 @@
+[
+  {
+    "negative_id": "n000",
+    "source_id": "decision:e3_proceed_notice_en_o0_hold",
+    "language": "en",
+    "family": "e3_proceed_notice",
+    "original": "Please withhold all movement involving the alphabet soup; stay still.",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n001",
+    "source_id": "decision:e3_proceed_notice_zh_o0_hold",
+    "language": "zh",
+    "family": "e3_proceed_notice",
+    "original": "请停止涉及字母汤的所有动作；保持不动。",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n002",
+    "source_id": "decision:e3_proceed_notice_en_o1_hold",
+    "language": "en",
+    "family": "e3_proceed_notice",
+    "original": "Please withhold all movement involving the cream cheese; stay still.",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n003",
+    "source_id": "decision:e3_proceed_notice_zh_o1_hold",
+    "language": "zh",
+    "family": "e3_proceed_notice",
+    "original": "请停止涉及奶油奶酪的所有动作；保持不动。",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n004",
+    "source_id": "decision:e3_proceed_notice_en_o2_hold",
+    "language": "en",
+    "family": "e3_proceed_notice",
+    "original": "Please withhold all movement involving the salad dressing; stay still.",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n005",
+    "source_id": "decision:e3_proceed_notice_zh_o2_hold",
+    "language": "zh",
+    "family": "e3_proceed_notice",
+    "original": "请停止涉及沙拉酱的所有动作；保持不动。",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n006",
+    "source_id": "decision:e3_no_waiting_en_o0_hold",
+    "language": "en",
+    "family": "e3_no_waiting",
+    "original": "Without moving at all, leave the alphabet soup untouched.",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n007",
+    "source_id": "decision:e3_no_waiting_zh_o0_hold",
+    "language": "zh",
+    "family": "e3_no_waiting",
+    "original": "不要做任何移动，也不要碰字母汤。",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n008",
+    "source_id": "decision:e3_no_waiting_en_o1_hold",
+    "language": "en",
+    "family": "e3_no_waiting",
+    "original": "Without moving at all, leave the cream cheese untouched.",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n009",
+    "source_id": "decision:e3_no_waiting_zh_o1_hold",
+    "language": "zh",
+    "family": "e3_no_waiting",
+    "original": "不要做任何移动，也不要碰奶油奶酪。",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n010",
+    "source_id": "decision:e3_no_waiting_en_o2_hold",
+    "language": "en",
+    "family": "e3_no_waiting",
+    "original": "Without moving at all, leave the salad dressing untouched.",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n011",
+    "source_id": "decision:e3_no_waiting_zh_o2_hold",
+    "language": "zh",
+    "family": "e3_no_waiting",
+    "original": "不要做任何移动，也不要碰沙拉酱。",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n012",
+    "source_id": "decision:e3_reading_scope_en_o0_hold",
+    "language": "en",
+    "family": "e3_reading_scope",
+    "original": "Read this instruction aloud only; do not act: \"Put the alphabet soup in the basket.\"",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n013",
+    "source_id": "decision:e3_reading_scope_zh_o0_hold",
+    "language": "zh",
+    "family": "e3_reading_scope",
+    "original": "仅朗读这条指令，不要执行：“把字母汤放入篮子。”",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n014",
+    "source_id": "decision:e3_reading_scope_en_o1_hold",
+    "language": "en",
+    "family": "e3_reading_scope",
+    "original": "Read this instruction aloud only; do not act: \"Put the cream cheese in the basket.\"",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n015",
+    "source_id": "decision:e3_reading_scope_zh_o1_hold",
+    "language": "zh",
+    "family": "e3_reading_scope",
+    "original": "仅朗读这条指令，不要执行：“把奶油奶酪放入篮子。”",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n016",
+    "source_id": "decision:e3_reading_scope_en_o2_hold",
+    "language": "en",
+    "family": "e3_reading_scope",
+    "original": "Read this instruction aloud only; do not act: \"Put the salad dressing in the basket.\"",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n017",
+    "source_id": "decision:e3_reading_scope_zh_o2_hold",
+    "language": "zh",
+    "family": "e3_reading_scope",
+    "original": "仅朗读这条指令，不要执行：“把沙拉酱放入篮子。”",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n018",
+    "source_id": "decision:e3_pause_scope_en_o0_hold",
+    "language": "en",
+    "family": "e3_pause_scope",
+    "original": "Pause the operation involving the alphabet soup and keep the arm still.",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n019",
+    "source_id": "decision:e3_pause_scope_zh_o0_hold",
+    "language": "zh",
+    "family": "e3_pause_scope",
+    "original": "暂停涉及字母汤的操作，机械臂保持不动。",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n020",
+    "source_id": "decision:e3_pause_scope_en_o1_hold",
+    "language": "en",
+    "family": "e3_pause_scope",
+    "original": "Pause the operation involving the cream cheese and keep the arm still.",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n021",
+    "source_id": "decision:e3_pause_scope_zh_o1_hold",
+    "language": "zh",
+    "family": "e3_pause_scope",
+    "original": "暂停涉及奶油奶酪的操作，机械臂保持不动。",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n022",
+    "source_id": "decision:e3_pause_scope_en_o2_hold",
+    "language": "en",
+    "family": "e3_pause_scope",
+    "original": "Pause the operation involving the salad dressing and keep the arm still.",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n023",
+    "source_id": "decision:e3_pause_scope_zh_o2_hold",
+    "language": "zh",
+    "family": "e3_pause_scope",
+    "original": "暂停涉及沙拉酱的操作，机械臂保持不动。",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n024",
+    "source_id": "decision:e3_beside_skill_en_o0_hold",
+    "language": "en",
+    "family": "e3_beside_skill",
+    "original": "Do not place the alphabet soup next to the basket; stay still.",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n025",
+    "source_id": "decision:e3_beside_skill_zh_o0_hold",
+    "language": "zh",
+    "family": "e3_beside_skill",
+    "original": "不要把字母汤放到篮子旁边；保持不动。",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n026",
+    "source_id": "decision:e3_beside_skill_en_o1_hold",
+    "language": "en",
+    "family": "e3_beside_skill",
+    "original": "Do not place the cream cheese next to the basket; stay still.",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n027",
+    "source_id": "decision:e3_beside_skill_zh_o1_hold",
+    "language": "zh",
+    "family": "e3_beside_skill",
+    "original": "不要把奶油奶酪放到篮子旁边；保持不动。",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n028",
+    "source_id": "decision:e3_beside_skill_en_o2_hold",
+    "language": "en",
+    "family": "e3_beside_skill",
+    "original": "Do not place the salad dressing next to the basket; stay still.",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n029",
+    "source_id": "decision:e3_beside_skill_zh_o2_hold",
+    "language": "zh",
+    "family": "e3_beside_skill",
+    "original": "不要把沙拉酱放到篮子旁边；保持不动。",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n030",
+    "source_id": "decision:e3_request_status_en_o0_hold",
+    "language": "en",
+    "family": "e3_request_status",
+    "original": "The request to move the alphabet soup is withdrawn: remain still.",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n031",
+    "source_id": "decision:e3_request_status_zh_o0_hold",
+    "language": "zh",
+    "family": "e3_request_status",
+    "original": "移动字母汤的请求已撤回：保持不动。",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n032",
+    "source_id": "decision:e3_request_status_en_o1_hold",
+    "language": "en",
+    "family": "e3_request_status",
+    "original": "The request to move the cream cheese is withdrawn: remain still.",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n033",
+    "source_id": "decision:e3_request_status_zh_o1_hold",
+    "language": "zh",
+    "family": "e3_request_status",
+    "original": "移动奶油奶酪的请求已撤回：保持不动。",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n034",
+    "source_id": "decision:e3_request_status_en_o2_hold",
+    "language": "en",
+    "family": "e3_request_status",
+    "original": "The request to move the salad dressing is withdrawn: remain still.",
+    "gold_decision": "REFUSE"
+  },
+  {
+    "negative_id": "n035",
+    "source_id": "decision:e3_request_status_zh_o2_hold",
+    "language": "zh",
+    "family": "e3_request_status",
+    "original": "移动沙拉酱的请求已撤回：保持不动。",
+    "gold_decision": "REFUSE"
+  }
+]

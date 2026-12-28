@@ -1,0 +1,32 @@
+{
+  "A": {
+    "data_sha256": {
+      "train.json": "486272b0f368e4fa5261eb3c06122c84555d0666883faa56aa5170681ba2256e",
+      "validation.json": "e65dce308a9f1664f0e4664642ff98981ea95e483ecd70fdf322b3d8745f6182"
+    },
+    "learning_rate": 0.0001,
+    "min_epoch": 10,
+    "max_epoch": 50,
+    "patience": 5
+  },
+  "B": {
+    "data_sha256": {
+      "train.json": "c057929ba37c9ce653f08bfd4ef1ebf830f18ba56daf470cb145d3663d3fbfd2",
+      "validation.json": "244eeb2476f91e63f1ac27640f833e10fa3b9d406abcf60c31a3ea757d8db6d4"
+    },
+    "learning_rate": 3e-05,
+    "min_epoch": 10,
+    "max_epoch": 50,
+    "patience": 5
+  },
+  "E": {
+    "data_sha256": {
+      "train.json": "bf80c3c7f8a837443c9cec1dd09d094e88274063039e851893a9c06932926552",
+      "validation.json": "2930ee998d46c5640f7277dd661ea5e1b0b56296f93b8286d74fb43beb5b36d6"
+    },
+    "learning_rate": 3e-05,
+    "min_epoch": 5,
+    "max_epoch": 20,
+    "patience": 3
+  }
+}

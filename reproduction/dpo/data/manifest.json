@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "parent_adapter_sha256": "c343a1e9b705a6232141ac648e942ec89c1cb6141975321302079d2de9bc0df0",
+  "description": "Frozen training inputs, fixed evaluation inputs, and preference answer identities for the B17 2-by-2 study.",
+  "counts": {
+    "judgment": 171,
+    "rewrite": 189,
+    "anchors": 338,
+    "preference": 40,
+    "confirmation_decision": 108,
+    "confirmation_rewrite": 72,
+    "used72_rewrite": 72
+  },
+  "export_sha256": {
+    "confirmation.json": "91e0fa48659b6cc33e9f17b84737dcec906d3b0875c63c489346dd078f0daaf0",
+    "preference.json": "6b8c48af204a50ab128d46db31d83ae4efdfeb4d39ee3b594f3acbc7d1f948c8",
+    "review-rubric.json": "9bd99228ae05f23feba62de02d5ab1ed99d798cc974ffd5e791b785bfe838494",
+    "training.json": "a71e494c7fbaf3141930c046520e9c8abbdd70d6106bca8653f85aea00353d8e",
+    "used72.json": "9e71f114364479518c454e503b12f9a8ee588fec38ed5078a0849c8927a2f2de"
+  },
+  "archived_source_sha256": {
+    "b17_dpo_minimal_repair40_v1/prompts_v1.py": "de9e51da8c7f186d7daf1f0d51e8d2b6d3a000c0b85788e9ea832af6e569552c",
+    "b17_dpo_minimal_repair40_v1/data/train.json": "bd22e3b4b5165a3fc0f99615532e1694da9a11b340d0258eac0afad4cddba55a",
+    "b17_dpo_minimal_repair40_v1/reference/anchors_index.json": "ae8e10b7ec9ea62954c46c07ea7d3a8e967284f286e9633d86f67ca6041d576f",
+    "b17_dpo_minimal_repair40_v1/preferences_40.json": "6b5035a7378f2812ee268ef602c10c7c6357f7494f5df06f5cd72eca768a2195",
+    "b17_dpo_minimal_repair40_v1/assistant_repair_review.json": "6d137ed8dda29e3f84ba8bed03ec6787a23987b383f73ba20faaa99c1ebaa5ab",
+    "b17_dpo_minimal_repair40_v1/collection/records.jsonl": "279ee6cf937455101ab4773b6ee7ad0c446ff5786738f656e62002189589140a",
+    "b17_dpo_minimal_repair40_v1/native_reference/records.json": "bd40c229b22a456a24955123db84fb6663ac7696fa73afe8222a2d606f64ac15",
+    "b17_dpo_minimal_repair40_v1/repair_reference/records.json": "d523ccaa44bc724302bef05655e3daa3f22b5c13f3c9d3fbb2011fe8bb680d0e",
+    "b17_dpo_minimal_repair40_v1/reference/records.json": "953da30dfbcedbe213498b7ff77e5c19a6c6e4d2677cf0cba3c725de818ed4a1",
+    "b17_dpo_repair40_unseen_v1/encoding_records.json": "cc99d9a792936a7998d422a1a3e08abf076d624151a68f04091ab6b9bd35a839",
+    "b17_dpo_repair40_unseen_v1/data.json": "eda8abf5957231967dd3c06bb02867b95f0b002f0ee37673e36c2f707b94a200",
+    "b17_dpo_minimal_repair40_v1/final_test/BASE_seed20261120_step0/records.json": "5ff967f44c1dc7fdea53eafbf6417618caa5e9f4e21e90b3ab8b609935cabeb1",
+    "b17_dpo_minimal_repair40_v1/data/sealed_test.json": "5fbc7332905cddd0419027a021d65abaf851b39a2505b810aee9d10ba40a9e80",
+    "b17_dpo_repair40_unseen_v1/review_rubric.json": "4d662ec16ffe8025928bc38d8f97d0ebd9341528c92d444eaa0650d380f24e5d"
+  }
+}

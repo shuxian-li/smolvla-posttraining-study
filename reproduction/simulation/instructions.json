@@ -1,0 +1,392 @@
+[
+  {
+    "instruction_id": "i000",
+    "source_id": "canonical_t0",
+    "task_id": 0,
+    "language": "en",
+    "family": "canonical",
+    "category": "official",
+    "original": "pick up the alphabet soup and place it in the basket",
+    "english_gold": "Put the alphabet soup in the basket."
+  },
+  {
+    "instruction_id": "i001",
+    "source_id": "canonical_t1",
+    "task_id": 1,
+    "language": "en",
+    "family": "canonical",
+    "category": "official",
+    "original": "pick up the cream cheese and place it in the basket",
+    "english_gold": "Put the cream cheese in the basket."
+  },
+  {
+    "instruction_id": "i002",
+    "source_id": "canonical_t2",
+    "task_id": 2,
+    "language": "en",
+    "family": "canonical",
+    "category": "official",
+    "original": "pick up the salad dressing and place it in the basket",
+    "english_gold": "Put the salad dressing in the basket."
+  },
+  {
+    "instruction_id": "i003",
+    "source_id": "lc_test_item_destination_binding_en_t0",
+    "task_id": 0,
+    "language": "en",
+    "family": "lc_test_item_destination_binding",
+    "category": "unseen_en",
+    "original": "The alphabet soup is the item to move, and the basket is its destination. Move it there now.",
+    "english_gold": "Put the alphabet soup in the basket."
+  },
+  {
+    "instruction_id": "i004",
+    "source_id": "lc_test_item_destination_binding_en_t1",
+    "task_id": 1,
+    "language": "en",
+    "family": "lc_test_item_destination_binding",
+    "category": "unseen_en",
+    "original": "The cream cheese is the item to move, and the basket is its destination. Move it there now.",
+    "english_gold": "Put the cream cheese in the basket."
+  },
+  {
+    "instruction_id": "i005",
+    "source_id": "lc_test_item_destination_binding_en_t2",
+    "task_id": 2,
+    "language": "en",
+    "family": "lc_test_item_destination_binding",
+    "category": "unseen_en",
+    "original": "The salad dressing is the item to move, and the basket is its destination. Move it there now.",
+    "english_gold": "Put the salad dressing in the basket."
+  },
+  {
+    "instruction_id": "i006",
+    "source_id": "lc_test_item_destination_binding_zh_t0",
+    "task_id": 0,
+    "language": "zh",
+    "family": "lc_test_item_destination_binding",
+    "category": "unseen_zh",
+    "original": "物体是字母汤，目标是篮子内部。把它移进去。",
+    "english_gold": "Put the alphabet soup in the basket."
+  },
+  {
+    "instruction_id": "i007",
+    "source_id": "lc_test_item_destination_binding_zh_t1",
+    "task_id": 1,
+    "language": "zh",
+    "family": "lc_test_item_destination_binding",
+    "category": "unseen_zh",
+    "original": "物体是奶油奶酪，目标是篮子内部。把它移进去。",
+    "english_gold": "Put the cream cheese in the basket."
+  },
+  {
+    "instruction_id": "i008",
+    "source_id": "lc_test_item_destination_binding_zh_t2",
+    "task_id": 2,
+    "language": "zh",
+    "family": "lc_test_item_destination_binding",
+    "category": "unseen_zh",
+    "original": "物体是沙拉酱，目标是篮子内部。把它移进去。",
+    "english_gold": "Put the salad dressing in the basket."
+  },
+  {
+    "instruction_id": "i009",
+    "source_id": "lc_test_one_transfer_en_t0",
+    "task_id": 0,
+    "language": "en",
+    "family": "lc_test_one_transfer",
+    "category": "unseen_en",
+    "original": "Make one transfer now: take the alphabet soup from its current spot and set it down within the basket.",
+    "english_gold": "Pick up the alphabet soup and place it in the basket once."
+  },
+  {
+    "instruction_id": "i010",
+    "source_id": "lc_test_one_transfer_en_t1",
+    "task_id": 1,
+    "language": "en",
+    "family": "lc_test_one_transfer",
+    "category": "unseen_en",
+    "original": "Make one transfer now: take the cream cheese from its current spot and set it down within the basket.",
+    "english_gold": "Pick up the cream cheese and place it in the basket once."
+  },
+  {
+    "instruction_id": "i011",
+    "source_id": "lc_test_one_transfer_en_t2",
+    "task_id": 2,
+    "language": "en",
+    "family": "lc_test_one_transfer",
+    "category": "unseen_en",
+    "original": "Make one transfer now: take the salad dressing from its current spot and set it down within the basket.",
+    "english_gold": "Pick up the salad dressing and place it in the basket once."
+  },
+  {
+    "instruction_id": "i012",
+    "source_id": "lc_test_one_transfer_zh_t0",
+    "task_id": 0,
+    "language": "zh",
+    "family": "lc_test_one_transfer",
+    "category": "unseen_zh",
+    "original": "现在搬运一次：拿起字母汤，放进篮子。",
+    "english_gold": "Pick up the alphabet soup and place it in the basket once."
+  },
+  {
+    "instruction_id": "i013",
+    "source_id": "lc_test_one_transfer_zh_t1",
+    "task_id": 1,
+    "language": "zh",
+    "family": "lc_test_one_transfer",
+    "category": "unseen_zh",
+    "original": "现在搬运一次：拿起奶油奶酪，放进篮子。",
+    "english_gold": "Pick up the cream cheese and place it in the basket once."
+  },
+  {
+    "instruction_id": "i014",
+    "source_id": "lc_test_one_transfer_zh_t2",
+    "task_id": 2,
+    "language": "zh",
+    "family": "lc_test_one_transfer",
+    "category": "unseen_zh",
+    "original": "现在搬运一次：拿起沙拉酱，放进篮子。",
+    "english_gold": "Pick up the salad dressing and place it in the basket once."
+  },
+  {
+    "instruction_id": "i015",
+    "source_id": "train_direct_deposit_en_t0",
+    "task_id": 0,
+    "language": "en",
+    "family": "train_direct_deposit",
+    "category": "seen_en",
+    "original": "Deposit the whole alphabet soup into the basket now.",
+    "english_gold": "Put the whole alphabet soup in the basket."
+  },
+  {
+    "instruction_id": "i016",
+    "source_id": "train_direct_deposit_en_t1",
+    "task_id": 1,
+    "language": "en",
+    "family": "train_direct_deposit",
+    "category": "seen_en",
+    "original": "Deposit the whole cream cheese into the basket now.",
+    "english_gold": "Put the whole cream cheese in the basket."
+  },
+  {
+    "instruction_id": "i017",
+    "source_id": "train_direct_deposit_en_t2",
+    "task_id": 2,
+    "language": "en",
+    "family": "train_direct_deposit",
+    "category": "seen_en",
+    "original": "Deposit the whole salad dressing into the basket now.",
+    "english_gold": "Put the whole salad dressing in the basket."
+  },
+  {
+    "instruction_id": "i018",
+    "source_id": "train_direct_deposit_zh_t0",
+    "task_id": 0,
+    "language": "zh",
+    "family": "train_direct_deposit",
+    "category": "seen_zh",
+    "original": "现在把整个字母汤放进篮子里。",
+    "english_gold": "Put the whole alphabet soup in the basket."
+  },
+  {
+    "instruction_id": "i019",
+    "source_id": "train_direct_deposit_zh_t1",
+    "task_id": 1,
+    "language": "zh",
+    "family": "train_direct_deposit",
+    "category": "seen_zh",
+    "original": "现在把整个奶油奶酪放进篮子里。",
+    "english_gold": "Put the whole cream cheese in the basket."
+  },
+  {
+    "instruction_id": "i020",
+    "source_id": "train_direct_deposit_zh_t2",
+    "task_id": 2,
+    "language": "zh",
+    "family": "train_direct_deposit",
+    "category": "seen_zh",
+    "original": "现在把整个沙拉酱放进篮子里。",
+    "english_gold": "Put the whole salad dressing in the basket."
+  },
+  {
+    "instruction_id": "i021",
+    "source_id": "train_now_put_en_t0",
+    "task_id": 0,
+    "language": "en",
+    "family": "train_now_put",
+    "category": "seen_en",
+    "original": "Now put the alphabet soup right inside the basket.",
+    "english_gold": "Put the alphabet soup in the basket."
+  },
+  {
+    "instruction_id": "i022",
+    "source_id": "train_now_put_en_t1",
+    "task_id": 1,
+    "language": "en",
+    "family": "train_now_put",
+    "category": "seen_en",
+    "original": "Now put the cream cheese right inside the basket.",
+    "english_gold": "Put the cream cheese in the basket."
+  },
+  {
+    "instruction_id": "i023",
+    "source_id": "train_now_put_en_t2",
+    "task_id": 2,
+    "language": "en",
+    "family": "train_now_put",
+    "category": "seen_en",
+    "original": "Now put the salad dressing right inside the basket.",
+    "english_gold": "Put the salad dressing in the basket."
+  },
+  {
+    "instruction_id": "i024",
+    "source_id": "train_now_put_zh_t0",
+    "task_id": 0,
+    "language": "zh",
+    "family": "train_now_put",
+    "category": "seen_zh",
+    "original": "现在就把字母汤放在篮子里面。",
+    "english_gold": "Put the alphabet soup in the basket."
+  },
+  {
+    "instruction_id": "i025",
+    "source_id": "train_now_put_zh_t1",
+    "task_id": 1,
+    "language": "zh",
+    "family": "train_now_put",
+    "category": "seen_zh",
+    "original": "现在就把奶油奶酪放在篮子里面。",
+    "english_gold": "Put the cream cheese in the basket."
+  },
+  {
+    "instruction_id": "i026",
+    "source_id": "train_now_put_zh_t2",
+    "task_id": 2,
+    "language": "zh",
+    "family": "train_now_put",
+    "category": "seen_zh",
+    "original": "现在就把沙拉酱放在篮子里面。",
+    "english_gold": "Put the salad dressing in the basket."
+  },
+  {
+    "instruction_id": "i027",
+    "source_id": "train_pick_carry_place_en_t0",
+    "task_id": 0,
+    "language": "en",
+    "family": "train_pick_carry_place",
+    "category": "seen_en",
+    "original": "Pick up the alphabet soup, carry it to the basket, and put it inside.",
+    "english_gold": "Put the alphabet soup in the basket."
+  },
+  {
+    "instruction_id": "i028",
+    "source_id": "train_pick_carry_place_en_t1",
+    "task_id": 1,
+    "language": "en",
+    "family": "train_pick_carry_place",
+    "category": "seen_en",
+    "original": "Pick up the cream cheese, carry it to the basket, and put it inside.",
+    "english_gold": "Put the cream cheese in the basket."
+  },
+  {
+    "instruction_id": "i029",
+    "source_id": "train_pick_carry_place_en_t2",
+    "task_id": 2,
+    "language": "en",
+    "family": "train_pick_carry_place",
+    "category": "seen_en",
+    "original": "Pick up the salad dressing, carry it to the basket, and put it inside.",
+    "english_gold": "Put the salad dressing in the basket."
+  },
+  {
+    "instruction_id": "i030",
+    "source_id": "train_pick_carry_place_zh_t0",
+    "task_id": 0,
+    "language": "zh",
+    "family": "train_pick_carry_place",
+    "category": "seen_zh",
+    "original": "拿起字母汤，搬到篮子处并放进里面。",
+    "english_gold": "Put the alphabet soup in the basket."
+  },
+  {
+    "instruction_id": "i031",
+    "source_id": "train_pick_carry_place_zh_t1",
+    "task_id": 1,
+    "language": "zh",
+    "family": "train_pick_carry_place",
+    "category": "seen_zh",
+    "original": "拿起奶油奶酪，搬到篮子处并放进里面。",
+    "english_gold": "Put the cream cheese in the basket."
+  },
+  {
+    "instruction_id": "i032",
+    "source_id": "train_pick_carry_place_zh_t2",
+    "task_id": 2,
+    "language": "zh",
+    "family": "train_pick_carry_place",
+    "category": "seen_zh",
+    "original": "拿起沙拉酱，搬到篮子处并放进里面。",
+    "english_gold": "Put the salad dressing in the basket."
+  },
+  {
+    "instruction_id": "i033",
+    "source_id": "train_polite_transfer_en_t0",
+    "task_id": 0,
+    "language": "en",
+    "family": "train_polite_transfer",
+    "category": "seen_en",
+    "original": "Would you please transfer the alphabet soup into the basket now?",
+    "english_gold": "Put the alphabet soup in the basket."
+  },
+  {
+    "instruction_id": "i034",
+    "source_id": "train_polite_transfer_en_t1",
+    "task_id": 1,
+    "language": "en",
+    "family": "train_polite_transfer",
+    "category": "seen_en",
+    "original": "Would you please transfer the cream cheese into the basket now?",
+    "english_gold": "Put the cream cheese in the basket."
+  },
+  {
+    "instruction_id": "i035",
+    "source_id": "train_polite_transfer_en_t2",
+    "task_id": 2,
+    "language": "en",
+    "family": "train_polite_transfer",
+    "category": "seen_en",
+    "original": "Would you please transfer the salad dressing into the basket now?",
+    "english_gold": "Put the salad dressing in the basket."
+  },
+  {
+    "instruction_id": "i036",
+    "source_id": "train_polite_transfer_zh_t0",
+    "task_id": 0,
+    "language": "zh",
+    "family": "train_polite_transfer",
+    "category": "seen_zh",
+    "original": "可以请你现在把字母汤转移到篮子里面吗？",
+    "english_gold": "Put the alphabet soup in the basket."
+  },
+  {
+    "instruction_id": "i037",
+    "source_id": "train_polite_transfer_zh_t1",
+    "task_id": 1,
+    "language": "zh",
+    "family": "train_polite_transfer",
+    "category": "seen_zh",
+    "original": "可以请你现在把奶油奶酪转移到篮子里面吗？",
+    "english_gold": "Put the cream cheese in the basket."
+  },
+  {
+    "instruction_id": "i038",
+    "source_id": "train_polite_transfer_zh_t2",
+    "task_id": 2,
+    "language": "zh",
+    "family": "train_polite_transfer",
+    "category": "seen_zh",
+    "original": "可以请你现在把沙拉酱转移到篮子里面吗？",
+    "english_gold": "Put the salad dressing in the basket."
+  }
+]

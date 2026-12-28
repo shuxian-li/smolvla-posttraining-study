@@ -1,0 +1,42 @@
+[
+  {
+    "diagnostic_id": "d00",
+    "condition_id": "c0178",
+    "role": "failure_representative"
+  },
+  {
+    "diagnostic_id": "d01",
+    "condition_id": "c0179",
+    "role": "failure_representative"
+  },
+  {
+    "diagnostic_id": "d02",
+    "condition_id": "c0027",
+    "role": "failure_representative"
+  },
+  {
+    "diagnostic_id": "d03",
+    "condition_id": "c0028",
+    "role": "failure_representative"
+  },
+  {
+    "diagnostic_id": "d04",
+    "condition_id": "c0029",
+    "role": "failure_representative"
+  },
+  {
+    "diagnostic_id": "d05",
+    "condition_id": "c0009",
+    "role": "success_retention_control"
+  },
+  {
+    "diagnostic_id": "d06",
+    "condition_id": "c0019",
+    "role": "success_retention_control"
+  },
+  {
+    "diagnostic_id": "d07",
+    "condition_id": "c0020",
+    "role": "success_retention_control"
+  }
+]

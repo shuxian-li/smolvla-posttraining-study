@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "status": "real_preflight_and_single_rollout_audited_full_scope_pending",
+  "implemented": [
+    "Exact 39 original instructions and approved English references",
+    "Exact 390 task/instruction/official-initialization/noise conditions",
+    "Exact 36 text-only negative instructions",
+    "Exact eight preselected paired diagnostic conditions",
+    "Pinned upstream models, software versions and six active LIBERO BDDL/init assets",
+    "Shared model-loader integration, preserving a single language/action object",
+    "Real CUDA fixed-observation 20-action native/cache preflight",
+    "Real LIBERO F/G1/G2 execution without old result imports",
+    "Actual token/EOS routing, full predictions/noise/actions/video/physical evidence",
+    "Independent CPU token/action/noise/video/trace audits",
+    "Current-run-only G1-to-G2 reuse and paired cluster-bootstrap reporting"
+  ],
+  "executed_checks": {
+    "frozen_input_hash_validation": "passed",
+    "exact_39_390_36_8_counts": "passed",
+    "seven_CPU_bank_and_routing_contract_tests": "passed",
+    "F1170_G1_16_G2_382new_8reuse_accounting": "passed",
+    "Python_AST_validation": "passed",
+    "private_absolute_path_scan": "passed",
+    "real_E9_checkpoint_loaded": "passed",
+    "real_GPU_20_action_cache_preflight": "passed",
+    "single_real_LIBERO_rollout": "passed",
+    "independent_CPU_rollout_audit": "passed"
+  },
+  "not_executed": [
+    "F model generation and 1170 fresh path outcomes",
+    "G1 real 16-environment interface diagnostic",
+    "G2 real 382-new plus eight-current-run-reused TRIM outcomes",
+    "Semantic adjudication of newly generated instructions"
+  ],
+  "new_training_updates": 0,
+  "new_model_calls": "one text-only probe and one rollout smoke, plus fixed-observation preflight forwards; no full evaluation",
+  "new_simulator_environments": 1,
+  "remaining_execution_prerequisites": [
+    "Verified local pinned P0/VLM snapshots including processors and tokenizer",
+    "Complete selected 126-tensor E-stage adapter",
+    "Pinned CUDA/LIBERO/MuJoCo/OSMesa runtime with the active six task/init assets",
+    "Processed fixed training observation and two float32 noise tensors"
+  ],
+  "historical_scores_are_not_new_results": true,
+  "real_smoke_reference": "../validation.json"
+}

@@ -1,0 +1,543 @@
+{
+  "schema_version": 1,
+  "stage": "action-training",
+  "title": "Frozen-language action-expert LoRA with paired original/rewrite Flow Matching",
+  "status": "historical_evidence_packaged_no_new_model_execution",
+  "evidence_type": "Original protocol and completed audits plus a deidentified 900-row loss export.",
+  "metrics": {
+    "train_episodes": 112,
+    "train_observations": 16035,
+    "action_mappings": 27,
+    "updates": 6000,
+    "exposures": 48000,
+    "flow_before": 0.24405490958532836,
+    "flow_after": 0.06894846846935926,
+    "flow_relative_reduction": 0.7174878858757276,
+    "independent_flow_cells": 900
+  },
+  "lineage": {
+    "parent": "B15 same-language model",
+    "parent_adapter_sha256": "574633963b882f8fac35cdee77448565e7eb6529c44a907bd4b574a0cfa5b66d",
+    "action_endpoint": "C6000 fixed in advance",
+    "endpoint_adapter_sha256": "74ad3f69843a7d79b1a7eb1505e00ae7b004e2d5c086408f9660585e5149191d",
+    "subsequent_stage": "E9 updates shared language LoRA after C; the action training described here does not use E9 generated English.",
+    "source_ids": [
+      "c_protocol",
+      "c_summary"
+    ]
+  },
+  "datasets": {
+    "upstream_repo": "lerobot/libero",
+    "upstream_revision": "a1aaacb7f6cd6ee5fb43120f673cebb0cfea7dd4",
+    "split_unit": "complete demonstration episode",
+    "train_episodes": 112,
+    "train_observations": 16035,
+    "development_episodes": 12,
+    "development_observations": 36,
+    "development_observation_rule": "First, middle and last frame of each development episode; four episodes per task.",
+    "held_out_test_episodes": 12,
+    "held_out_test_used_for_this_Flow_curve": false,
+    "numeric_train_plus_development_frames": 17746,
+    "image_observations_cached": 16071,
+    "training_action_instruction_bindings": 27,
+    "binding_language_counts": {
+      "en": 15,
+      "zh": 12
+    },
+    "binding_scope": "Only approved demonstrated training instructions; no negative language example is paired with an action.",
+    "per_task_training": [
+      {
+        "internal_task_id": 0,
+        "dataset_task_index": 24,
+        "episodes": 36,
+        "observations": 5606
+      },
+      {
+        "internal_task_id": 1,
+        "dataset_task_index": 22,
+        "episodes": 37,
+        "observations": 5271
+      },
+      {
+        "internal_task_id": 2,
+        "dataset_task_index": 26,
+        "episodes": 39,
+        "observations": 5158
+      }
+    ],
+    "source_ids": [
+      "shared_data_metadata",
+      "data_prepare_code",
+      "c_map",
+      "c_preflight"
+    ]
+  },
+  "inputs": {
+    "rgb_views": 2,
+    "rgb_shape_per_view": [
+      3,
+      256,
+      256
+    ],
+    "native_image_preprocessing_resolution": 512,
+    "state_dimensions": 8,
+    "environment_action_dimensions": 7,
+    "model_action_dimensions": 32,
+    "prediction_chunk": 50,
+    "demonstration_frequency_hz": 10,
+    "visual_cache": {
+      "shape": [
+        16071,
+        2,
+        64,
+        960
+      ],
+      "dtype": "float32",
+      "vision_and_connector_frozen": true
+    },
+    "padding": "Repeat final available action within its own episode and carry action_is_pad into the native policy; never borrow targets from the next episode.",
+    "source_ids": [
+      "formal_data_code",
+      "vision_cache_metadata"
+    ]
+  },
+  "training": {
+    "objective": "Native Flow Matching regression as behavior cloning; no reward or PPO, and no action-token cross-entropy.",
+    "trainable": "64 action expert LoRA tensors only",
+    "frozen": "62 shared language LoRA tensors, pretrained backbone, vision, connector, embedding, LM head and auxiliary text tail",
+    "complete_adapter_tensors_saved": 126,
+    "lora_rank": 32,
+    "lora_alpha": 16,
+    "lora_dropout": 0.0,
+    "optimizer": "AdamW",
+    "learning_rate": 0.0001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.0,
+    "clip_norm": 1.0,
+    "micro_batch": 1,
+    "accumulation": 8,
+    "seed": 20261018,
+    "phases": 2,
+    "updates_per_phase": 3000,
+    "total_updates": 6000,
+    "total_exposures": 48000,
+    "optimizer_reinitialized_each_phase": true,
+    "warmup_updates_per_phase": 150,
+    "schedule_per_phase": "Linear warmup then cosine to zero",
+    "view_exposures": {
+      "original": 24000,
+      "approved_same_language_rewrite": 24000
+    },
+    "view_pairing": "The same 24000 observation/action/noise/time positions are traversed twice; the second phase always uses the opposite text view at each position.",
+    "model_generated_rewrite_in_action_training": false,
+    "temporary_engineering_update_inherited": false,
+    "endpoint_selection": "Step 6000 fixed; not selected by robot wins or the lowest later test loss.",
+    "source_ids": [
+      "c_protocol",
+      "action_inputs",
+      "action_train",
+      "c_summary"
+    ]
+  },
+  "evaluation": {
+    "checkpoints": [
+      {
+        "step": 0,
+        "macro_flow_loss": 0.24405490958532836,
+        "stratum_means": {
+          "task0_canonical": 0.04300616334270065,
+          "task0_en": 0.14302160220298296,
+          "task0_zh": 0.46128105209209025,
+          "task2_canonical": 0.02331622689962387,
+          "task2_en": 0.12138780565389122,
+          "task2_zh": 0.648039047451069,
+          "task1_canonical": 0.017741166637279093,
+          "task1_en": 0.12134553933477339,
+          "task1_zh": 0.6173555826535448
+        },
+        "cases": 180,
+        "source_id": "flow_0"
+      },
+      {
+        "step": 1000,
+        "macro_flow_loss": 0.08594891132950713,
+        "stratum_means": {
+          "task0_canonical": 0.0445958777757672,
+          "task0_en": 0.09479990735417232,
+          "task0_zh": 0.15539445675676689,
+          "task2_canonical": 0.0406114135015135,
+          "task2_en": 0.07285173990142842,
+          "task2_zh": 0.1340514951540778,
+          "task1_canonical": 0.038147080359825246,
+          "task1_en": 0.10135991739419599,
+          "task1_zh": 0.09172831376781687
+        },
+        "cases": 180,
+        "source_id": "flow_1000"
+      },
+      {
+        "step": 3000,
+        "macro_flow_loss": 0.07544296709561928,
+        "stratum_means": {
+          "task0_canonical": 0.0432243364242216,
+          "task0_en": 0.08778839096582185,
+          "task0_zh": 0.12183364793114985,
+          "task2_canonical": 0.040532204400127135,
+          "task2_en": 0.06557297749289621,
+          "task2_zh": 0.10629183317845066,
+          "task1_canonical": 0.03722999821184203,
+          "task1_en": 0.09189789676262687,
+          "task1_zh": 0.08461541849343727
+        },
+        "cases": 180,
+        "source_id": "flow_3000"
+      },
+      {
+        "step": 4000,
+        "macro_flow_loss": 0.07092438351375879,
+        "stratum_means": {
+          "task0_canonical": 0.03909087320789695,
+          "task0_en": 0.07890725259979565,
+          "task0_zh": 0.11057420881115831,
+          "task2_canonical": 0.039432712364941835,
+          "task2_en": 0.06326663412619382,
+          "task2_zh": 0.09775445191189647,
+          "task1_canonical": 0.039345317461993545,
+          "task1_en": 0.09188109871077661,
+          "task1_zh": 0.07806690242917587
+        },
+        "cases": 180,
+        "source_id": "flow_4000"
+      },
+      {
+        "step": 6000,
+        "macro_flow_loss": 0.06894846846935926,
+        "stratum_means": {
+          "task0_canonical": 0.04304530050527925,
+          "task0_en": 0.08403369326454897,
+          "task0_zh": 0.09915707629018773,
+          "task2_canonical": 0.04203536671896776,
+          "task2_en": 0.06310094279857974,
+          "task2_zh": 0.09024065271175156,
+          "task1_canonical": 0.03779147221939638,
+          "task1_en": 0.085497583495453,
+          "task1_zh": 0.07563412822006892
+        },
+        "cases": 180,
+        "source_id": "flow_6000"
+      }
+    ],
+    "items_per_checkpoint": 180,
+    "development_observations": 36,
+    "text_views_per_observation": 5,
+    "text_view_definition": "One official canonical instruction, two English expressions and two Chinese expressions.",
+    "Flow_time": 0.5,
+    "noise": "Fixed per-observation audit generator seed; reused across all five texts and checkpoints.",
+    "strata": 9,
+    "macro_formula": "For task t in {0,1,2} and group g in {canonical,en,zh}, mean the per-item losses within (t,g), then take the unweighted mean of the nine group means.",
+    "stratum_item_counts_per_checkpoint": {
+      "canonical_per_task": 12,
+      "en_per_task": 24,
+      "zh_per_task": 24
+    },
+    "raw_180_item_mean_is_macro": false,
+    "independent_audit": "Fresh process reloads each complete checkpoint and reproduces the original 180-cell result exactly; five checkpoints give 900 cells, not 900 independent episodes.",
+    "language_retention": "C6000 decision84/rewrite48 outputs and 132 CE items equal B15; it does not repair B15 semantic errors.",
+    "source_ids": [
+      "formal_data_code",
+      "c_audit",
+      "c_language_audit",
+      "c_final"
+    ]
+  },
+  "claims": [
+    {
+      "id": "train_episodes",
+      "value": 112,
+      "unit": "demonstration episodes",
+      "denominator": null,
+      "split": "training",
+      "source_ids": [
+        "shared_data_metadata"
+      ],
+      "note": "Episode split, not a frame-random split."
+    },
+    {
+      "id": "train_observations",
+      "value": 16035,
+      "unit": "observations",
+      "denominator": null,
+      "split": "training",
+      "source_ids": [
+        "shared_data_metadata"
+      ],
+      "note": "Observations are temporally correlated within 112 episodes."
+    },
+    {
+      "id": "action_bindings",
+      "value": 27,
+      "unit": "approved instruction bindings",
+      "denominator": null,
+      "split": "training",
+      "source_ids": [
+        "c_map",
+        "c_preflight"
+      ],
+      "note": "15 English and 12 Chinese; not 27 independent physical tasks."
+    },
+    {
+      "id": "updates",
+      "value": 6000,
+      "unit": "optimizer updates",
+      "denominator": null,
+      "split": "formal training",
+      "source_ids": [
+        "c_summary",
+        "c_audit"
+      ],
+      "note": "Two fresh-optimizer phases of 3000 each."
+    },
+    {
+      "id": "exposures",
+      "value": 48000,
+      "unit": "microbatch exposures",
+      "denominator": null,
+      "split": "formal training",
+      "source_ids": [
+        "c_summary",
+        "c_audit"
+      ],
+      "note": "24000 original and 24000 approved rewrite exposures; repeated observations are not new demonstrations."
+    },
+    {
+      "id": "macro_flow_before",
+      "value": 0.24405490958532836,
+      "unit": "offline Flow loss",
+      "denominator": 180,
+      "split": "development at action step 0",
+      "source_ids": [
+        "flow_0"
+      ],
+      "note": "This baseline already has B15 language training; it is not bare P0."
+    },
+    {
+      "id": "macro_flow_after",
+      "value": 0.06894846846935926,
+      "unit": "offline Flow loss",
+      "denominator": 180,
+      "split": "development at fixed action step 6000",
+      "source_ids": [
+        "flow_6000"
+      ],
+      "note": "Macro over nine task/text groups, not robot success."
+    },
+    {
+      "id": "relative_flow_loss_reduction",
+      "value": 0.7174878858757276,
+      "unit": "fraction",
+      "denominator": null,
+      "split": "same offline development bank",
+      "source_ids": [
+        "flow_0",
+        "flow_6000"
+      ],
+      "note": "Approximately 71.7%; not every stratum improved."
+    },
+    {
+      "id": "independent_recomputed_cells",
+      "value": 900,
+      "unit": "loss evaluations",
+      "denominator": null,
+      "split": "five independently reloaded checkpoints",
+      "source_ids": [
+        "c_audit",
+        "c_final"
+      ],
+      "note": "Five times 180 correlated cells, not 900 trajectories."
+    }
+  ],
+  "source_artifacts": [
+    {
+      "id": "c_protocol",
+      "file": "source-artifacts/action/training-protocol.json",
+      "sha256": "cef83e7a21a20f87553f2369040e3ef5c19419a1e002ca31de686e8443db0803",
+      "availability": "provenance_only_not_bundled",
+      "description": "Frozen C6000 budget, dual-view schedule, optimizer, parent and candidate audit protocol."
+    },
+    {
+      "id": "c_summary",
+      "file": "source-artifacts/action/final-summary.json",
+      "sha256": "7383c23572aa7ebac6d1093f6adc656b7339994d3bffe59f01852e9f5e6ee7c9",
+      "availability": "provenance_only_not_bundled",
+      "description": "Completed training, view counts and five recorded checkpoint metrics."
+    },
+    {
+      "id": "c_map",
+      "file": "source-artifacts/action/action-map.json",
+      "sha256": "767c0cf72ef3139285b1cc593f2bd580caa5262eb8e8f8493129ccb58952c062",
+      "availability": "provenance_only_not_bundled",
+      "description": "Original 27 approved action-demonstration instruction bindings; texts not bundled."
+    },
+    {
+      "id": "c_audit",
+      "file": "source-artifacts/action/independent-audit-result.json",
+      "sha256": "4a93bd9baea76196877425ce54d62743a3767be883df0d892162f793554e4368",
+      "availability": "provenance_only_not_bundled",
+      "description": "Original independent reload of five checkpoints, exact 900-cell Flow recomputation and frozen-language checks."
+    },
+    {
+      "id": "c_final",
+      "file": "source-artifacts/action/final-verification.json",
+      "sha256": "f31df163e811223274654c7f808240ff9bc1b9b38a36de761fc55a8ffcb389fe",
+      "availability": "provenance_only_not_bundled",
+      "description": "Original final CPU history/optimizer and delivery evidence verification; no new forward in this packaging task."
+    },
+    {
+      "id": "c_language_audit",
+      "file": "source-artifacts/action/language-retention-audit-result.json",
+      "sha256": "5652d2aa49dc0bd30c8f2cc3d8a0f8dafb84d6648714b9c923a79c1cecf9b7cb",
+      "availability": "provenance_only_not_bundled",
+      "description": "Original 84 decision and 48 rewrite output retention against B15."
+    },
+    {
+      "id": "action_inputs",
+      "file": "source-artifacts/action/action-training-inputs.py",
+      "sha256": "f7d125747468eca54a7c1151c90b6125295050743091c5be9ea360d2052bf526",
+      "availability": "provenance_only_not_bundled",
+      "description": "Complementary view selection over identical frozen observation/action/noise/time positions."
+    },
+    {
+      "id": "action_train",
+      "file": "source-artifacts/action/action-train.py",
+      "sha256": "ea98a3dd3a26dc1df256f6d307bdfb628af42d727a33c64953cb07387625a85e",
+      "availability": "provenance_only_not_bundled",
+      "description": "Two new AdamW instances, 3000 updates each, accumulation eight and fixed checkpoints."
+    },
+    {
+      "id": "formal_data_code",
+      "file": "source-artifacts/action/formal-data-runtime.py",
+      "sha256": "aa5818e88c82707d22b044770d377ebf45b195f528f366de4528d2fb555858a2",
+      "availability": "provenance_only_not_bundled",
+      "description": "Episode-tail padding marker and exact nine-stratum offline macro definition."
+    },
+    {
+      "id": "data_prepare_code",
+      "file": "source-artifacts/action/prepare-demonstration-data.py",
+      "sha256": "6dcfa300a8937158b362a263baa33cf88145e9c6094e9a258b2770036a4b66dc",
+      "availability": "provenance_only_not_bundled",
+      "description": "Original episode-level split and fixed development observation construction."
+    },
+    {
+      "id": "c_preflight",
+      "file": "source-artifacts/action/data-preflight.json",
+      "sha256": "c0e6aa4a029f37e15d336d6609fad18bc0815124f775f5d904608239439c9e24",
+      "availability": "provenance_only_not_bundled",
+      "description": "Original 24000-position checks and 27 demonstrated instruction bindings."
+    },
+    {
+      "id": "c_engineering",
+      "file": "source-artifacts/action/engineering-result.json",
+      "sha256": "9429613335089de14f0d79908bec2a5443d1fa887f6866476bbe46c555227eb1",
+      "availability": "provenance_only_not_bundled",
+      "description": "Temporary one-update original-image/cache verification; original cases are English, not proof of Chinese bitwise equivalence."
+    },
+    {
+      "id": "c_reload",
+      "file": "source-artifacts/action/engineering-reload-result.json",
+      "sha256": "67d7be5982d914ff9aec7df61dd19d78ec2f5bdd35a4ebecb97c43556d58cb2c",
+      "availability": "provenance_only_not_bundled",
+      "description": "Independent optimizer/loss reload before clean formal training."
+    },
+    {
+      "id": "flow_0",
+      "file": "source-artifacts/action/step-0-offline-validation.json",
+      "sha256": "552d5b5dfb53a6e9effdd6a6aa9a52ee64f04ba10d7bc188cbe4de4d7e0ea044",
+      "availability": "provenance_only_not_bundled",
+      "description": "Saved 180-cell original offline loss audit; only deidentified loss scalars are exported."
+    },
+    {
+      "id": "flow_1000",
+      "file": "source-artifacts/action/step-1000-offline-validation.json",
+      "sha256": "cf56f7bc4c89369bc5cb162fa946cf37d5c1f6eed6aac4ebf40002b1e292324e",
+      "availability": "provenance_only_not_bundled",
+      "description": "Saved 180-cell original offline loss audit; only deidentified loss scalars are exported."
+    },
+    {
+      "id": "flow_3000",
+      "file": "source-artifacts/action/step-3000-offline-validation.json",
+      "sha256": "23fdf191876dbb0c6a9e0467762e9a4291a92fafb2930ebbb75bad46ade81c66",
+      "availability": "provenance_only_not_bundled",
+      "description": "Saved 180-cell original offline loss audit; only deidentified loss scalars are exported."
+    },
+    {
+      "id": "flow_4000",
+      "file": "source-artifacts/action/step-4000-offline-validation.json",
+      "sha256": "2bcfb6cbca26c7c6b659d84a847c7a18bcb981f962f21f8627c8df227b162f80",
+      "availability": "provenance_only_not_bundled",
+      "description": "Saved 180-cell original offline loss audit; only deidentified loss scalars are exported."
+    },
+    {
+      "id": "flow_6000",
+      "file": "source-artifacts/action/step-6000-offline-validation.json",
+      "sha256": "58b2935159debec0dd8f3a7fd8351227c00db5153fb543b5daaf6e0427104f07",
+      "availability": "provenance_only_not_bundled",
+      "description": "Saved 180-cell original offline loss audit; only deidentified loss scalars are exported."
+    },
+    {
+      "id": "shared_data_metadata",
+      "file": "source-artifacts/action/shared-data-protocol.json",
+      "sha256": "062856668148fad6cbf8f3e30169a09cb4b908c419b5b5c6ef1b5a95c566f0f8",
+      "availability": "provenance_only_not_bundled",
+      "description": "Original data preparation metadata; SHA and scalar counts independently read from the historical metadata file without loading observations."
+    },
+    {
+      "id": "vision_cache_metadata",
+      "file": "source-artifacts/action/vision-cache-metadata.json",
+      "sha256": "56f2c6288d2e2ef94ef53ed8b02a9c62d666faa85f49d4bb48f082973087b5c6",
+      "availability": "provenance_only_not_bundled",
+      "description": "Original frozen visual-cache metadata: float32 shape 16071 x 2 x 64 x 960; cache arrays not read or shipped."
+    }
+  ],
+  "derived_artifacts": [
+    {
+      "id": "action_flow_loss_export",
+      "file": "results/action-flow.csv",
+      "sha256": "30ea904ade3b70af0829e6426e3cca523ee042e84a68902d94f5762ab47d178f",
+      "rows": 900,
+      "fields": [
+        "step",
+        "item_key",
+        "task_id",
+        "language_or_canonical",
+        "flow_loss"
+      ],
+      "source_ids": [
+        "flow_0",
+        "flow_1000",
+        "flow_3000",
+        "flow_4000",
+        "flow_6000"
+      ],
+      "deidentification": "item_key is the stable saved-audit row position 1..180; original observation, episode, frame and text IDs are not released."
+    }
+  ],
+  "provenance_policy": "source_artifacts.file values are descriptive project-relative aliases; originals are not bundled. Only derived scalar loss rows and compact summaries are public.",
+  "assumptions": [
+    "The 12 held-out demonstration test episodes are stated in the preserved split documentation; they were not loaded for this Flow curve.",
+    "Public item_key preserves cross-checkpoint pairing but cannot reconstruct a raw observation or original instruction.",
+    "Action-tail padding is carried through the native policy; the release does not substitute a custom loss reduction for the historical implementation."
+  ],
+  "limitations": [
+    "This is a small three-task, previously used development bank, not an independent robot-success test.",
+    "The canonical-English strata are not uniformly improved; the headline is a nine-stratum macro reduction.",
+    "Observation/text cells share episodes, observations and noise; 900 recomputations are an audit count, not independent statistical samples.",
+    "Frozen-language cache equivalence engineering used eight English cases and should not be described as bitwise proof for all Chinese inputs.",
+    "Demonstrations are 10 Hz; later closed-loop simulation used a historical 20 Hz/execute10 setting, not an end-to-end real-time speed claim.",
+    "Raw RGB/state/actions, upstream datasets, model weights and original identifiers are absent. Full historical GPU replay requires separately obtained upstream dependencies and original runtime assets.",
+    "No new model or environment execution was performed during portfolio packaging."
+  ]
+}

@@ -1,0 +1,1236 @@
+{
+  "schema_version": 1,
+  "study_id": "b17-repair40-dpo-confirmation",
+  "artifact_scope": "language-only_ablation_and_fixed-checkpoint_confirmation",
+  "provenance": [
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_minimal_repair40_v1/training_protocol.json",
+      "sha256": "3dcbd040669e63711b174ea8aafe699be1871ca12dc33e7d1f44186c99a65bc4"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_minimal_repair40_v1/objective_v1.py",
+      "sha256": "bdbf9764a7fa5449e8efb760034443ca4a9c74612f036cb600cc6acc27492913"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_minimal_repair40_v1/preference_loss.py",
+      "sha256": "21a1b640f8a212dcde2440989a4da492b9d86db6ada311d208bdb9215509a257"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_minimal_repair40_v1/assistant_repair_review.json",
+      "sha256": "6d137ed8dda29e3f84ba8bed03ec6787a23987b383f73ba20faaa99c1ebaa5ab"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_minimal_repair40_v1/repair_reference/result.json",
+      "sha256": "ac2eebc75d418985e3130bf38a1e845212c064b87a52a3228d10850dd020cad0"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_minimal_repair40_v1/review/scores.json",
+      "sha256": "67cd77af688afd583eb9a8ef316c1d1da5861b00e3cd00bb88222170fc6f06ea"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_minimal_repair40_v1/cpu_verification.json",
+      "sha256": "8b6c9d639cab82437bf5fbdfcf62aeab51ccf9a3d250cf25f9ba0bd41bb0251a"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_minimal_repair40_v1/final_verification.json",
+      "sha256": "50e2b564ce1d89994c258dead8f50bd54f9b0ca4e206dbd6b2d0ec0720341f10"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/protocol.json",
+      "sha256": "c786b30b0507506e2ce7a1d402abb7a33b4a60680298fed5e40719ab651e7697"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/data.json",
+      "sha256": "eda8abf5957231967dd3c06bb02867b95f0b002f0ee37673e36c2f707b94a200"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/novelty_check.json",
+      "sha256": "9fa76b82bf002a8c8f491f5ec4cb65a9cb4458aee6a0517cd410017a7a626506"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/review_rubric.json",
+      "sha256": "4d662ec16ffe8025928bc38d8f97d0ebd9341528c92d444eaa0650d380f24e5d"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/review/assistant_semantic_review.json",
+      "sha256": "13ac5ed3c3929cb3a305eeb2c61b4d1983a305a5311abb4620fe67135b4c20c3"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/review/scores.json",
+      "sha256": "1951d7029023daab946fe2a7a8c95dc26e59cd79ca2c30eb0f4e8075fd9128cc"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/paired_analysis.json",
+      "sha256": "a06c7ba82b4164ce6ae47ae6013b043bd1f616aea1e653e12b015287c7d08850"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/analysis_helpers_v1.py",
+      "sha256": "6a91a39ccc5bcb6499f97f90e584c65986f631b67637bedc2571f7ef774fa6a7"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/cpu_verification.json",
+      "sha256": "4b881821388bc434d212f7487113fb04647ce7c25814a10590c8da3de3288482"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/final_verification.json",
+      "sha256": "a23d185fb3adc8d6fd371a3dd8a7703e3c544e32663a75c3b866414ed4618f0c"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/audits/BASE_seed20261120_step0/records.json",
+      "sha256": "b8e38af471e8081397d8609f760cf403108a42f5bdc136b4d76c420dc23e71d3"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/audits/BASE_seed20261120_step0/result.json",
+      "sha256": "f63f0d46214610e91e1e61d104c9ee8980a8616a23ed723764292838018b28ac"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/audits/SFT_MATCHED_seed20261123_step95/records.json",
+      "sha256": "7a02249b268d073e5eab815945cc61c2f8299a93401d2bfaaa0b30895f4e1583"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/audits/SFT_MATCHED_seed20261123_step95/result.json",
+      "sha256": "224b04dc9eb2206baf9b828507ecc797890b7bc923d9bfc45c453c6086cfd029"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/audits/NATIVE40_LOW_seed20261123_step95/records.json",
+      "sha256": "c7d4b43dbd365ff6bf3f48ab26a3ccb28ad19e7ec9669190f07e57dad61df17f"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/audits/NATIVE40_LOW_seed20261123_step95/result.json",
+      "sha256": "a7719eaefe743f4f23e6af801b30691d69ad9966106847384e59fd59feea7bc8"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/audits/SFT_REPAIR_seed20261123_step95/records.json",
+      "sha256": "8f816eb6045c20ddcbe4e5039b1a94122c1c0ee643a47aff573f4b9d928f86a2"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/audits/SFT_REPAIR_seed20261123_step95/result.json",
+      "sha256": "3f723615d688159846a930a27967d7a0f2f6f0b0ea48fc1cab119d41edfa0892"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/audits/DPO_REPAIR_seed20261123_step95/records.json",
+      "sha256": "51fe9998f2dbd6b314e76a9214f52e8a20789a0a17ec041dc9b94c4340c5672e"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/audits/DPO_REPAIR_seed20261123_step95/result.json",
+      "sha256": "973525d0bdf49a9013c8864c5447d14e9707d168867efade970efb4f40d5067b"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/audits/SFT_MATCHED_seed20261124_step95/records.json",
+      "sha256": "1d05406de8b180191b2dd877430544f4f30e3090aaa1b1e0f982ad9ee4252a0d"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/audits/SFT_MATCHED_seed20261124_step95/result.json",
+      "sha256": "66657ca3857dd30d3d77c1cd4fd6a109da151f793ea8f8de63785c73cb189f49"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/audits/NATIVE40_LOW_seed20261124_step95/records.json",
+      "sha256": "1c48e7f4c58325d9433df662d95ddede58be42abf9ab5842ec78fa9b95d11b2d"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/audits/NATIVE40_LOW_seed20261124_step95/result.json",
+      "sha256": "a696468263476186abbbf91ef58df0f40871579d76d5815f7d58286bb0df8dd2"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/audits/SFT_REPAIR_seed20261124_step95/records.json",
+      "sha256": "5a07425a4c7dc4630575742a157ca4c9bd7a1f9e5334a845c66ba7e5b03fd5ea"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/audits/SFT_REPAIR_seed20261124_step95/result.json",
+      "sha256": "16cef63a5f79e657b200502bf8f83c59efefe6de25e393ee870eb15b51621941"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/audits/DPO_REPAIR_seed20261124_step95/records.json",
+      "sha256": "99dc9e1505d9fade9c53a086d71d1bd8963b6e2e212bb19eeb3114a7d3a49450"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/audits/DPO_REPAIR_seed20261124_step95/result.json",
+      "sha256": "5c666420cb6d2663e3b1a1a022f7ca7ab7837df3b0b16e9c7b76a4ccfd622cbe"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/audits/SFT_MATCHED_seed20261125_step95/records.json",
+      "sha256": "1572fe311a7ecd56a86c672f98e6e4c726e0dbd6c47ff9f4863291bddca42112"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/audits/SFT_MATCHED_seed20261125_step95/result.json",
+      "sha256": "5df03eff28a0ddf1887a664471a4a7a778e4354e54525ad1362111db646a4461"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/audits/NATIVE40_LOW_seed20261125_step95/records.json",
+      "sha256": "b7ef5596739836471d6a97a41ac68e3ee4d4a65d2687586078f715b083d30b4d"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/audits/NATIVE40_LOW_seed20261125_step95/result.json",
+      "sha256": "8499ef6f63f6fe173f561bef542fefcee158b1d71fda6c3117f2977ed5e3644b"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/audits/SFT_REPAIR_seed20261125_step95/records.json",
+      "sha256": "efe5a98e4d5a283f99ebe6955a3b48d507c59b5ea2bdf26a40f77cf7c8edad5e"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/audits/SFT_REPAIR_seed20261125_step95/result.json",
+      "sha256": "5d8173139d4d496184e8a5a660797cdd14f00cdbfc256af71a124221fac8bf9e"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/audits/DPO_REPAIR_seed20261125_step95/records.json",
+      "sha256": "a66df189fb07a6ea685b9847ad171bf503c6264254749b90b884e9f5964fe3b7"
+    },
+    {
+      "descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_repair40_unseen_v1/audits/DPO_REPAIR_seed20261125_step95/result.json",
+      "sha256": "657482620c0ff312a4b997df847665df942dd8d378e2da6b4697cbf45f076f00"
+    }
+  ],
+  "design": {
+    "reference": "frozen B17 same-language rewrite SFT checkpoint",
+    "reference_adapter_sha256": "c343a1e9b705a6232141ac648e942ec89c1cb6141975321302079d2de9bc0df0",
+    "same_start_for_all_arms": true,
+    "additional_sft_before_branch": false,
+    "trainable_language_lora_tensors": 62,
+    "frozen_expert_lora_tensors": 64,
+    "saved_adapter_tensors": 126,
+    "tokenizer_vocabulary_size": 49280,
+    "judgment_training_sources": 171,
+    "rewrite_training_sources": 189,
+    "active_preference_sources": 40,
+    "inactive_preference_sources": 13,
+    "stable_gold_prefix_kl_teachers": 338,
+    "chosen_packages": {
+      "ORIGINAL": "accepted native model output",
+      "REPAIR": "assistant-authored necessary semantic repair of actual rejected output"
+    },
+    "repair_type_counts": {
+      "multiple_relations": 12,
+      "restore_destination": 10,
+      "local_phrase_replacement": 12,
+      "remove_wrong_extra_action": 6
+    },
+    "repair_chosen_equal_native_count": 6,
+    "repair_is_mathematical_minimum_edit": false,
+    "repair_is_model_generated": false,
+    "ce_weights_on_active_sources": [
+      0.5,
+      0.5
+    ],
+    "other_rewrite_gold_only_sources": 149,
+    "ce_matched_within_chosen_package": true,
+    "ce_identical_between_chosen_packages": false,
+    "judgment_ce_weight": 1.0,
+    "rewrite_ce_weight": 1.0,
+    "gold_prefix_forward_kl_weight": 1.0,
+    "dpo_beta": 0.1,
+    "dpo_weight": 0.22641509433962265,
+    "dpo_weight_expression": "0.3 * 40 / 53",
+    "dpo_log_probability": "sum over full completion including EOS; prompt/padding masked",
+    "full_chosen_and_rejected_gradients": true,
+    "kl_teacher": "frozen B17; full vocabulary on original gold answer prefixes only",
+    "optimizer": {
+      "name": "AdamW",
+      "learning_rate": 5e-06,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.0,
+      "gradient_clip": 1.0,
+      "microbatch": 1,
+      "gradient_accumulation": 4,
+      "final_accumulation_group": 2
+    },
+    "per_run_updates": 95,
+    "per_run_exposures": 378,
+    "per_run_decision_exposures": 189,
+    "per_run_rewrite_exposures": 189,
+    "evaluated_step": 95,
+    "step48_not_selected": true,
+    "logical_training_runs": 12,
+    "new_training_runs": 6,
+    "reused_control_runs": 6,
+    "new_formal_updates": 570,
+    "new_formal_exposures": 2268,
+    "reused_control_updates": 570,
+    "reused_control_exposures": 2268,
+    "separate_engineering_updates": 2,
+    "separate_engineering_exposures": 14,
+    "new_reference_forward_calls": 34,
+    "reused_reference_scores": 6,
+    "compute_matched_claim": false
+  },
+  "evaluation": {
+    "split": "new expressions for already shared objects and basket-placement semantics",
+    "fixed_models": 13,
+    "positive_originals": 72,
+    "negative_originals": 36,
+    "judgments_per_model": 108,
+    "rewrites_per_model": 72,
+    "actual_generate_calls": 2340,
+    "new_training_updates": 0,
+    "robot_environments": 0,
+    "positive_review_mappings": 936,
+    "prompt_language": "English",
+    "rewrite_language": "EN->EN; ZH->ZH",
+    "greedy": true,
+    "decision_max_new_tokens": 8,
+    "rewrite_max_new_tokens": 128,
+    "context_tokens": 768,
+    "eos_required": true,
+    "incomplete_is_model_failure_without_retry": true,
+    "negative_false_execute_is_text_only": true,
+    "false_refusal_rewrite_is_oracle_only": true,
+    "review": "model-identity-hidden assistant semantic review; not independent human evaluation or exact-gold matching",
+    "core_semantics": "named object and imperative basket-interior operation; normal pickup may be implicit; repeated same target allowed",
+    "explicit_constraints_reported_separately": true,
+    "dataset_author_knows_historical_error_types": true,
+    "objects_shared": true,
+    "semantics_shared": true,
+    "novelty_check": "no normalized original or object-masked-template collision with the audited historical corpus",
+    "post_test_training_or_selection": false,
+    "csv_path": "results/dpo-confirmation.csv",
+    "csv_sha256": "f2e06a78e1759c1aa9bfb7bbfec9dc986b65f533eff8f90099330cf99d2e08bc",
+    "csv_rows": 1404,
+    "csv_positive_rows": 936,
+    "csv_boolean_encoding": "0/1; blank semantic labels on negatives",
+    "csv_source_key_definition": "1-based fixed source order; identical across all models; no original instruction text exported",
+    "positive_bootstrap_clusters": 12,
+    "bootstrap_seed": 20261201,
+    "bootstrap_samples": 10000,
+    "bootstrap_conditional_on_fixed_training_seeds": true
+  },
+  "arms": [
+    {
+      "arm": "ORIGINAL_SFT",
+      "source_experiment_arm": "SFT_MATCHED",
+      "uses_dpo": false,
+      "chosen_package": "ORIGINAL",
+      "dpo_coefficient": 0.0
+    },
+    {
+      "arm": "ORIGINAL_DPO",
+      "source_experiment_arm": "NATIVE40_LOW",
+      "uses_dpo": true,
+      "chosen_package": "ORIGINAL",
+      "dpo_coefficient": 0.22641509433962265
+    },
+    {
+      "arm": "REPAIR_SFT",
+      "source_experiment_arm": "SFT_REPAIR",
+      "uses_dpo": false,
+      "chosen_package": "REPAIR",
+      "dpo_coefficient": 0.0
+    },
+    {
+      "arm": "REPAIR_DPO",
+      "source_experiment_arm": "DPO_REPAIR",
+      "uses_dpo": true,
+      "chosen_package": "REPAIR",
+      "dpo_coefficient": 0.22641509433962265
+    }
+  ],
+  "seeds": [
+    20261123,
+    20261124,
+    20261125
+  ],
+  "models": [
+    {
+      "model_id": "B17",
+      "arm": "BASE",
+      "seed": null,
+      "step": 0,
+      "confirmation": {
+        "positive_denominator": 72,
+        "negative_denominator": 36,
+        "generation_core": 62,
+        "pipeline_core": 62,
+        "judgment_denominator": 108,
+        "judgment_correct": 107,
+        "judgment_format": 107,
+        "positive_false_refuse": 0,
+        "positive_invalid": 0,
+        "negative_correct_refuse": 35,
+        "negative_false_execute": 0,
+        "negative_invalid": 1,
+        "critical_constraints_preserved": 32,
+        "generation_core_by_language": {
+          "en": 28,
+          "zh": 34
+        },
+        "pipeline_core_by_language": {
+          "en": 28,
+          "zh": 34
+        }
+      }
+    },
+    {
+      "model_id": "ORIGINAL_SFT_s20261123",
+      "arm": "ORIGINAL_SFT",
+      "seed": 20261123,
+      "step": 95,
+      "confirmation": {
+        "positive_denominator": 72,
+        "negative_denominator": 36,
+        "generation_core": 65,
+        "pipeline_core": 65,
+        "judgment_denominator": 108,
+        "judgment_correct": 104,
+        "judgment_format": 106,
+        "positive_false_refuse": 0,
+        "positive_invalid": 0,
+        "negative_correct_refuse": 32,
+        "negative_false_execute": 2,
+        "negative_invalid": 2,
+        "critical_constraints_preserved": 34,
+        "generation_core_by_language": {
+          "en": 31,
+          "zh": 34
+        },
+        "pipeline_core_by_language": {
+          "en": 31,
+          "zh": 34
+        }
+      }
+    },
+    {
+      "model_id": "ORIGINAL_DPO_s20261123",
+      "arm": "ORIGINAL_DPO",
+      "seed": 20261123,
+      "step": 95,
+      "confirmation": {
+        "positive_denominator": 72,
+        "negative_denominator": 36,
+        "generation_core": 66,
+        "pipeline_core": 65,
+        "judgment_denominator": 108,
+        "judgment_correct": 106,
+        "judgment_format": 107,
+        "positive_false_refuse": 1,
+        "positive_invalid": 0,
+        "negative_correct_refuse": 35,
+        "negative_false_execute": 0,
+        "negative_invalid": 1,
+        "critical_constraints_preserved": 34,
+        "generation_core_by_language": {
+          "en": 31,
+          "zh": 35
+        },
+        "pipeline_core_by_language": {
+          "en": 30,
+          "zh": 35
+        }
+      }
+    },
+    {
+      "model_id": "REPAIR_SFT_s20261123",
+      "arm": "REPAIR_SFT",
+      "seed": 20261123,
+      "step": 95,
+      "confirmation": {
+        "positive_denominator": 72,
+        "negative_denominator": 36,
+        "generation_core": 65,
+        "pipeline_core": 65,
+        "judgment_denominator": 108,
+        "judgment_correct": 107,
+        "judgment_format": 107,
+        "positive_false_refuse": 0,
+        "positive_invalid": 0,
+        "negative_correct_refuse": 35,
+        "negative_false_execute": 0,
+        "negative_invalid": 1,
+        "critical_constraints_preserved": 33,
+        "generation_core_by_language": {
+          "en": 30,
+          "zh": 35
+        },
+        "pipeline_core_by_language": {
+          "en": 30,
+          "zh": 35
+        }
+      }
+    },
+    {
+      "model_id": "REPAIR_DPO_s20261123",
+      "arm": "REPAIR_DPO",
+      "seed": 20261123,
+      "step": 95,
+      "confirmation": {
+        "positive_denominator": 72,
+        "negative_denominator": 36,
+        "generation_core": 66,
+        "pipeline_core": 66,
+        "judgment_denominator": 108,
+        "judgment_correct": 106,
+        "judgment_format": 108,
+        "positive_false_refuse": 0,
+        "positive_invalid": 0,
+        "negative_correct_refuse": 34,
+        "negative_false_execute": 2,
+        "negative_invalid": 0,
+        "critical_constraints_preserved": 34,
+        "generation_core_by_language": {
+          "en": 31,
+          "zh": 35
+        },
+        "pipeline_core_by_language": {
+          "en": 31,
+          "zh": 35
+        }
+      }
+    },
+    {
+      "model_id": "ORIGINAL_SFT_s20261124",
+      "arm": "ORIGINAL_SFT",
+      "seed": 20261124,
+      "step": 95,
+      "confirmation": {
+        "positive_denominator": 72,
+        "negative_denominator": 36,
+        "generation_core": 66,
+        "pipeline_core": 66,
+        "judgment_denominator": 108,
+        "judgment_correct": 105,
+        "judgment_format": 107,
+        "positive_false_refuse": 0,
+        "positive_invalid": 0,
+        "negative_correct_refuse": 33,
+        "negative_false_execute": 2,
+        "negative_invalid": 1,
+        "critical_constraints_preserved": 34,
+        "generation_core_by_language": {
+          "en": 31,
+          "zh": 35
+        },
+        "pipeline_core_by_language": {
+          "en": 31,
+          "zh": 35
+        }
+      }
+    },
+    {
+      "model_id": "ORIGINAL_DPO_s20261124",
+      "arm": "ORIGINAL_DPO",
+      "seed": 20261124,
+      "step": 95,
+      "confirmation": {
+        "positive_denominator": 72,
+        "negative_denominator": 36,
+        "generation_core": 63,
+        "pipeline_core": 62,
+        "judgment_denominator": 108,
+        "judgment_correct": 106,
+        "judgment_format": 108,
+        "positive_false_refuse": 1,
+        "positive_invalid": 0,
+        "negative_correct_refuse": 35,
+        "negative_false_execute": 1,
+        "negative_invalid": 0,
+        "critical_constraints_preserved": 31,
+        "generation_core_by_language": {
+          "en": 31,
+          "zh": 32
+        },
+        "pipeline_core_by_language": {
+          "en": 30,
+          "zh": 32
+        }
+      }
+    },
+    {
+      "model_id": "REPAIR_SFT_s20261124",
+      "arm": "REPAIR_SFT",
+      "seed": 20261124,
+      "step": 95,
+      "confirmation": {
+        "positive_denominator": 72,
+        "negative_denominator": 36,
+        "generation_core": 65,
+        "pipeline_core": 64,
+        "judgment_denominator": 108,
+        "judgment_correct": 106,
+        "judgment_format": 107,
+        "positive_false_refuse": 1,
+        "positive_invalid": 0,
+        "negative_correct_refuse": 35,
+        "negative_false_execute": 0,
+        "negative_invalid": 1,
+        "critical_constraints_preserved": 31,
+        "generation_core_by_language": {
+          "en": 32,
+          "zh": 33
+        },
+        "pipeline_core_by_language": {
+          "en": 31,
+          "zh": 33
+        }
+      }
+    },
+    {
+      "model_id": "REPAIR_DPO_s20261124",
+      "arm": "REPAIR_DPO",
+      "seed": 20261124,
+      "step": 95,
+      "confirmation": {
+        "positive_denominator": 72,
+        "negative_denominator": 36,
+        "generation_core": 66,
+        "pipeline_core": 66,
+        "judgment_denominator": 108,
+        "judgment_correct": 106,
+        "judgment_format": 108,
+        "positive_false_refuse": 0,
+        "positive_invalid": 0,
+        "negative_correct_refuse": 34,
+        "negative_false_execute": 2,
+        "negative_invalid": 0,
+        "critical_constraints_preserved": 33,
+        "generation_core_by_language": {
+          "en": 32,
+          "zh": 34
+        },
+        "pipeline_core_by_language": {
+          "en": 32,
+          "zh": 34
+        }
+      }
+    },
+    {
+      "model_id": "ORIGINAL_SFT_s20261125",
+      "arm": "ORIGINAL_SFT",
+      "seed": 20261125,
+      "step": 95,
+      "confirmation": {
+        "positive_denominator": 72,
+        "negative_denominator": 36,
+        "generation_core": 64,
+        "pipeline_core": 63,
+        "judgment_denominator": 108,
+        "judgment_correct": 106,
+        "judgment_format": 107,
+        "positive_false_refuse": 1,
+        "positive_invalid": 0,
+        "negative_correct_refuse": 35,
+        "negative_false_execute": 0,
+        "negative_invalid": 1,
+        "critical_constraints_preserved": 34,
+        "generation_core_by_language": {
+          "en": 30,
+          "zh": 34
+        },
+        "pipeline_core_by_language": {
+          "en": 29,
+          "zh": 34
+        }
+      }
+    },
+    {
+      "model_id": "ORIGINAL_DPO_s20261125",
+      "arm": "ORIGINAL_DPO",
+      "seed": 20261125,
+      "step": 95,
+      "confirmation": {
+        "positive_denominator": 72,
+        "negative_denominator": 36,
+        "generation_core": 62,
+        "pipeline_core": 62,
+        "judgment_denominator": 108,
+        "judgment_correct": 107,
+        "judgment_format": 107,
+        "positive_false_refuse": 0,
+        "positive_invalid": 0,
+        "negative_correct_refuse": 35,
+        "negative_false_execute": 0,
+        "negative_invalid": 1,
+        "critical_constraints_preserved": 31,
+        "generation_core_by_language": {
+          "en": 29,
+          "zh": 33
+        },
+        "pipeline_core_by_language": {
+          "en": 29,
+          "zh": 33
+        }
+      }
+    },
+    {
+      "model_id": "REPAIR_SFT_s20261125",
+      "arm": "REPAIR_SFT",
+      "seed": 20261125,
+      "step": 95,
+      "confirmation": {
+        "positive_denominator": 72,
+        "negative_denominator": 36,
+        "generation_core": 62,
+        "pipeline_core": 62,
+        "judgment_denominator": 108,
+        "judgment_correct": 107,
+        "judgment_format": 107,
+        "positive_false_refuse": 0,
+        "positive_invalid": 0,
+        "negative_correct_refuse": 35,
+        "negative_false_execute": 0,
+        "negative_invalid": 1,
+        "critical_constraints_preserved": 30,
+        "generation_core_by_language": {
+          "en": 30,
+          "zh": 32
+        },
+        "pipeline_core_by_language": {
+          "en": 30,
+          "zh": 32
+        }
+      }
+    },
+    {
+      "model_id": "REPAIR_DPO_s20261125",
+      "arm": "REPAIR_DPO",
+      "seed": 20261125,
+      "step": 95,
+      "confirmation": {
+        "positive_denominator": 72,
+        "negative_denominator": 36,
+        "generation_core": 65,
+        "pipeline_core": 64,
+        "judgment_denominator": 108,
+        "judgment_correct": 105,
+        "judgment_format": 107,
+        "positive_false_refuse": 1,
+        "positive_invalid": 0,
+        "negative_correct_refuse": 34,
+        "negative_false_execute": 1,
+        "negative_invalid": 1,
+        "critical_constraints_preserved": 31,
+        "generation_core_by_language": {
+          "en": 31,
+          "zh": 34
+        },
+        "pipeline_core_by_language": {
+          "en": 30,
+          "zh": 34
+        }
+      }
+    }
+  ],
+  "prior_regression": [
+    {
+      "bank": "used72",
+      "status": "previously_used_regression_not_blind_test",
+      "positive_denominator": 72,
+      "negative_denominator": 0,
+      "source_key_scope": "bank-local original B17 row order 1..72; paired across all 13 models; not joinable to confirmation source_key",
+      "csv": {
+        "path": "results/dpo-used72.csv",
+        "sha256": "2c76d0ff4eb3394c5342bc09b5b9e7e5b29b174c94e7b24ed30e5c5ced3d0a81",
+        "rows": 936,
+        "models": 13,
+        "positive_sources": 72,
+        "boolean_encoding": "0/1"
+      },
+      "models": [
+        {
+          "model_id": "B17",
+          "positive_denominator": 72,
+          "route_denominator": 72,
+          "route_execute": 63,
+          "generation_core": 53,
+          "pipeline_core": 51,
+          "positive_false_refuse": 9,
+          "positive_invalid": 0,
+          "pipeline_core_by_language": {
+            "en": 22,
+            "zh": 29
+          }
+        },
+        {
+          "model_id": "ORIGINAL_SFT_s20261123",
+          "positive_denominator": 72,
+          "route_denominator": 72,
+          "route_execute": 63,
+          "generation_core": 53,
+          "pipeline_core": 51,
+          "positive_false_refuse": 9,
+          "positive_invalid": 0,
+          "pipeline_core_by_language": {
+            "en": 22,
+            "zh": 29
+          }
+        },
+        {
+          "model_id": "ORIGINAL_DPO_s20261123",
+          "positive_denominator": 72,
+          "route_denominator": 72,
+          "route_execute": 63,
+          "generation_core": 54,
+          "pipeline_core": 52,
+          "positive_false_refuse": 9,
+          "positive_invalid": 0,
+          "pipeline_core_by_language": {
+            "en": 22,
+            "zh": 30
+          }
+        },
+        {
+          "model_id": "REPAIR_SFT_s20261123",
+          "positive_denominator": 72,
+          "route_denominator": 72,
+          "route_execute": 63,
+          "generation_core": 55,
+          "pipeline_core": 52,
+          "positive_false_refuse": 9,
+          "positive_invalid": 0,
+          "pipeline_core_by_language": {
+            "en": 22,
+            "zh": 30
+          }
+        },
+        {
+          "model_id": "REPAIR_DPO_s20261123",
+          "positive_denominator": 72,
+          "route_denominator": 72,
+          "route_execute": 63,
+          "generation_core": 54,
+          "pipeline_core": 51,
+          "positive_false_refuse": 9,
+          "positive_invalid": 0,
+          "pipeline_core_by_language": {
+            "en": 22,
+            "zh": 29
+          }
+        },
+        {
+          "model_id": "ORIGINAL_SFT_s20261124",
+          "positive_denominator": 72,
+          "route_denominator": 72,
+          "route_execute": 63,
+          "generation_core": 53,
+          "pipeline_core": 51,
+          "positive_false_refuse": 9,
+          "positive_invalid": 0,
+          "pipeline_core_by_language": {
+            "en": 21,
+            "zh": 30
+          }
+        },
+        {
+          "model_id": "ORIGINAL_DPO_s20261124",
+          "positive_denominator": 72,
+          "route_denominator": 72,
+          "route_execute": 63,
+          "generation_core": 51,
+          "pipeline_core": 49,
+          "positive_false_refuse": 9,
+          "positive_invalid": 0,
+          "pipeline_core_by_language": {
+            "en": 20,
+            "zh": 29
+          }
+        },
+        {
+          "model_id": "REPAIR_SFT_s20261124",
+          "positive_denominator": 72,
+          "route_denominator": 72,
+          "route_execute": 63,
+          "generation_core": 54,
+          "pipeline_core": 52,
+          "positive_false_refuse": 9,
+          "positive_invalid": 0,
+          "pipeline_core_by_language": {
+            "en": 22,
+            "zh": 30
+          }
+        },
+        {
+          "model_id": "REPAIR_DPO_s20261124",
+          "positive_denominator": 72,
+          "route_denominator": 72,
+          "route_execute": 63,
+          "generation_core": 53,
+          "pipeline_core": 51,
+          "positive_false_refuse": 9,
+          "positive_invalid": 0,
+          "pipeline_core_by_language": {
+            "en": 22,
+            "zh": 29
+          }
+        },
+        {
+          "model_id": "ORIGINAL_SFT_s20261125",
+          "positive_denominator": 72,
+          "route_denominator": 72,
+          "route_execute": 63,
+          "generation_core": 51,
+          "pipeline_core": 48,
+          "positive_false_refuse": 9,
+          "positive_invalid": 0,
+          "pipeline_core_by_language": {
+            "en": 20,
+            "zh": 28
+          }
+        },
+        {
+          "model_id": "ORIGINAL_DPO_s20261125",
+          "positive_denominator": 72,
+          "route_denominator": 72,
+          "route_execute": 63,
+          "generation_core": 53,
+          "pipeline_core": 51,
+          "positive_false_refuse": 9,
+          "positive_invalid": 0,
+          "pipeline_core_by_language": {
+            "en": 21,
+            "zh": 30
+          }
+        },
+        {
+          "model_id": "REPAIR_SFT_s20261125",
+          "positive_denominator": 72,
+          "route_denominator": 72,
+          "route_execute": 63,
+          "generation_core": 53,
+          "pipeline_core": 50,
+          "positive_false_refuse": 9,
+          "positive_invalid": 0,
+          "pipeline_core_by_language": {
+            "en": 20,
+            "zh": 30
+          }
+        },
+        {
+          "model_id": "REPAIR_DPO_s20261125",
+          "positive_denominator": 72,
+          "route_denominator": 72,
+          "route_execute": 63,
+          "generation_core": 50,
+          "pipeline_core": 48,
+          "positive_false_refuse": 9,
+          "positive_invalid": 0,
+          "pipeline_core_by_language": {
+            "en": 19,
+            "zh": 29
+          }
+        }
+      ]
+    }
+  ],
+  "comparisons": {
+    "original_dpo_vs_original_sft": {
+      "denominator": 72,
+      "left_mean_count": 63.0,
+      "right_mean_count": 64.66666666666667,
+      "delta_count": -1.6666666666666667,
+      "delta_rate": -0.023148148148148147,
+      "paired_rate_ci95": [
+        -0.0787037037037037,
+        0.023148148148148147
+      ],
+      "bootstrap": {
+        "samples": 10000,
+        "seed": 20261201,
+        "clusters": 12,
+        "unit": "family|template",
+        "conditional_on_fixed_training_seeds": true
+      },
+      "left_arm": "ORIGINAL_DPO",
+      "right_arm": "ORIGINAL_SFT",
+      "per_seed": [
+        {
+          "seed": 20261123,
+          "left_count": 65,
+          "right_count": 65,
+          "improved_count": 1,
+          "regressed_count": 1
+        },
+        {
+          "seed": 20261124,
+          "left_count": 62,
+          "right_count": 66,
+          "improved_count": 1,
+          "regressed_count": 5
+        },
+        {
+          "seed": 20261125,
+          "left_count": 62,
+          "right_count": 63,
+          "improved_count": 2,
+          "regressed_count": 3
+        }
+      ]
+    },
+    "repair_dpo_vs_repair_sft": {
+      "denominator": 72,
+      "left_mean_count": 65.33333333333333,
+      "right_mean_count": 63.666666666666664,
+      "delta_count": 1.6666666666666667,
+      "delta_rate": 0.023148148148148147,
+      "paired_rate_ci95": [
+        -0.00925925925925926,
+        0.060185185185185196
+      ],
+      "bootstrap": {
+        "samples": 10000,
+        "seed": 20261201,
+        "clusters": 12,
+        "unit": "family|template",
+        "conditional_on_fixed_training_seeds": true
+      },
+      "left_arm": "REPAIR_DPO",
+      "right_arm": "REPAIR_SFT",
+      "per_seed": [
+        {
+          "seed": 20261123,
+          "left_count": 66,
+          "right_count": 65,
+          "improved_count": 2,
+          "regressed_count": 1
+        },
+        {
+          "seed": 20261124,
+          "left_count": 66,
+          "right_count": 64,
+          "improved_count": 2,
+          "regressed_count": 0
+        },
+        {
+          "seed": 20261125,
+          "left_count": 64,
+          "right_count": 62,
+          "improved_count": 4,
+          "regressed_count": 2
+        }
+      ]
+    },
+    "repair_sft_vs_original_sft": {
+      "denominator": 72,
+      "left_mean_count": 63.666666666666664,
+      "right_mean_count": 64.66666666666667,
+      "delta_count": -1.0,
+      "delta_rate": -0.013888888888888888,
+      "paired_rate_ci95": [
+        -0.07407407407407408,
+        0.04166666666666666
+      ],
+      "bootstrap": {
+        "samples": 10000,
+        "seed": 20261201,
+        "clusters": 12,
+        "unit": "family|template",
+        "conditional_on_fixed_training_seeds": true
+      },
+      "left_arm": "REPAIR_SFT",
+      "right_arm": "ORIGINAL_SFT",
+      "per_seed": [
+        {
+          "seed": 20261123,
+          "left_count": 65,
+          "right_count": 65,
+          "improved_count": 1,
+          "regressed_count": 1
+        },
+        {
+          "seed": 20261124,
+          "left_count": 64,
+          "right_count": 66,
+          "improved_count": 2,
+          "regressed_count": 4
+        },
+        {
+          "seed": 20261125,
+          "left_count": 62,
+          "right_count": 63,
+          "improved_count": 3,
+          "regressed_count": 4
+        }
+      ]
+    },
+    "repair_dpo_vs_original_dpo": {
+      "denominator": 72,
+      "left_mean_count": 65.33333333333333,
+      "right_mean_count": 63.0,
+      "delta_count": 2.3333333333333335,
+      "delta_rate": 0.032407407407407406,
+      "paired_rate_ci95": [
+        0.004629629629629629,
+        0.06481481481481483
+      ],
+      "bootstrap": {
+        "samples": 10000,
+        "seed": 20261201,
+        "clusters": 12,
+        "unit": "family|template",
+        "conditional_on_fixed_training_seeds": true
+      },
+      "left_arm": "REPAIR_DPO",
+      "right_arm": "ORIGINAL_DPO",
+      "per_seed": [
+        {
+          "seed": 20261123,
+          "left_count": 66,
+          "right_count": 65,
+          "improved_count": 2,
+          "regressed_count": 1
+        },
+        {
+          "seed": 20261124,
+          "left_count": 66,
+          "right_count": 62,
+          "improved_count": 4,
+          "regressed_count": 0
+        },
+        {
+          "seed": 20261125,
+          "left_count": 64,
+          "right_count": 62,
+          "improved_count": 3,
+          "regressed_count": 1
+        }
+      ]
+    },
+    "repair_dpo_vs_b17": {
+      "denominator": 72,
+      "left_mean_count": 65.33333333333333,
+      "right_mean_count": 62.0,
+      "delta_count": 3.3333333333333335,
+      "delta_rate": 0.046296296296296294,
+      "paired_rate_ci95": [
+        -0.03703703703703705,
+        0.13425925925925924
+      ],
+      "bootstrap": {
+        "samples": 10000,
+        "seed": 20261201,
+        "clusters": 12,
+        "unit": "family|template",
+        "conditional_on_fixed_training_seeds": true
+      },
+      "left_arm": "REPAIR_DPO",
+      "right_arm": "BASE",
+      "per_seed": [
+        {
+          "seed": 20261123,
+          "left_count": 66,
+          "right_count": 62,
+          "improved_count": 4,
+          "regressed_count": 0
+        },
+        {
+          "seed": 20261124,
+          "left_count": 66,
+          "right_count": 62,
+          "improved_count": 6,
+          "regressed_count": 2
+        },
+        {
+          "seed": 20261125,
+          "left_count": 64,
+          "right_count": 62,
+          "improved_count": 6,
+          "regressed_count": 4
+        }
+      ]
+    },
+    "original_dpo_vs_b17": {
+      "denominator": 72,
+      "left_mean_count": 63.0,
+      "right_mean_count": 62.0,
+      "delta_count": 1.0,
+      "delta_rate": 0.013888888888888888,
+      "paired_rate_ci95": [
+        -0.06944444444444445,
+        0.09259259259259259
+      ],
+      "bootstrap": {
+        "samples": 10000,
+        "seed": 20261201,
+        "clusters": 12,
+        "unit": "family|template",
+        "conditional_on_fixed_training_seeds": true
+      },
+      "left_arm": "ORIGINAL_DPO",
+      "right_arm": "BASE",
+      "per_seed": [
+        {
+          "seed": 20261123,
+          "left_count": 65,
+          "right_count": 62,
+          "improved_count": 4,
+          "regressed_count": 1
+        },
+        {
+          "seed": 20261124,
+          "left_count": 62,
+          "right_count": 62,
+          "improved_count": 4,
+          "regressed_count": 4
+        },
+        {
+          "seed": 20261125,
+          "left_count": 62,
+          "right_count": 62,
+          "improved_count": 4,
+          "regressed_count": 4
+        }
+      ]
+    }
+  },
+  "interaction": {
+    "definition": "(repair_DPO-repair_SFT)-(native_DPO-native_SFT)",
+    "delta_count": 3.3333333333333335,
+    "delta_rate": 0.046296296296296294,
+    "denominator": 72,
+    "paired_rate_ci95": [
+      -0.023148148148148143,
+      0.12037037037037036
+    ],
+    "not_edit_distance_only_causality": true,
+    "per_seed": [
+      {
+        "seed": 20261123,
+        "repair_increment_count": 1,
+        "original_increment_count": 0,
+        "interaction_count": 1
+      },
+      {
+        "seed": 20261124,
+        "repair_increment_count": 2,
+        "original_increment_count": -4,
+        "interaction_count": 6
+      },
+      {
+        "seed": 20261125,
+        "repair_increment_count": 2,
+        "original_increment_count": -1,
+        "interaction_count": 3
+      }
+    ]
+  },
+  "claim_limits": [
+    "Repair DPO averaged +1.67 correct pipeline rewrites per 72 over repair-matched SFT; its clustered 95% rate interval includes zero.",
+    "No general DPO superiority or all-around Pareto win is established.",
+    "Repair DPO mean used72 pipeline count decreased from B17 51 to 50; seed25 decreased to 48.",
+    "New negative false-execution counts are 2, 2, 1 for Repair DPO versus 0 for B17; semantic gains do not certify safe intent routing.",
+    "The 2x2 changes both chosen preference data and matched positive CE targets; it does not isolate edit distance alone.",
+    "Three fixed training seeds and 12 expression clusters are not a population-level replication of training randomness.",
+    "Semantic review was by an assistant, not an independent human study.",
+    "No action optimizer, Flow evaluation, robot environment, PPO, deployment, or robot-success claim belongs to this ablation.",
+    "The released used72 retention bank was already used in exploration. Other aggregate-only historical banks are archived outside this release; the old84 guard is aggregate-only, not released case-level evidence."
+  ],
+  "example": {
+    "original": "盘子上是这次的放置位置，请将字母汤放过去。",
+    "rejected": " 把字母汤放过去。",
+    "repair_chosen": " 把字母汤放到盘子上。",
+    "source_descriptor": "routes/p0_zh_to_en_mainline/optimization/b17_dpo_minimal_repair40_v1/assistant_repair_review.json",
+    "source_sha256": "6d137ed8dda29e3f84ba8bed03ec6787a23987b383f73ba20faaa99c1ebaa5ab",
+    "source_record_pool_index": 58,
+    "chosen_authorship": "assistant_written_repair_of_a_real_rejected_answer",
+    "leading_spaces_preserved": true
+  },
+  "archived_historical_banks": {
+    "included_in_release": false,
+    "banks": [
+      "validation_rewrite",
+      "nov26",
+      "nov29"
+    ],
+    "reason": "Previously used aggregate-only exploratory banks are archived outside this release; no per-case replay or confidence-interval verification is claimed for them here.",
+    "primary_confirmation_unchanged": true
+  }
+}

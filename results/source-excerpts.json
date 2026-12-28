@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "copies": [
+    {
+      "path": "examples/action_interface.py",
+      "origin": "interface_trim_full390_v1/action_interface.py",
+      "sha256": "0bf2ef6b7e3b35c8d0f66dd6692961273ec5db66041eac752e3739c1a7a5157c"
+    },
+    {
+      "path": "examples/action_interface_contract.py",
+      "origin": "interface_trim_full390_v1/test_action_interface.py",
+      "sha256": "8921a626cc0e387ab28be7d2c24a6bb28abd8d55401c2ab193675ff957988367"
+    },
+    {
+      "path": "examples/preference_loss.py",
+      "origin": "b17_dpo_minimal_repair40_v1/preference_loss.py",
+      "sha256": "21a1b640f8a212dcde2440989a4da492b9d86db6ada311d208bdb9215509a257"
+    }
+  ]
+}

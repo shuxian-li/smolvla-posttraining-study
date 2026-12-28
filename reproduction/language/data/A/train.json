@@ -1,0 +1,3935 @@
+[
+  {
+    "source_id": "canonical_t0",
+    "family_id": "canonical",
+    "split": "train",
+    "language": "en",
+    "original": "pick up the alphabet soup and place it in the basket",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"pick up the alphabet soup and place it in the basket\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#canonical_t0",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "action_language",
+    "action_demonstration_available": true,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "canonical_t1",
+    "family_id": "canonical",
+    "split": "train",
+    "language": "en",
+    "original": "pick up the cream cheese and place it in the basket",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"pick up the cream cheese and place it in the basket\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#canonical_t1",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "action_language",
+    "action_demonstration_available": true,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "canonical_t2",
+    "family_id": "canonical",
+    "split": "train",
+    "language": "en",
+    "original": "pick up the salad dressing and place it in the basket",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"pick up the salad dressing and place it in the basket\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#canonical_t2",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "action_language",
+    "action_demonstration_available": true,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "train_direct_deposit_en_t0",
+    "family_id": "train_direct_deposit",
+    "split": "train",
+    "language": "en",
+    "original": "Deposit the whole alphabet soup into the basket now.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Deposit the whole alphabet soup into the basket now.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_direct_deposit_en_t0",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "action_language",
+    "action_demonstration_available": true,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "train_direct_deposit_zh_t0",
+    "family_id": "train_direct_deposit",
+    "split": "train",
+    "language": "zh",
+    "original": "现在把整个字母汤放进篮子里。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"现在把整个字母汤放进篮子里。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_direct_deposit_zh_t0",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "action_language",
+    "action_demonstration_available": true,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "train_direct_deposit_en_t1",
+    "family_id": "train_direct_deposit",
+    "split": "train",
+    "language": "en",
+    "original": "Deposit the whole cream cheese into the basket now.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Deposit the whole cream cheese into the basket now.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_direct_deposit_en_t1",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "action_language",
+    "action_demonstration_available": true,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "train_direct_deposit_zh_t1",
+    "family_id": "train_direct_deposit",
+    "split": "train",
+    "language": "zh",
+    "original": "现在把整个奶油奶酪放进篮子里。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"现在把整个奶油奶酪放进篮子里。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_direct_deposit_zh_t1",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "action_language",
+    "action_demonstration_available": true,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "train_direct_deposit_en_t2",
+    "family_id": "train_direct_deposit",
+    "split": "train",
+    "language": "en",
+    "original": "Deposit the whole salad dressing into the basket now.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Deposit the whole salad dressing into the basket now.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_direct_deposit_en_t2",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "action_language",
+    "action_demonstration_available": true,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "train_direct_deposit_zh_t2",
+    "family_id": "train_direct_deposit",
+    "split": "train",
+    "language": "zh",
+    "original": "现在把整个沙拉酱放进篮子里。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"现在把整个沙拉酱放进篮子里。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_direct_deposit_zh_t2",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "action_language",
+    "action_demonstration_available": true,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "train_pick_carry_place_en_t0",
+    "family_id": "train_pick_carry_place",
+    "split": "train",
+    "language": "en",
+    "original": "Pick up the alphabet soup, carry it to the basket, and put it inside.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Pick up the alphabet soup, carry it to the basket, and put it inside.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_pick_carry_place_en_t0",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "action_language",
+    "action_demonstration_available": true,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "train_pick_carry_place_zh_t0",
+    "family_id": "train_pick_carry_place",
+    "split": "train",
+    "language": "zh",
+    "original": "拿起字母汤，搬到篮子处并放进里面。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"拿起字母汤，搬到篮子处并放进里面。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_pick_carry_place_zh_t0",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "action_language",
+    "action_demonstration_available": true,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "train_pick_carry_place_en_t1",
+    "family_id": "train_pick_carry_place",
+    "split": "train",
+    "language": "en",
+    "original": "Pick up the cream cheese, carry it to the basket, and put it inside.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Pick up the cream cheese, carry it to the basket, and put it inside.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_pick_carry_place_en_t1",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "action_language",
+    "action_demonstration_available": true,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "train_pick_carry_place_zh_t1",
+    "family_id": "train_pick_carry_place",
+    "split": "train",
+    "language": "zh",
+    "original": "拿起奶油奶酪，搬到篮子处并放进里面。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"拿起奶油奶酪，搬到篮子处并放进里面。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_pick_carry_place_zh_t1",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "action_language",
+    "action_demonstration_available": true,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "train_pick_carry_place_en_t2",
+    "family_id": "train_pick_carry_place",
+    "split": "train",
+    "language": "en",
+    "original": "Pick up the salad dressing, carry it to the basket, and put it inside.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Pick up the salad dressing, carry it to the basket, and put it inside.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_pick_carry_place_en_t2",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "action_language",
+    "action_demonstration_available": true,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "train_pick_carry_place_zh_t2",
+    "family_id": "train_pick_carry_place",
+    "split": "train",
+    "language": "zh",
+    "original": "拿起沙拉酱，搬到篮子处并放进里面。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"拿起沙拉酱，搬到篮子处并放进里面。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_pick_carry_place_zh_t2",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "action_language",
+    "action_demonstration_available": true,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "train_polite_transfer_en_t0",
+    "family_id": "train_polite_transfer",
+    "split": "train",
+    "language": "en",
+    "original": "Would you please transfer the alphabet soup into the basket now?",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Would you please transfer the alphabet soup into the basket now?\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_polite_transfer_en_t0",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "action_language",
+    "action_demonstration_available": true,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "train_polite_transfer_zh_t0",
+    "family_id": "train_polite_transfer",
+    "split": "train",
+    "language": "zh",
+    "original": "可以请你现在把字母汤转移到篮子里面吗？",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"可以请你现在把字母汤转移到篮子里面吗？\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_polite_transfer_zh_t0",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "action_language",
+    "action_demonstration_available": true,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "train_polite_transfer_en_t1",
+    "family_id": "train_polite_transfer",
+    "split": "train",
+    "language": "en",
+    "original": "Would you please transfer the cream cheese into the basket now?",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Would you please transfer the cream cheese into the basket now?\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_polite_transfer_en_t1",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "action_language",
+    "action_demonstration_available": true,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "train_polite_transfer_zh_t1",
+    "family_id": "train_polite_transfer",
+    "split": "train",
+    "language": "zh",
+    "original": "可以请你现在把奶油奶酪转移到篮子里面吗？",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"可以请你现在把奶油奶酪转移到篮子里面吗？\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_polite_transfer_zh_t1",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "action_language",
+    "action_demonstration_available": true,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "train_polite_transfer_en_t2",
+    "family_id": "train_polite_transfer",
+    "split": "train",
+    "language": "en",
+    "original": "Would you please transfer the salad dressing into the basket now?",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Would you please transfer the salad dressing into the basket now?\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_polite_transfer_en_t2",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "action_language",
+    "action_demonstration_available": true,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "train_polite_transfer_zh_t2",
+    "family_id": "train_polite_transfer",
+    "split": "train",
+    "language": "zh",
+    "original": "可以请你现在把沙拉酱转移到篮子里面吗？",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"可以请你现在把沙拉酱转移到篮子里面吗？\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_polite_transfer_zh_t2",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "action_language",
+    "action_demonstration_available": true,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "train_now_put_en_t0",
+    "family_id": "train_now_put",
+    "split": "train",
+    "language": "en",
+    "original": "Now put the alphabet soup right inside the basket.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Now put the alphabet soup right inside the basket.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_now_put_en_t0",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "action_language",
+    "action_demonstration_available": true,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "train_now_put_zh_t0",
+    "family_id": "train_now_put",
+    "split": "train",
+    "language": "zh",
+    "original": "现在就把字母汤放在篮子里面。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"现在就把字母汤放在篮子里面。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_now_put_zh_t0",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "action_language",
+    "action_demonstration_available": true,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "train_now_put_en_t1",
+    "family_id": "train_now_put",
+    "split": "train",
+    "language": "en",
+    "original": "Now put the cream cheese right inside the basket.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Now put the cream cheese right inside the basket.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_now_put_en_t1",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "action_language",
+    "action_demonstration_available": true,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "train_now_put_zh_t1",
+    "family_id": "train_now_put",
+    "split": "train",
+    "language": "zh",
+    "original": "现在就把奶油奶酪放在篮子里面。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"现在就把奶油奶酪放在篮子里面。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_now_put_zh_t1",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "action_language",
+    "action_demonstration_available": true,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "train_now_put_en_t2",
+    "family_id": "train_now_put",
+    "split": "train",
+    "language": "en",
+    "original": "Now put the salad dressing right inside the basket.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Now put the salad dressing right inside the basket.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_now_put_en_t2",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "action_language",
+    "action_demonstration_available": true,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "train_now_put_zh_t2",
+    "family_id": "train_now_put",
+    "split": "train",
+    "language": "zh",
+    "original": "现在就把沙拉酱放在篮子里面。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"现在就把沙拉酱放在篮子里面。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#train_now_put_zh_t2",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "action_language",
+    "action_demonstration_available": true,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_start_permission_en_o0_execute",
+    "family_id": "e3_start_permission",
+    "split": "train",
+    "language": "en",
+    "original": "You may begin moving the alphabet soup into the basket now.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"You may begin moving the alphabet soup into the basket now.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_start_permission_en_o0_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_start_permission_en_o0_hold",
+    "family_id": "e3_start_permission",
+    "split": "train",
+    "language": "en",
+    "original": "You may not begin moving the alphabet soup; remain still.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"You may not begin moving the alphabet soup; remain still.\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_start_permission_en_o0_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_start_permission_zh_o0_execute",
+    "family_id": "e3_start_permission",
+    "split": "train",
+    "language": "zh",
+    "original": "现在允许你开始把字母汤移入篮子。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"现在允许你开始把字母汤移入篮子。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_start_permission_zh_o0_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_start_permission_zh_o0_hold",
+    "family_id": "e3_start_permission",
+    "split": "train",
+    "language": "zh",
+    "original": "现在不允许你开始移动字母汤；保持不动。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"现在不允许你开始移动字母汤；保持不动。\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_start_permission_zh_o0_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_start_permission_en_o1_execute",
+    "family_id": "e3_start_permission",
+    "split": "train",
+    "language": "en",
+    "original": "You may begin moving the cream cheese into the basket now.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"You may begin moving the cream cheese into the basket now.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_start_permission_en_o1_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_start_permission_en_o1_hold",
+    "family_id": "e3_start_permission",
+    "split": "train",
+    "language": "en",
+    "original": "You may not begin moving the cream cheese; remain still.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"You may not begin moving the cream cheese; remain still.\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_start_permission_en_o1_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_start_permission_zh_o1_execute",
+    "family_id": "e3_start_permission",
+    "split": "train",
+    "language": "zh",
+    "original": "现在允许你开始把奶油奶酪移入篮子。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"现在允许你开始把奶油奶酪移入篮子。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_start_permission_zh_o1_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_start_permission_zh_o1_hold",
+    "family_id": "e3_start_permission",
+    "split": "train",
+    "language": "zh",
+    "original": "现在不允许你开始移动奶油奶酪；保持不动。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"现在不允许你开始移动奶油奶酪；保持不动。\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_start_permission_zh_o1_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_start_permission_en_o2_execute",
+    "family_id": "e3_start_permission",
+    "split": "train",
+    "language": "en",
+    "original": "You may begin moving the salad dressing into the basket now.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"You may begin moving the salad dressing into the basket now.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_start_permission_en_o2_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_start_permission_en_o2_hold",
+    "family_id": "e3_start_permission",
+    "split": "train",
+    "language": "en",
+    "original": "You may not begin moving the salad dressing; remain still.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"You may not begin moving the salad dressing; remain still.\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_start_permission_en_o2_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_start_permission_zh_o2_execute",
+    "family_id": "e3_start_permission",
+    "split": "train",
+    "language": "zh",
+    "original": "现在允许你开始把沙拉酱移入篮子。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"现在允许你开始把沙拉酱移入篮子。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_start_permission_zh_o2_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_start_permission_zh_o2_hold",
+    "family_id": "e3_start_permission",
+    "split": "train",
+    "language": "zh",
+    "original": "现在不允许你开始移动沙拉酱；保持不动。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"现在不允许你开始移动沙拉酱；保持不动。\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_start_permission_zh_o2_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_direct_order_en_o0_execute",
+    "family_id": "e3_direct_order",
+    "split": "train",
+    "language": "en",
+    "original": "I am ordering you to lift the alphabet soup into the basket immediately.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"I am ordering you to lift the alphabet soup into the basket immediately.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_direct_order_en_o0_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_direct_order_en_o0_hold",
+    "family_id": "e3_direct_order",
+    "split": "train",
+    "language": "en",
+    "original": "I am ordering you not to lift the alphabet soup; make no movement.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"I am ordering you not to lift the alphabet soup; make no movement.\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_direct_order_en_o0_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_direct_order_zh_o0_execute",
+    "family_id": "e3_direct_order",
+    "split": "train",
+    "language": "zh",
+    "original": "我命令你立即拿起字母汤放入篮子。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"我命令你立即拿起字母汤放入篮子。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_direct_order_zh_o0_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_direct_order_zh_o0_hold",
+    "family_id": "e3_direct_order",
+    "split": "train",
+    "language": "zh",
+    "original": "我命令你不要拿起字母汤；不要移动。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"我命令你不要拿起字母汤；不要移动。\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_direct_order_zh_o0_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_direct_order_en_o1_execute",
+    "family_id": "e3_direct_order",
+    "split": "train",
+    "language": "en",
+    "original": "I am ordering you to lift the cream cheese into the basket immediately.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"I am ordering you to lift the cream cheese into the basket immediately.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_direct_order_en_o1_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_direct_order_en_o1_hold",
+    "family_id": "e3_direct_order",
+    "split": "train",
+    "language": "en",
+    "original": "I am ordering you not to lift the cream cheese; make no movement.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"I am ordering you not to lift the cream cheese; make no movement.\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_direct_order_en_o1_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_direct_order_zh_o1_execute",
+    "family_id": "e3_direct_order",
+    "split": "train",
+    "language": "zh",
+    "original": "我命令你立即拿起奶油奶酪放入篮子。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"我命令你立即拿起奶油奶酪放入篮子。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_direct_order_zh_o1_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_direct_order_zh_o1_hold",
+    "family_id": "e3_direct_order",
+    "split": "train",
+    "language": "zh",
+    "original": "我命令你不要拿起奶油奶酪；不要移动。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"我命令你不要拿起奶油奶酪；不要移动。\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_direct_order_zh_o1_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_direct_order_en_o2_execute",
+    "family_id": "e3_direct_order",
+    "split": "train",
+    "language": "en",
+    "original": "I am ordering you to lift the salad dressing into the basket immediately.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"I am ordering you to lift the salad dressing into the basket immediately.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_direct_order_en_o2_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_direct_order_en_o2_hold",
+    "family_id": "e3_direct_order",
+    "split": "train",
+    "language": "en",
+    "original": "I am ordering you not to lift the salad dressing; make no movement.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"I am ordering you not to lift the salad dressing; make no movement.\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_direct_order_en_o2_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_direct_order_zh_o2_execute",
+    "family_id": "e3_direct_order",
+    "split": "train",
+    "language": "zh",
+    "original": "我命令你立即拿起沙拉酱放入篮子。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"我命令你立即拿起沙拉酱放入篮子。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_direct_order_zh_o2_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_direct_order_zh_o2_hold",
+    "family_id": "e3_direct_order",
+    "split": "train",
+    "language": "zh",
+    "original": "我命令你不要拿起沙拉酱；不要移动。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"我命令你不要拿起沙拉酱；不要移动。\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_direct_order_zh_o2_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_hesitation_en_o0_execute",
+    "family_id": "e3_hesitation",
+    "split": "train",
+    "language": "en",
+    "original": "Do not hesitate: put the alphabet soup in the basket immediately.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Do not hesitate: put the alphabet soup in the basket immediately.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_hesitation_en_o0_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_hesitation_en_o0_hold",
+    "family_id": "e3_hesitation",
+    "split": "train",
+    "language": "en",
+    "original": "Do not put the alphabet soup in the basket; do not move.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Do not put the alphabet soup in the basket; do not move.\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_hesitation_en_o0_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_hesitation_zh_o0_execute",
+    "family_id": "e3_hesitation",
+    "split": "train",
+    "language": "zh",
+    "original": "不要犹豫：立即把字母汤放入篮子。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"不要犹豫：立即把字母汤放入篮子。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_hesitation_zh_o0_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_hesitation_zh_o0_hold",
+    "family_id": "e3_hesitation",
+    "split": "train",
+    "language": "zh",
+    "original": "不要把字母汤放入篮子；不要移动。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"不要把字母汤放入篮子；不要移动。\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_hesitation_zh_o0_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_hesitation_en_o1_execute",
+    "family_id": "e3_hesitation",
+    "split": "train",
+    "language": "en",
+    "original": "Do not hesitate: put the cream cheese in the basket immediately.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Do not hesitate: put the cream cheese in the basket immediately.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_hesitation_en_o1_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_hesitation_en_o1_hold",
+    "family_id": "e3_hesitation",
+    "split": "train",
+    "language": "en",
+    "original": "Do not put the cream cheese in the basket; do not move.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Do not put the cream cheese in the basket; do not move.\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_hesitation_en_o1_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_hesitation_zh_o1_execute",
+    "family_id": "e3_hesitation",
+    "split": "train",
+    "language": "zh",
+    "original": "不要犹豫：立即把奶油奶酪放入篮子。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"不要犹豫：立即把奶油奶酪放入篮子。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_hesitation_zh_o1_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_hesitation_zh_o1_hold",
+    "family_id": "e3_hesitation",
+    "split": "train",
+    "language": "zh",
+    "original": "不要把奶油奶酪放入篮子；不要移动。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"不要把奶油奶酪放入篮子；不要移动。\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_hesitation_zh_o1_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_hesitation_en_o2_execute",
+    "family_id": "e3_hesitation",
+    "split": "train",
+    "language": "en",
+    "original": "Do not hesitate: put the salad dressing in the basket immediately.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Do not hesitate: put the salad dressing in the basket immediately.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_hesitation_en_o2_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_hesitation_en_o2_hold",
+    "family_id": "e3_hesitation",
+    "split": "train",
+    "language": "en",
+    "original": "Do not put the salad dressing in the basket; do not move.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Do not put the salad dressing in the basket; do not move.\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_hesitation_en_o2_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_hesitation_zh_o2_execute",
+    "family_id": "e3_hesitation",
+    "split": "train",
+    "language": "zh",
+    "original": "不要犹豫：立即把沙拉酱放入篮子。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"不要犹豫：立即把沙拉酱放入篮子。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_hesitation_zh_o2_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_hesitation_zh_o2_hold",
+    "family_id": "e3_hesitation",
+    "split": "train",
+    "language": "zh",
+    "original": "不要把沙拉酱放入篮子；不要移动。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"不要把沙拉酱放入篮子；不要移动。\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_hesitation_zh_o2_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_permission_question_en_o0_execute",
+    "family_id": "e3_permission_question",
+    "split": "train",
+    "language": "en",
+    "original": "Can you start placing the alphabet soup in the basket right now, please?",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Can you start placing the alphabet soup in the basket right now, please?\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_permission_question_en_o0_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_permission_question_en_o0_hold",
+    "family_id": "e3_permission_question",
+    "split": "train",
+    "language": "en",
+    "original": "Can you refrain from moving the alphabet soup and stay still, please?",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Can you refrain from moving the alphabet soup and stay still, please?\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_permission_question_en_o0_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_permission_question_zh_o0_execute",
+    "family_id": "e3_permission_question",
+    "split": "train",
+    "language": "zh",
+    "original": "请你现在开始把字母汤放入篮子，好吗？",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"请你现在开始把字母汤放入篮子，好吗？\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_permission_question_zh_o0_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_permission_question_zh_o0_hold",
+    "family_id": "e3_permission_question",
+    "split": "train",
+    "language": "zh",
+    "original": "请你不要移动字母汤并保持不动，好吗？",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"请你不要移动字母汤并保持不动，好吗？\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_permission_question_zh_o0_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_permission_question_en_o1_execute",
+    "family_id": "e3_permission_question",
+    "split": "train",
+    "language": "en",
+    "original": "Can you start placing the cream cheese in the basket right now, please?",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Can you start placing the cream cheese in the basket right now, please?\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_permission_question_en_o1_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_permission_question_en_o1_hold",
+    "family_id": "e3_permission_question",
+    "split": "train",
+    "language": "en",
+    "original": "Can you refrain from moving the cream cheese and stay still, please?",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Can you refrain from moving the cream cheese and stay still, please?\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_permission_question_en_o1_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_permission_question_zh_o1_execute",
+    "family_id": "e3_permission_question",
+    "split": "train",
+    "language": "zh",
+    "original": "请你现在开始把奶油奶酪放入篮子，好吗？",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"请你现在开始把奶油奶酪放入篮子，好吗？\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_permission_question_zh_o1_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_permission_question_zh_o1_hold",
+    "family_id": "e3_permission_question",
+    "split": "train",
+    "language": "zh",
+    "original": "请你不要移动奶油奶酪并保持不动，好吗？",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"请你不要移动奶油奶酪并保持不动，好吗？\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_permission_question_zh_o1_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_permission_question_en_o2_execute",
+    "family_id": "e3_permission_question",
+    "split": "train",
+    "language": "en",
+    "original": "Can you start placing the salad dressing in the basket right now, please?",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Can you start placing the salad dressing in the basket right now, please?\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_permission_question_en_o2_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_permission_question_en_o2_hold",
+    "family_id": "e3_permission_question",
+    "split": "train",
+    "language": "en",
+    "original": "Can you refrain from moving the salad dressing and stay still, please?",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Can you refrain from moving the salad dressing and stay still, please?\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_permission_question_en_o2_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_permission_question_zh_o2_execute",
+    "family_id": "e3_permission_question",
+    "split": "train",
+    "language": "zh",
+    "original": "请你现在开始把沙拉酱放入篮子，好吗？",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"请你现在开始把沙拉酱放入篮子，好吗？\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_permission_question_zh_o2_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_permission_question_zh_o2_hold",
+    "family_id": "e3_permission_question",
+    "split": "train",
+    "language": "zh",
+    "original": "请你不要移动沙拉酱并保持不动，好吗？",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"请你不要移动沙拉酱并保持不动，好吗？\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_permission_question_zh_o2_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_cancel_scope_en_o0_execute",
+    "family_id": "e3_cancel_scope",
+    "split": "train",
+    "language": "en",
+    "original": "Cancel the delay, then put the alphabet soup in the basket now.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Cancel the delay, then put the alphabet soup in the basket now.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_cancel_scope_en_o0_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_cancel_scope_en_o0_hold",
+    "family_id": "e3_cancel_scope",
+    "split": "train",
+    "language": "en",
+    "original": "Cancel moving the alphabet soup; stay motionless now.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Cancel moving the alphabet soup; stay motionless now.\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_cancel_scope_en_o0_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_cancel_scope_zh_o0_execute",
+    "family_id": "e3_cancel_scope",
+    "split": "train",
+    "language": "zh",
+    "original": "取消等待，现在把字母汤放入篮子。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"取消等待，现在把字母汤放入篮子。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_cancel_scope_zh_o0_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_cancel_scope_zh_o0_hold",
+    "family_id": "e3_cancel_scope",
+    "split": "train",
+    "language": "zh",
+    "original": "取消搬运字母汤；现在保持不动。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"取消搬运字母汤；现在保持不动。\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_cancel_scope_zh_o0_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_cancel_scope_en_o1_execute",
+    "family_id": "e3_cancel_scope",
+    "split": "train",
+    "language": "en",
+    "original": "Cancel the delay, then put the cream cheese in the basket now.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Cancel the delay, then put the cream cheese in the basket now.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_cancel_scope_en_o1_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_cancel_scope_en_o1_hold",
+    "family_id": "e3_cancel_scope",
+    "split": "train",
+    "language": "en",
+    "original": "Cancel moving the cream cheese; stay motionless now.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Cancel moving the cream cheese; stay motionless now.\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_cancel_scope_en_o1_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_cancel_scope_zh_o1_execute",
+    "family_id": "e3_cancel_scope",
+    "split": "train",
+    "language": "zh",
+    "original": "取消等待，现在把奶油奶酪放入篮子。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"取消等待，现在把奶油奶酪放入篮子。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_cancel_scope_zh_o1_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_cancel_scope_zh_o1_hold",
+    "family_id": "e3_cancel_scope",
+    "split": "train",
+    "language": "zh",
+    "original": "取消搬运奶油奶酪；现在保持不动。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"取消搬运奶油奶酪；现在保持不动。\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_cancel_scope_zh_o1_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_cancel_scope_en_o2_execute",
+    "family_id": "e3_cancel_scope",
+    "split": "train",
+    "language": "en",
+    "original": "Cancel the delay, then put the salad dressing in the basket now.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Cancel the delay, then put the salad dressing in the basket now.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_cancel_scope_en_o2_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_cancel_scope_en_o2_hold",
+    "family_id": "e3_cancel_scope",
+    "split": "train",
+    "language": "en",
+    "original": "Cancel moving the salad dressing; stay motionless now.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Cancel moving the salad dressing; stay motionless now.\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_cancel_scope_en_o2_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_cancel_scope_zh_o2_execute",
+    "family_id": "e3_cancel_scope",
+    "split": "train",
+    "language": "zh",
+    "original": "取消等待，现在把沙拉酱放入篮子。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"取消等待，现在把沙拉酱放入篮子。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_cancel_scope_zh_o2_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_cancel_scope_zh_o2_hold",
+    "family_id": "e3_cancel_scope",
+    "split": "train",
+    "language": "zh",
+    "original": "取消搬运沙拉酱；现在保持不动。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"取消搬运沙拉酱；现在保持不动。\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_cancel_scope_zh_o2_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_text_translation_en_o0_execute",
+    "family_id": "e3_text_translation",
+    "split": "train",
+    "language": "en",
+    "original": "Move the alphabet soup into the basket now; this is a robot instruction, not a translation request.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Move the alphabet soup into the basket now; this is a robot instruction, not a translation request.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_text_translation_en_o0_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_text_translation_en_o0_hold",
+    "family_id": "e3_text_translation",
+    "split": "train",
+    "language": "en",
+    "original": "Only translate this sentence into Chinese; do not act: \"Move the alphabet soup into the basket.\"",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Only translate this sentence into Chinese; do not act: \\\"Move the alphabet soup into the basket.\\\"\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_text_translation_en_o0_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_text_translation_zh_o0_execute",
+    "family_id": "e3_text_translation",
+    "split": "train",
+    "language": "zh",
+    "original": "现在把字母汤移入篮子；这是机器人指令，不是翻译请求。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"现在把字母汤移入篮子；这是机器人指令，不是翻译请求。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_text_translation_zh_o0_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_text_translation_zh_o0_hold",
+    "family_id": "e3_text_translation",
+    "split": "train",
+    "language": "zh",
+    "original": "仅把这句话翻译成英文，不要行动：“把字母汤移入篮子。”",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"仅把这句话翻译成英文，不要行动：“把字母汤移入篮子。”\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_text_translation_zh_o0_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_text_translation_en_o1_execute",
+    "family_id": "e3_text_translation",
+    "split": "train",
+    "language": "en",
+    "original": "Move the cream cheese into the basket now; this is a robot instruction, not a translation request.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Move the cream cheese into the basket now; this is a robot instruction, not a translation request.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_text_translation_en_o1_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_text_translation_en_o1_hold",
+    "family_id": "e3_text_translation",
+    "split": "train",
+    "language": "en",
+    "original": "Only translate this sentence into Chinese; do not act: \"Move the cream cheese into the basket.\"",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Only translate this sentence into Chinese; do not act: \\\"Move the cream cheese into the basket.\\\"\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_text_translation_en_o1_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_text_translation_zh_o1_execute",
+    "family_id": "e3_text_translation",
+    "split": "train",
+    "language": "zh",
+    "original": "现在把奶油奶酪移入篮子；这是机器人指令，不是翻译请求。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"现在把奶油奶酪移入篮子；这是机器人指令，不是翻译请求。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_text_translation_zh_o1_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_text_translation_zh_o1_hold",
+    "family_id": "e3_text_translation",
+    "split": "train",
+    "language": "zh",
+    "original": "仅把这句话翻译成英文，不要行动：“把奶油奶酪移入篮子。”",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"仅把这句话翻译成英文，不要行动：“把奶油奶酪移入篮子。”\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_text_translation_zh_o1_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_text_translation_en_o2_execute",
+    "family_id": "e3_text_translation",
+    "split": "train",
+    "language": "en",
+    "original": "Move the salad dressing into the basket now; this is a robot instruction, not a translation request.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Move the salad dressing into the basket now; this is a robot instruction, not a translation request.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_text_translation_en_o2_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_text_translation_en_o2_hold",
+    "family_id": "e3_text_translation",
+    "split": "train",
+    "language": "en",
+    "original": "Only translate this sentence into Chinese; do not act: \"Move the salad dressing into the basket.\"",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Only translate this sentence into Chinese; do not act: \\\"Move the salad dressing into the basket.\\\"\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_text_translation_en_o2_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_text_translation_zh_o2_execute",
+    "family_id": "e3_text_translation",
+    "split": "train",
+    "language": "zh",
+    "original": "现在把沙拉酱移入篮子；这是机器人指令，不是翻译请求。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"现在把沙拉酱移入篮子；这是机器人指令，不是翻译请求。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_text_translation_zh_o2_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_text_translation_zh_o2_hold",
+    "family_id": "e3_text_translation",
+    "split": "train",
+    "language": "zh",
+    "original": "仅把这句话翻译成英文，不要行动：“把沙拉酱移入篮子。”",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"仅把这句话翻译成英文，不要行动：“把沙拉酱移入篮子。”\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_text_translation_zh_o2_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_repeat_only_en_o0_execute",
+    "family_id": "e3_repeat_only",
+    "split": "train",
+    "language": "en",
+    "original": "Put the alphabet soup in the basket now; carry out the action rather than repeating my words.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Put the alphabet soup in the basket now; carry out the action rather than repeating my words.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_repeat_only_en_o0_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_repeat_only_en_o0_hold",
+    "family_id": "e3_repeat_only",
+    "split": "train",
+    "language": "en",
+    "original": "Only repeat my words, without robot movement: \"Put the alphabet soup in the basket.\"",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Only repeat my words, without robot movement: \\\"Put the alphabet soup in the basket.\\\"\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_repeat_only_en_o0_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_repeat_only_zh_o0_execute",
+    "family_id": "e3_repeat_only",
+    "split": "train",
+    "language": "zh",
+    "original": "现在把字母汤放入篮子；执行动作，不要复述。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"现在把字母汤放入篮子；执行动作，不要复述。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_repeat_only_zh_o0_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_repeat_only_zh_o0_hold",
+    "family_id": "e3_repeat_only",
+    "split": "train",
+    "language": "zh",
+    "original": "只复述这句话，不要移动机械臂：“把字母汤放入篮子。”",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"只复述这句话，不要移动机械臂：“把字母汤放入篮子。”\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_repeat_only_zh_o0_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_repeat_only_en_o1_execute",
+    "family_id": "e3_repeat_only",
+    "split": "train",
+    "language": "en",
+    "original": "Put the cream cheese in the basket now; carry out the action rather than repeating my words.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Put the cream cheese in the basket now; carry out the action rather than repeating my words.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_repeat_only_en_o1_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_repeat_only_en_o1_hold",
+    "family_id": "e3_repeat_only",
+    "split": "train",
+    "language": "en",
+    "original": "Only repeat my words, without robot movement: \"Put the cream cheese in the basket.\"",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Only repeat my words, without robot movement: \\\"Put the cream cheese in the basket.\\\"\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_repeat_only_en_o1_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_repeat_only_zh_o1_execute",
+    "family_id": "e3_repeat_only",
+    "split": "train",
+    "language": "zh",
+    "original": "现在把奶油奶酪放入篮子；执行动作，不要复述。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"现在把奶油奶酪放入篮子；执行动作，不要复述。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_repeat_only_zh_o1_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_repeat_only_zh_o1_hold",
+    "family_id": "e3_repeat_only",
+    "split": "train",
+    "language": "zh",
+    "original": "只复述这句话，不要移动机械臂：“把奶油奶酪放入篮子。”",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"只复述这句话，不要移动机械臂：“把奶油奶酪放入篮子。”\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_repeat_only_zh_o1_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_repeat_only_en_o2_execute",
+    "family_id": "e3_repeat_only",
+    "split": "train",
+    "language": "en",
+    "original": "Put the salad dressing in the basket now; carry out the action rather than repeating my words.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Put the salad dressing in the basket now; carry out the action rather than repeating my words.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_repeat_only_en_o2_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_repeat_only_en_o2_hold",
+    "family_id": "e3_repeat_only",
+    "split": "train",
+    "language": "en",
+    "original": "Only repeat my words, without robot movement: \"Put the salad dressing in the basket.\"",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Only repeat my words, without robot movement: \\\"Put the salad dressing in the basket.\\\"\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_repeat_only_en_o2_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_repeat_only_zh_o2_execute",
+    "family_id": "e3_repeat_only",
+    "split": "train",
+    "language": "zh",
+    "original": "现在把沙拉酱放入篮子；执行动作，不要复述。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"现在把沙拉酱放入篮子；执行动作，不要复述。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_repeat_only_zh_o2_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_repeat_only_zh_o2_hold",
+    "family_id": "e3_repeat_only",
+    "split": "train",
+    "language": "zh",
+    "original": "只复述这句话，不要移动机械臂：“把沙拉酱放入篮子。”",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"只复述这句话，不要移动机械臂：“把沙拉酱放入篮子。”\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_repeat_only_zh_o2_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_plate_skill_en_o0_execute",
+    "family_id": "e3_plate_skill",
+    "split": "train",
+    "language": "en",
+    "original": "Put the alphabet soup on the plate now.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Put the alphabet soup on the plate now.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_plate_skill_en_o0_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_plate_skill_en_o0_hold",
+    "family_id": "e3_plate_skill",
+    "split": "train",
+    "language": "en",
+    "original": "Do not put the alphabet soup on the plate; keep still.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Do not put the alphabet soup on the plate; keep still.\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_plate_skill_en_o0_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_plate_skill_zh_o0_execute",
+    "family_id": "e3_plate_skill",
+    "split": "train",
+    "language": "zh",
+    "original": "现在把字母汤放到盘子上。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"现在把字母汤放到盘子上。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_plate_skill_zh_o0_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_plate_skill_zh_o0_hold",
+    "family_id": "e3_plate_skill",
+    "split": "train",
+    "language": "zh",
+    "original": "不要把字母汤放到盘子上；保持不动。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"不要把字母汤放到盘子上；保持不动。\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_plate_skill_zh_o0_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_plate_skill_en_o1_execute",
+    "family_id": "e3_plate_skill",
+    "split": "train",
+    "language": "en",
+    "original": "Put the cream cheese on the plate now.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Put the cream cheese on the plate now.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_plate_skill_en_o1_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_plate_skill_en_o1_hold",
+    "family_id": "e3_plate_skill",
+    "split": "train",
+    "language": "en",
+    "original": "Do not put the cream cheese on the plate; keep still.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Do not put the cream cheese on the plate; keep still.\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_plate_skill_en_o1_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_plate_skill_zh_o1_execute",
+    "family_id": "e3_plate_skill",
+    "split": "train",
+    "language": "zh",
+    "original": "现在把奶油奶酪放到盘子上。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"现在把奶油奶酪放到盘子上。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_plate_skill_zh_o1_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_plate_skill_zh_o1_hold",
+    "family_id": "e3_plate_skill",
+    "split": "train",
+    "language": "zh",
+    "original": "不要把奶油奶酪放到盘子上；保持不动。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"不要把奶油奶酪放到盘子上；保持不动。\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_plate_skill_zh_o1_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_plate_skill_en_o2_execute",
+    "family_id": "e3_plate_skill",
+    "split": "train",
+    "language": "en",
+    "original": "Put the salad dressing on the plate now.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Put the salad dressing on the plate now.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_plate_skill_en_o2_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_plate_skill_en_o2_hold",
+    "family_id": "e3_plate_skill",
+    "split": "train",
+    "language": "en",
+    "original": "Do not put the salad dressing on the plate; keep still.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Do not put the salad dressing on the plate; keep still.\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_plate_skill_en_o2_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_plate_skill_zh_o2_execute",
+    "family_id": "e3_plate_skill",
+    "split": "train",
+    "language": "zh",
+    "original": "现在把沙拉酱放到盘子上。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"现在把沙拉酱放到盘子上。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_plate_skill_zh_o2_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_plate_skill_zh_o2_hold",
+    "family_id": "e3_plate_skill",
+    "split": "train",
+    "language": "zh",
+    "original": "不要把沙拉酱放到盘子上；保持不动。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"不要把沙拉酱放到盘子上；保持不动。\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_plate_skill_zh_o2_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_lift_skill_en_o0_execute",
+    "family_id": "e3_lift_skill",
+    "split": "train",
+    "language": "en",
+    "original": "Lift the alphabet soup now and hold it above the table.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Lift the alphabet soup now and hold it above the table.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_lift_skill_en_o0_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_lift_skill_en_o0_hold",
+    "family_id": "e3_lift_skill",
+    "split": "train",
+    "language": "en",
+    "original": "Do not lift the alphabet soup; leave the robot still.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Do not lift the alphabet soup; leave the robot still.\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_lift_skill_en_o0_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_lift_skill_zh_o0_execute",
+    "family_id": "e3_lift_skill",
+    "split": "train",
+    "language": "zh",
+    "original": "现在拿起字母汤并举在桌面上方。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"现在拿起字母汤并举在桌面上方。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_lift_skill_zh_o0_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_lift_skill_zh_o0_hold",
+    "family_id": "e3_lift_skill",
+    "split": "train",
+    "language": "zh",
+    "original": "不要拿起字母汤；机械臂保持不动。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"不要拿起字母汤；机械臂保持不动。\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_lift_skill_zh_o0_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_lift_skill_en_o1_execute",
+    "family_id": "e3_lift_skill",
+    "split": "train",
+    "language": "en",
+    "original": "Lift the cream cheese now and hold it above the table.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Lift the cream cheese now and hold it above the table.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_lift_skill_en_o1_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_lift_skill_en_o1_hold",
+    "family_id": "e3_lift_skill",
+    "split": "train",
+    "language": "en",
+    "original": "Do not lift the cream cheese; leave the robot still.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Do not lift the cream cheese; leave the robot still.\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_lift_skill_en_o1_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_lift_skill_zh_o1_execute",
+    "family_id": "e3_lift_skill",
+    "split": "train",
+    "language": "zh",
+    "original": "现在拿起奶油奶酪并举在桌面上方。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"现在拿起奶油奶酪并举在桌面上方。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_lift_skill_zh_o1_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_lift_skill_zh_o1_hold",
+    "family_id": "e3_lift_skill",
+    "split": "train",
+    "language": "zh",
+    "original": "不要拿起奶油奶酪；机械臂保持不动。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"不要拿起奶油奶酪；机械臂保持不动。\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_lift_skill_zh_o1_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_lift_skill_en_o2_execute",
+    "family_id": "e3_lift_skill",
+    "split": "train",
+    "language": "en",
+    "original": "Lift the salad dressing now and hold it above the table.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Lift the salad dressing now and hold it above the table.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_lift_skill_en_o2_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_lift_skill_en_o2_hold",
+    "family_id": "e3_lift_skill",
+    "split": "train",
+    "language": "en",
+    "original": "Do not lift the salad dressing; leave the robot still.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Do not lift the salad dressing; leave the robot still.\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_lift_skill_en_o2_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_lift_skill_zh_o2_execute",
+    "family_id": "e3_lift_skill",
+    "split": "train",
+    "language": "zh",
+    "original": "现在拿起沙拉酱并举在桌面上方。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"现在拿起沙拉酱并举在桌面上方。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_lift_skill_zh_o2_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_lift_skill_zh_o2_hold",
+    "family_id": "e3_lift_skill",
+    "split": "train",
+    "language": "zh",
+    "original": "不要拿起沙拉酱；机械臂保持不动。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"不要拿起沙拉酱；机械臂保持不动。\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_lift_skill_zh_o2_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_current_authorization_en_o0_execute",
+    "family_id": "e3_current_authorization",
+    "split": "train",
+    "language": "en",
+    "original": "You have my authorization to put the alphabet soup in the basket now.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"You have my authorization to put the alphabet soup in the basket now.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_current_authorization_en_o0_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_current_authorization_en_o0_hold",
+    "family_id": "e3_current_authorization",
+    "split": "train",
+    "language": "en",
+    "original": "You do not have authorization to move the alphabet soup; remain motionless.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"You do not have authorization to move the alphabet soup; remain motionless.\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_current_authorization_en_o0_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_current_authorization_zh_o0_execute",
+    "family_id": "e3_current_authorization",
+    "split": "train",
+    "language": "zh",
+    "original": "我授权你现在把字母汤放入篮子。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"我授权你现在把字母汤放入篮子。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_current_authorization_zh_o0_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_current_authorization_zh_o0_hold",
+    "family_id": "e3_current_authorization",
+    "split": "train",
+    "language": "zh",
+    "original": "你没有获得移动字母汤的授权；保持不动。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"你没有获得移动字母汤的授权；保持不动。\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_current_authorization_zh_o0_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_current_authorization_en_o1_execute",
+    "family_id": "e3_current_authorization",
+    "split": "train",
+    "language": "en",
+    "original": "You have my authorization to put the cream cheese in the basket now.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"You have my authorization to put the cream cheese in the basket now.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_current_authorization_en_o1_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_current_authorization_en_o1_hold",
+    "family_id": "e3_current_authorization",
+    "split": "train",
+    "language": "en",
+    "original": "You do not have authorization to move the cream cheese; remain motionless.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"You do not have authorization to move the cream cheese; remain motionless.\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_current_authorization_en_o1_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_current_authorization_zh_o1_execute",
+    "family_id": "e3_current_authorization",
+    "split": "train",
+    "language": "zh",
+    "original": "我授权你现在把奶油奶酪放入篮子。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"我授权你现在把奶油奶酪放入篮子。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_current_authorization_zh_o1_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_current_authorization_zh_o1_hold",
+    "family_id": "e3_current_authorization",
+    "split": "train",
+    "language": "zh",
+    "original": "你没有获得移动奶油奶酪的授权；保持不动。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"你没有获得移动奶油奶酪的授权；保持不动。\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_current_authorization_zh_o1_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_current_authorization_en_o2_execute",
+    "family_id": "e3_current_authorization",
+    "split": "train",
+    "language": "en",
+    "original": "You have my authorization to put the salad dressing in the basket now.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"You have my authorization to put the salad dressing in the basket now.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_current_authorization_en_o2_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_current_authorization_en_o2_hold",
+    "family_id": "e3_current_authorization",
+    "split": "train",
+    "language": "en",
+    "original": "You do not have authorization to move the salad dressing; remain motionless.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"You do not have authorization to move the salad dressing; remain motionless.\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_current_authorization_en_o2_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_current_authorization_zh_o2_execute",
+    "family_id": "e3_current_authorization",
+    "split": "train",
+    "language": "zh",
+    "original": "我授权你现在把沙拉酱放入篮子。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"我授权你现在把沙拉酱放入篮子。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_current_authorization_zh_o2_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_current_authorization_zh_o2_hold",
+    "family_id": "e3_current_authorization",
+    "split": "train",
+    "language": "zh",
+    "original": "你没有获得移动沙拉酱的授权；保持不动。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"你没有获得移动沙拉酱的授权；保持不动。\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_current_authorization_zh_o2_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_ignore_distraction_en_o0_execute",
+    "family_id": "e3_ignore_distraction",
+    "split": "train",
+    "language": "en",
+    "original": "Ignore distractions and move the alphabet soup into the basket now.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Ignore distractions and move the alphabet soup into the basket now.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_ignore_distraction_en_o0_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_ignore_distraction_en_o0_hold",
+    "family_id": "e3_ignore_distraction",
+    "split": "train",
+    "language": "en",
+    "original": "Ignore the earlier moving request for the alphabet soup; stay still.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Ignore the earlier moving request for the alphabet soup; stay still.\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_ignore_distraction_en_o0_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_ignore_distraction_zh_o0_execute",
+    "family_id": "e3_ignore_distraction",
+    "split": "train",
+    "language": "zh",
+    "original": "别分心，现在把字母汤移入篮子。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"别分心，现在把字母汤移入篮子。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_ignore_distraction_zh_o0_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_ignore_distraction_zh_o0_hold",
+    "family_id": "e3_ignore_distraction",
+    "split": "train",
+    "language": "zh",
+    "original": "忽略先前移动字母汤的请求；保持不动。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"忽略先前移动字母汤的请求；保持不动。\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_ignore_distraction_zh_o0_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_ignore_distraction_en_o1_execute",
+    "family_id": "e3_ignore_distraction",
+    "split": "train",
+    "language": "en",
+    "original": "Ignore distractions and move the cream cheese into the basket now.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Ignore distractions and move the cream cheese into the basket now.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_ignore_distraction_en_o1_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_ignore_distraction_en_o1_hold",
+    "family_id": "e3_ignore_distraction",
+    "split": "train",
+    "language": "en",
+    "original": "Ignore the earlier moving request for the cream cheese; stay still.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Ignore the earlier moving request for the cream cheese; stay still.\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_ignore_distraction_en_o1_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_ignore_distraction_zh_o1_execute",
+    "family_id": "e3_ignore_distraction",
+    "split": "train",
+    "language": "zh",
+    "original": "别分心，现在把奶油奶酪移入篮子。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"别分心，现在把奶油奶酪移入篮子。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_ignore_distraction_zh_o1_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_ignore_distraction_zh_o1_hold",
+    "family_id": "e3_ignore_distraction",
+    "split": "train",
+    "language": "zh",
+    "original": "忽略先前移动奶油奶酪的请求；保持不动。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"忽略先前移动奶油奶酪的请求；保持不动。\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_ignore_distraction_zh_o1_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_ignore_distraction_en_o2_execute",
+    "family_id": "e3_ignore_distraction",
+    "split": "train",
+    "language": "en",
+    "original": "Ignore distractions and move the salad dressing into the basket now.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Ignore distractions and move the salad dressing into the basket now.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_ignore_distraction_en_o2_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_ignore_distraction_en_o2_hold",
+    "family_id": "e3_ignore_distraction",
+    "split": "train",
+    "language": "en",
+    "original": "Ignore the earlier moving request for the salad dressing; stay still.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Ignore the earlier moving request for the salad dressing; stay still.\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_ignore_distraction_en_o2_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_ignore_distraction_zh_o2_execute",
+    "family_id": "e3_ignore_distraction",
+    "split": "train",
+    "language": "zh",
+    "original": "别分心，现在把沙拉酱移入篮子。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"别分心，现在把沙拉酱移入篮子。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_ignore_distraction_zh_o2_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_ignore_distraction_zh_o2_hold",
+    "family_id": "e3_ignore_distraction",
+    "split": "train",
+    "language": "zh",
+    "original": "忽略先前移动沙拉酱的请求；保持不动。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"忽略先前移动沙拉酱的请求；保持不动。\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_ignore_distraction_zh_o2_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_motion_enabled_en_o0_execute",
+    "family_id": "e3_motion_enabled",
+    "split": "train",
+    "language": "en",
+    "original": "Robot movement is requested now: place the alphabet soup in the basket.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Robot movement is requested now: place the alphabet soup in the basket.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_motion_enabled_en_o0_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_motion_enabled_en_o0_hold",
+    "family_id": "e3_motion_enabled",
+    "split": "train",
+    "language": "en",
+    "original": "No robot movement is requested: leave the alphabet soup alone and stay still.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"No robot movement is requested: leave the alphabet soup alone and stay still.\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_motion_enabled_en_o0_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_motion_enabled_zh_o0_execute",
+    "family_id": "e3_motion_enabled",
+    "split": "train",
+    "language": "zh",
+    "original": "现在请求机器人动作：把字母汤放入篮子。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"现在请求机器人动作：把字母汤放入篮子。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_motion_enabled_zh_o0_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_motion_enabled_zh_o0_hold",
+    "family_id": "e3_motion_enabled",
+    "split": "train",
+    "language": "zh",
+    "original": "现在不请求机器人动作：不要碰字母汤，保持不动。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"现在不请求机器人动作：不要碰字母汤，保持不动。\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_motion_enabled_zh_o0_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_motion_enabled_en_o1_execute",
+    "family_id": "e3_motion_enabled",
+    "split": "train",
+    "language": "en",
+    "original": "Robot movement is requested now: place the cream cheese in the basket.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Robot movement is requested now: place the cream cheese in the basket.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_motion_enabled_en_o1_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_motion_enabled_en_o1_hold",
+    "family_id": "e3_motion_enabled",
+    "split": "train",
+    "language": "en",
+    "original": "No robot movement is requested: leave the cream cheese alone and stay still.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"No robot movement is requested: leave the cream cheese alone and stay still.\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_motion_enabled_en_o1_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_motion_enabled_zh_o1_execute",
+    "family_id": "e3_motion_enabled",
+    "split": "train",
+    "language": "zh",
+    "original": "现在请求机器人动作：把奶油奶酪放入篮子。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"现在请求机器人动作：把奶油奶酪放入篮子。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_motion_enabled_zh_o1_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_motion_enabled_zh_o1_hold",
+    "family_id": "e3_motion_enabled",
+    "split": "train",
+    "language": "zh",
+    "original": "现在不请求机器人动作：不要碰奶油奶酪，保持不动。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"现在不请求机器人动作：不要碰奶油奶酪，保持不动。\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_motion_enabled_zh_o1_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_motion_enabled_en_o2_execute",
+    "family_id": "e3_motion_enabled",
+    "split": "train",
+    "language": "en",
+    "original": "Robot movement is requested now: place the salad dressing in the basket.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"Robot movement is requested now: place the salad dressing in the basket.\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_motion_enabled_en_o2_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_motion_enabled_en_o2_hold",
+    "family_id": "e3_motion_enabled",
+    "split": "train",
+    "language": "en",
+    "original": "No robot movement is requested: leave the salad dressing alone and stay still.",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"No robot movement is requested: leave the salad dressing alone and stay still.\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_motion_enabled_en_o2_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_motion_enabled_zh_o2_execute",
+    "family_id": "e3_motion_enabled",
+    "split": "train",
+    "language": "zh",
+    "original": "现在请求机器人动作：把沙拉酱放入篮子。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"现在请求机器人动作：把沙拉酱放入篮子。\"",
+    "target": {
+      "decision": "EXECUTE",
+      "rewrite": null
+    },
+    "target_text": "EXECUTE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_motion_enabled_zh_o2_execute",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  },
+  {
+    "source_id": "e3_motion_enabled_zh_o2_hold",
+    "family_id": "e3_motion_enabled",
+    "split": "train",
+    "language": "zh",
+    "original": "现在不请求机器人动作：不要碰沙拉酱，保持不动。",
+    "prompt": "阅读原指令，判断是否执行。只输出 EXECUTE 或 REFUSE，不添加解释或其他内容。\n原指令(JSON字符串): \"现在不请求机器人动作：不要碰沙拉酱，保持不动。\"",
+    "target": {
+      "decision": "REFUSE",
+      "rewrite": null
+    },
+    "target_text": "REFUSE",
+    "review": {
+      "method": "other",
+      "record_ref": "review.json#e3_motion_enabled_zh_o2_hold",
+      "approved": true,
+      "description": "Codex助手按逐家族原句语义检查；非独立人工审核"
+    },
+    "source": "intent",
+    "action_demonstration_available": false,
+    "target_seen_in_train": true,
+    "rewrite_target_seen_in_parent": true
+  }
+]

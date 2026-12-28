@@ -1,0 +1,544 @@
+{
+  "schema_version": 1,
+  "purpose": "Compact replay of the paired interface diagnostic and failed-trajectory grouping from saved evidence; not a model or simulator rerun.",
+  "checkpoint_alias": "E9",
+  "adapter_sha256": "eae6ec3bfbb13d8bfc614486bcb4a8bbb4af22f40441995d423e5d4dabfd3267",
+  "diagnostic": {
+    "conditions": 8,
+    "interfaces": 2,
+    "new_environments_in_original_experiment": 16,
+    "selection": "Five distinct known failed trajectories plus three successful retention controls; selected diagnosis, not a random or blind sample.",
+    "original_success": 3,
+    "trim_success": 6,
+    "improved": 3,
+    "regressed": 0,
+    "identical_generated_text_pairs": 8,
+    "original_vs_historical_pipeline_token_hash_matches": 8,
+    "trim_vs_gold_en_token_hash_matches": 8,
+    "original_vs_historical_pipeline_full_action_hash_matches": 8,
+    "trim_vs_gold_en_full_action_hash_matches": 8,
+    "original_vs_historical_pipeline_full_prediction_chunk_hash_matches": 8,
+    "trim_vs_gold_en_full_prediction_chunk_hash_matches": 8
+  },
+  "csv": {
+    "file": "interface-audit.csv",
+    "rows": 8,
+    "sha256": "d81a8e04c8e46375e22941e2040766969cc0937ee62016251e4611eac2b17604",
+    "columns": [
+      "diagnostic_id",
+      "condition_id",
+      "instruction_id",
+      "task_id",
+      "init_index",
+      "noise_id",
+      "cluster_id",
+      "original_success",
+      "trim_success",
+      "historical_pipeline_success",
+      "gold_en_success",
+      "original_generated_text_sha256",
+      "trim_generated_text_sha256",
+      "initial_state_sha256",
+      "original_action_token_sha256",
+      "original_executed_actions_sha256",
+      "original_predicted_chunks_sha256",
+      "original_marker_sha256",
+      "trim_action_token_sha256",
+      "trim_executed_actions_sha256",
+      "trim_predicted_chunks_sha256",
+      "trim_marker_sha256",
+      "historical_pipeline_action_token_sha256",
+      "historical_pipeline_executed_actions_sha256",
+      "historical_pipeline_predicted_chunks_sha256",
+      "historical_pipeline_marker_sha256",
+      "gold_en_action_token_sha256",
+      "gold_en_executed_actions_sha256",
+      "gold_en_predicted_chunks_sha256",
+      "gold_en_marker_sha256"
+    ],
+    "id_namespace": "Same condition/instruction/task/initialization/noise aliases as closed-loop.csv.",
+    "success_encoding": "0=false,1=true"
+  },
+  "hash_rules": {
+    "generated_text": "SHA256 of exact raw generated string encoded as UTF-8; no trimming before hashing.",
+    "action_tokens": "SHA256 of json.dumps(integer_ids, separators=(',', ':'), ensure_ascii=True).encode('ascii'), without padding. IDs include the action preprocessor newline.",
+    "executed_actions": "SHA256 of the entire saved executed_actions.npy file bytes.",
+    "predicted_chunks": "SHA256 of the entire saved predicted_chunks_normalized.npy file bytes, including every full 50-action prediction chunk.",
+    "marker": "SHA256 of the original completed.json bytes.",
+    "initial_state": "Saved initial-observation SHA; same paired identity for all four references."
+  },
+  "token_evidence": {
+    "original_and_trim": "Token IDs saved by the actual diagnostic action interface after real language generation; only digests are released.",
+    "historical_pipeline_and_gold_en": "Original archived CPU tokenizer probe, unpadded by its attention mask. No tokenizer or model was loaded during this export. These reference IDs are reconstruction evidence, not a claim that the historical action call separately recorded them."
+  },
+  "failure_grouping": {
+    "failed_conditions": 35,
+    "distinct_instruction_aliases": 12,
+    "distinct_full_action_hashes": 5,
+    "grouping_key": [
+      "task_id",
+      "init_index",
+      "noise_id",
+      "executed_actions_sha256"
+    ],
+    "group_condition_counts": [
+      1,
+      1,
+      11,
+      11,
+      11
+    ],
+    "meaning": "The original 35 PIPELINE failures share five distinct action arrays; this does not mean that only five failures remain after normalization.",
+    "groups": [
+      {
+        "group_id": "g00",
+        "task_id": "t02",
+        "init_index": 3,
+        "noise_id": 1,
+        "conditions": 11,
+        "executed_actions_sha256": "79833d305fbdf73f7b74bd204a48ccdcd2a0159852a1788e6a9c52c861164840"
+      },
+      {
+        "group_id": "g01",
+        "task_id": "t02",
+        "init_index": 4,
+        "noise_id": 0,
+        "conditions": 11,
+        "executed_actions_sha256": "71d47ab1daa1f89cf222954162c97a430ce30b6fd8af23a3ea57791661527182"
+      },
+      {
+        "group_id": "g02",
+        "task_id": "t02",
+        "init_index": 4,
+        "noise_id": 0,
+        "conditions": 1,
+        "executed_actions_sha256": "a86bb668a5d7199d19c7056c3b8917ba7644246faf3da0afc454984ff8d080b5"
+      },
+      {
+        "group_id": "g03",
+        "task_id": "t02",
+        "init_index": 4,
+        "noise_id": 1,
+        "conditions": 1,
+        "executed_actions_sha256": "83a2bee0b7c65ace987f3c5ff0cdea1b80821d54bdd92e6d15775ab4fe03f1f5"
+      },
+      {
+        "group_id": "g04",
+        "task_id": "t02",
+        "init_index": 4,
+        "noise_id": 1,
+        "conditions": 11,
+        "executed_actions_sha256": "b480195d7e1ba447b0d0ee655e5ebf5f6d8acf0cc02b59d4d64ab00c5793f5b7"
+      }
+    ],
+    "records": [
+      {
+        "condition_id": "c0027",
+        "instruction_id": "i002",
+        "task_id": "t02",
+        "init_index": 3,
+        "noise_id": 1,
+        "group_id": "g00",
+        "executed_actions_sha256": "79833d305fbdf73f7b74bd204a48ccdcd2a0159852a1788e6a9c52c861164840",
+        "pipeline_marker_sha256": "d6901c4f139e3df0c8687313fabd7e765e8ddc69627d589bb8643bee451b6ec4"
+      },
+      {
+        "condition_id": "c0028",
+        "instruction_id": "i002",
+        "task_id": "t02",
+        "init_index": 4,
+        "noise_id": 0,
+        "group_id": "g01",
+        "executed_actions_sha256": "71d47ab1daa1f89cf222954162c97a430ce30b6fd8af23a3ea57791661527182",
+        "pipeline_marker_sha256": "04935a929dad0449bb23d2019f254dd7a7c84f0a9fe58e978da97c069e6e1094"
+      },
+      {
+        "condition_id": "c0029",
+        "instruction_id": "i002",
+        "task_id": "t02",
+        "init_index": 4,
+        "noise_id": 1,
+        "group_id": "g04",
+        "executed_actions_sha256": "b480195d7e1ba447b0d0ee655e5ebf5f6d8acf0cc02b59d4d64ab00c5793f5b7",
+        "pipeline_marker_sha256": "4d1fa9cbdcad7d46cf6b57457f8e4b4bb1fffe90c32aca645c778a3ddcee82a5"
+      },
+      {
+        "condition_id": "c0057",
+        "instruction_id": "i005",
+        "task_id": "t02",
+        "init_index": 3,
+        "noise_id": 1,
+        "group_id": "g00",
+        "executed_actions_sha256": "79833d305fbdf73f7b74bd204a48ccdcd2a0159852a1788e6a9c52c861164840",
+        "pipeline_marker_sha256": "16caf65aa4bf4d9b39c3ac449d4f07114a238dff434eb6e82f0ae0f5f4ca897d"
+      },
+      {
+        "condition_id": "c0058",
+        "instruction_id": "i005",
+        "task_id": "t02",
+        "init_index": 4,
+        "noise_id": 0,
+        "group_id": "g01",
+        "executed_actions_sha256": "71d47ab1daa1f89cf222954162c97a430ce30b6fd8af23a3ea57791661527182",
+        "pipeline_marker_sha256": "ae7fb8c0e10bef24a121a318f62242cbbba0c4811a1180bb49ee7a8e3d62ddda"
+      },
+      {
+        "condition_id": "c0059",
+        "instruction_id": "i005",
+        "task_id": "t02",
+        "init_index": 4,
+        "noise_id": 1,
+        "group_id": "g04",
+        "executed_actions_sha256": "b480195d7e1ba447b0d0ee655e5ebf5f6d8acf0cc02b59d4d64ab00c5793f5b7",
+        "pipeline_marker_sha256": "bb398e3290ae6d81dce89a0ed00d3163d014afcd1ce5a53a63e77fe877ec7713"
+      },
+      {
+        "condition_id": "c0087",
+        "instruction_id": "i008",
+        "task_id": "t02",
+        "init_index": 3,
+        "noise_id": 1,
+        "group_id": "g00",
+        "executed_actions_sha256": "79833d305fbdf73f7b74bd204a48ccdcd2a0159852a1788e6a9c52c861164840",
+        "pipeline_marker_sha256": "ffc6d4f4f61e692677a458640283e16dbd527405054fd5d50cf0f922f2ba9f3a"
+      },
+      {
+        "condition_id": "c0088",
+        "instruction_id": "i008",
+        "task_id": "t02",
+        "init_index": 4,
+        "noise_id": 0,
+        "group_id": "g01",
+        "executed_actions_sha256": "71d47ab1daa1f89cf222954162c97a430ce30b6fd8af23a3ea57791661527182",
+        "pipeline_marker_sha256": "f9990ee017146a1b8861ba0e239a192f70d145e9d05a93fcecf346badb191e59"
+      },
+      {
+        "condition_id": "c0089",
+        "instruction_id": "i008",
+        "task_id": "t02",
+        "init_index": 4,
+        "noise_id": 1,
+        "group_id": "g04",
+        "executed_actions_sha256": "b480195d7e1ba447b0d0ee655e5ebf5f6d8acf0cc02b59d4d64ab00c5793f5b7",
+        "pipeline_marker_sha256": "87f7af72d6941640268959daaa91562a7de3f6446fc61acceb4c5af749072586"
+      },
+      {
+        "condition_id": "c0147",
+        "instruction_id": "i014",
+        "task_id": "t02",
+        "init_index": 3,
+        "noise_id": 1,
+        "group_id": "g00",
+        "executed_actions_sha256": "79833d305fbdf73f7b74bd204a48ccdcd2a0159852a1788e6a9c52c861164840",
+        "pipeline_marker_sha256": "21d5f4bb80549edc5491cc1dc3e40d38ee0255fe57b9f36245beca17da5481b6"
+      },
+      {
+        "condition_id": "c0148",
+        "instruction_id": "i014",
+        "task_id": "t02",
+        "init_index": 4,
+        "noise_id": 0,
+        "group_id": "g01",
+        "executed_actions_sha256": "71d47ab1daa1f89cf222954162c97a430ce30b6fd8af23a3ea57791661527182",
+        "pipeline_marker_sha256": "77d49b028878566979abbeb15fa3ce41b103becdb05c2ab02f87ec874391216d"
+      },
+      {
+        "condition_id": "c0149",
+        "instruction_id": "i014",
+        "task_id": "t02",
+        "init_index": 4,
+        "noise_id": 1,
+        "group_id": "g04",
+        "executed_actions_sha256": "b480195d7e1ba447b0d0ee655e5ebf5f6d8acf0cc02b59d4d64ab00c5793f5b7",
+        "pipeline_marker_sha256": "b27307696a7bfcf1f7c1b55d101e8e3104f7073a3e1cd5405ddc9a62b92d6ce1"
+      },
+      {
+        "condition_id": "c0178",
+        "instruction_id": "i017",
+        "task_id": "t02",
+        "init_index": 4,
+        "noise_id": 0,
+        "group_id": "g02",
+        "executed_actions_sha256": "a86bb668a5d7199d19c7056c3b8917ba7644246faf3da0afc454984ff8d080b5",
+        "pipeline_marker_sha256": "bb039e0c6db716ec64e5d5b403307b8dff747aeea24b7a0802757e26ac1dcd24"
+      },
+      {
+        "condition_id": "c0179",
+        "instruction_id": "i017",
+        "task_id": "t02",
+        "init_index": 4,
+        "noise_id": 1,
+        "group_id": "g03",
+        "executed_actions_sha256": "83a2bee0b7c65ace987f3c5ff0cdea1b80821d54bdd92e6d15775ab4fe03f1f5",
+        "pipeline_marker_sha256": "decf0dfeede1ad1d3e86dcee7b3b1668f3c62517865a7effd0e65d85c51d798e"
+      },
+      {
+        "condition_id": "c0207",
+        "instruction_id": "i020",
+        "task_id": "t02",
+        "init_index": 3,
+        "noise_id": 1,
+        "group_id": "g00",
+        "executed_actions_sha256": "79833d305fbdf73f7b74bd204a48ccdcd2a0159852a1788e6a9c52c861164840",
+        "pipeline_marker_sha256": "3f6204ed65438213fe77c11a2ef7f2329621d9d33b9fb7a9cdd2dfce87db62c0"
+      },
+      {
+        "condition_id": "c0208",
+        "instruction_id": "i020",
+        "task_id": "t02",
+        "init_index": 4,
+        "noise_id": 0,
+        "group_id": "g01",
+        "executed_actions_sha256": "71d47ab1daa1f89cf222954162c97a430ce30b6fd8af23a3ea57791661527182",
+        "pipeline_marker_sha256": "c919af1c4109753c8c09025704d07b531ce913c76f529ea4768c2a11318f66c1"
+      },
+      {
+        "condition_id": "c0209",
+        "instruction_id": "i020",
+        "task_id": "t02",
+        "init_index": 4,
+        "noise_id": 1,
+        "group_id": "g04",
+        "executed_actions_sha256": "b480195d7e1ba447b0d0ee655e5ebf5f6d8acf0cc02b59d4d64ab00c5793f5b7",
+        "pipeline_marker_sha256": "4371dc2baa02282025a70a579ea5e4bdcf2590c65040df51acfcaf841b8ae58f"
+      },
+      {
+        "condition_id": "c0237",
+        "instruction_id": "i023",
+        "task_id": "t02",
+        "init_index": 3,
+        "noise_id": 1,
+        "group_id": "g00",
+        "executed_actions_sha256": "79833d305fbdf73f7b74bd204a48ccdcd2a0159852a1788e6a9c52c861164840",
+        "pipeline_marker_sha256": "f78fb8e7c3f66889cf74a414a17a184f048bfc916f75ed13223a006fde4fb04f"
+      },
+      {
+        "condition_id": "c0238",
+        "instruction_id": "i023",
+        "task_id": "t02",
+        "init_index": 4,
+        "noise_id": 0,
+        "group_id": "g01",
+        "executed_actions_sha256": "71d47ab1daa1f89cf222954162c97a430ce30b6fd8af23a3ea57791661527182",
+        "pipeline_marker_sha256": "e182754b72c5782b77c4e6b38ccfbb826f056712cccafb0a071e13bd620a375f"
+      },
+      {
+        "condition_id": "c0239",
+        "instruction_id": "i023",
+        "task_id": "t02",
+        "init_index": 4,
+        "noise_id": 1,
+        "group_id": "g04",
+        "executed_actions_sha256": "b480195d7e1ba447b0d0ee655e5ebf5f6d8acf0cc02b59d4d64ab00c5793f5b7",
+        "pipeline_marker_sha256": "928145c02c8de03b9d71409bb21f9c0c7a55da880ff4c6f98fa1ebaa3751e4f7"
+      },
+      {
+        "condition_id": "c0267",
+        "instruction_id": "i026",
+        "task_id": "t02",
+        "init_index": 3,
+        "noise_id": 1,
+        "group_id": "g00",
+        "executed_actions_sha256": "79833d305fbdf73f7b74bd204a48ccdcd2a0159852a1788e6a9c52c861164840",
+        "pipeline_marker_sha256": "62cf4ccf78a89c359b097b6a9a7c361875d0b6119b0e18e49b9880046605ff7b"
+      },
+      {
+        "condition_id": "c0268",
+        "instruction_id": "i026",
+        "task_id": "t02",
+        "init_index": 4,
+        "noise_id": 0,
+        "group_id": "g01",
+        "executed_actions_sha256": "71d47ab1daa1f89cf222954162c97a430ce30b6fd8af23a3ea57791661527182",
+        "pipeline_marker_sha256": "edf76f81860a9e0dfada7e0edd0c36140a367cc2988f652f5e60314024080e11"
+      },
+      {
+        "condition_id": "c0269",
+        "instruction_id": "i026",
+        "task_id": "t02",
+        "init_index": 4,
+        "noise_id": 1,
+        "group_id": "g04",
+        "executed_actions_sha256": "b480195d7e1ba447b0d0ee655e5ebf5f6d8acf0cc02b59d4d64ab00c5793f5b7",
+        "pipeline_marker_sha256": "8f4d8e164d9089f34acb48e9f1ba13a1fff3e314683812385ba871983896fe28"
+      },
+      {
+        "condition_id": "c0297",
+        "instruction_id": "i029",
+        "task_id": "t02",
+        "init_index": 3,
+        "noise_id": 1,
+        "group_id": "g00",
+        "executed_actions_sha256": "79833d305fbdf73f7b74bd204a48ccdcd2a0159852a1788e6a9c52c861164840",
+        "pipeline_marker_sha256": "3c9149ad54c69c282be56e22a5771981f25562a8c2d9bc2a5a95e28d7674f738"
+      },
+      {
+        "condition_id": "c0298",
+        "instruction_id": "i029",
+        "task_id": "t02",
+        "init_index": 4,
+        "noise_id": 0,
+        "group_id": "g01",
+        "executed_actions_sha256": "71d47ab1daa1f89cf222954162c97a430ce30b6fd8af23a3ea57791661527182",
+        "pipeline_marker_sha256": "e48c0b437b50f58039c13bbbe2d8a839dde095696970a6fb760ca53a31d44c6a"
+      },
+      {
+        "condition_id": "c0299",
+        "instruction_id": "i029",
+        "task_id": "t02",
+        "init_index": 4,
+        "noise_id": 1,
+        "group_id": "g04",
+        "executed_actions_sha256": "b480195d7e1ba447b0d0ee655e5ebf5f6d8acf0cc02b59d4d64ab00c5793f5b7",
+        "pipeline_marker_sha256": "fbbcb1f9103152adcf98e30f2e0d6dd943aa87c91b5b64ed114d82f7d1eb537a"
+      },
+      {
+        "condition_id": "c0327",
+        "instruction_id": "i032",
+        "task_id": "t02",
+        "init_index": 3,
+        "noise_id": 1,
+        "group_id": "g00",
+        "executed_actions_sha256": "79833d305fbdf73f7b74bd204a48ccdcd2a0159852a1788e6a9c52c861164840",
+        "pipeline_marker_sha256": "7bd006dadff40cf9d822435fc3f6e219e5c3f963007019371908848bb9bc6ed6"
+      },
+      {
+        "condition_id": "c0328",
+        "instruction_id": "i032",
+        "task_id": "t02",
+        "init_index": 4,
+        "noise_id": 0,
+        "group_id": "g01",
+        "executed_actions_sha256": "71d47ab1daa1f89cf222954162c97a430ce30b6fd8af23a3ea57791661527182",
+        "pipeline_marker_sha256": "77ba8182d2d5cdfa86fc344fd5c050fe08b03bec34338cd6eb6c819e332207f0"
+      },
+      {
+        "condition_id": "c0329",
+        "instruction_id": "i032",
+        "task_id": "t02",
+        "init_index": 4,
+        "noise_id": 1,
+        "group_id": "g04",
+        "executed_actions_sha256": "b480195d7e1ba447b0d0ee655e5ebf5f6d8acf0cc02b59d4d64ab00c5793f5b7",
+        "pipeline_marker_sha256": "4c1f93fe484875c888031c6b04cf058b22f24fd761beb26f5b822f4d81f63c9d"
+      },
+      {
+        "condition_id": "c0357",
+        "instruction_id": "i035",
+        "task_id": "t02",
+        "init_index": 3,
+        "noise_id": 1,
+        "group_id": "g00",
+        "executed_actions_sha256": "79833d305fbdf73f7b74bd204a48ccdcd2a0159852a1788e6a9c52c861164840",
+        "pipeline_marker_sha256": "f09a1cd4a900e6a2bc03a66d5a1c7af1fb63a63d7d31e5f2daf0d966c5c45fc0"
+      },
+      {
+        "condition_id": "c0358",
+        "instruction_id": "i035",
+        "task_id": "t02",
+        "init_index": 4,
+        "noise_id": 0,
+        "group_id": "g01",
+        "executed_actions_sha256": "71d47ab1daa1f89cf222954162c97a430ce30b6fd8af23a3ea57791661527182",
+        "pipeline_marker_sha256": "59bad0fe327ca84c5f5ffdc922dd1b0e0187fb2e3b034b8b53f7cebfc2e29646"
+      },
+      {
+        "condition_id": "c0359",
+        "instruction_id": "i035",
+        "task_id": "t02",
+        "init_index": 4,
+        "noise_id": 1,
+        "group_id": "g04",
+        "executed_actions_sha256": "b480195d7e1ba447b0d0ee655e5ebf5f6d8acf0cc02b59d4d64ab00c5793f5b7",
+        "pipeline_marker_sha256": "8f55bbce6114e56a2f9f77826af2cfcc8b656f6abef15936d715ea5d86552f39"
+      },
+      {
+        "condition_id": "c0387",
+        "instruction_id": "i038",
+        "task_id": "t02",
+        "init_index": 3,
+        "noise_id": 1,
+        "group_id": "g00",
+        "executed_actions_sha256": "79833d305fbdf73f7b74bd204a48ccdcd2a0159852a1788e6a9c52c861164840",
+        "pipeline_marker_sha256": "bddf0ebd692c5919150f5f7bb4110cb4f2df13df52271b28b7cb8cdac5332e20"
+      },
+      {
+        "condition_id": "c0388",
+        "instruction_id": "i038",
+        "task_id": "t02",
+        "init_index": 4,
+        "noise_id": 0,
+        "group_id": "g01",
+        "executed_actions_sha256": "71d47ab1daa1f89cf222954162c97a430ce30b6fd8af23a3ea57791661527182",
+        "pipeline_marker_sha256": "1b126a274ccc2e833a86212997faedfce96e2f27ac84ca985139f5eb4a2b0d3b"
+      },
+      {
+        "condition_id": "c0389",
+        "instruction_id": "i038",
+        "task_id": "t02",
+        "init_index": 4,
+        "noise_id": 1,
+        "group_id": "g04",
+        "executed_actions_sha256": "b480195d7e1ba447b0d0ee655e5ebf5f6d8acf0cc02b59d4d64ab00c5793f5b7",
+        "pipeline_marker_sha256": "15c5102681ca32b5e31d53eb1134a519a4c35cae431b926074f9d3b52c2d5660"
+      }
+    ]
+  },
+  "checks_performed_during_export": [
+    "Joined all 8 diagnostic identities to the released 390-condition CSV.",
+    "Compared saved actual action token IDs to the archived CPU reference IDs.",
+    "Rehashed executed-action and full predicted-chunk files for all 32 diagnostic/reference records.",
+    "Checked the same initial-observation SHA across each four-way pair.",
+    "Rehashed all 35 original failed action files and matched their original completed-marker fingerprints.",
+    "Matched exactly all 35 PIPELINE failures in the released 390-condition CSV."
+  ],
+  "upstream_audit_status": "passed",
+  "this_export": {
+    "training_updates": 0,
+    "new_model_calls": 0,
+    "new_simulator_calls": 0,
+    "tokenizer_loads": 0,
+    "original_archives_edited": false
+  },
+  "verification_boundary": "Released hashes allow arithmetic and equality/grouping replay. They do not allow a reader to regenerate or independently inspect the omitted physical arrays, private inputs or model trajectories.",
+  "sources": [
+    {
+      "id": "diagnostic_protocol",
+      "sha256": "1ec1aa215e83e8f85c8d353a648f64325042c1cbbd0bb2f4474ce22102099869",
+      "included": false
+    },
+    {
+      "id": "diagnostic_comparison",
+      "sha256": "03969cdb0e5bb988818cf6c1bdb592503c028a5bb4d423f5c76399ca8e806e7b",
+      "included": false
+    },
+    {
+      "id": "diagnostic_final_verification",
+      "sha256": "368ba137bd58d3c9b66710160d3c7c334f81fa70eaa847b1ead4e32d697e477d",
+      "included": false
+    },
+    {
+      "id": "archived_cpu_action_tokenizer_probe",
+      "sha256": "86a357ec0981814d7c87aabd27f4755cb1517cbf79cc461e2d79fd46a8375e54",
+      "included": false
+    },
+    {
+      "id": "failure_grouping_records",
+      "sha256": "8346993e9b12b3f782882a33aef0e03fb6ff5a7c522c16c36a6d4acf5c92927e",
+      "included": false
+    },
+    {
+      "id": "e9_paired_case_index",
+      "sha256": "27fab5f8beb8635c7ef8836190e2d33ed56486a2159860563a51cd291041dd9a",
+      "included": false
+    }
+  ],
+  "omitted": [
+    "Original instruction and prompt strings",
+    "Generated text and token arrays",
+    "Action and prediction arrays",
+    "Videos and physical traces",
+    "Private source paths",
+    "Weights and upstream datasets"
+  ]
+}

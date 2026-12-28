@@ -1,0 +1,6 @@
+* text=auto
+# Preserve checksummed byte sequences across Git checkouts.
+examples/*.py -text
+results/*.csv -text
+reproduction/**/*.json -text
+reproduction/**/*.py -text

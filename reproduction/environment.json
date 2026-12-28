@@ -1,0 +1,27 @@
+{
+  "historical_runtime": {
+    "os": "Ubuntu 24.04",
+    "accelerator": "CUDA",
+    "simulation_renderer": "OSMesa",
+    "lerobot_checkout_commit": "b9cb121cb7d4e3e26ec5c906d08dda68d151ba52",
+    "python_environment_used_for_local_verification": "3.12.15",
+    "packages": {
+      "torch": "2.11.0",
+      "transformers": "5.5.4",
+      "lerobot": "0.6.2",
+      "peft": "0.21.2",
+      "safetensors": "0.8.0",
+      "numpy": "2.2.6",
+      "hf-libero": "0.1.4",
+      "mujoco": "3.8.1",
+      "robosuite": "1.4.0",
+      "pyarrow": "26.0.0",
+      "pandas": "2.3.3",
+      "av": "15.1.0",
+      "imageio": "2.38.1",
+      "imageio-ffmpeg": "0.6.0",
+      "huggingface-hub": "1.33.0"
+    }
+  },
+  "scope": "Recorded runtime versions and verified local LeRobot Git revision. A fresh CUDA and OSMesa environment has its own setup and validation."
+}

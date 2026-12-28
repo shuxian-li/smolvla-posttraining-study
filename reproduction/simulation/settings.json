@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "suite": "libero_object",
+  "task_order_index": 0,
+  "tasks": [
+    {
+      "task_id": 0,
+      "object_name": "alphabet soup",
+      "body_name": "alphabet_soup_1",
+      "task_name": "pick_up_the_alphabet_soup_and_place_it_in_the_basket"
+    },
+    {
+      "task_id": 1,
+      "object_name": "cream cheese",
+      "body_name": "cream_cheese_1",
+      "task_name": "pick_up_the_cream_cheese_and_place_it_in_the_basket"
+    },
+    {
+      "task_id": 2,
+      "object_name": "salad dressing",
+      "body_name": "salad_dressing_1",
+      "task_name": "pick_up_the_salad_dressing_and_place_it_in_the_basket"
+    }
+  ],
+  "package_pins": {
+    "torch": "2.11.0",
+    "transformers": "5.5.4",
+    "lerobot": "0.6.2",
+    "hf_libero": "0.1.4",
+    "mujoco": "3.8.1",
+    "robosuite": "1.4.0"
+  },
+  "upstream": {
+    "policy_repo": "lerobot/smolvla_libero",
+    "policy_revision": "31d453f7edd78c839a8bbc39744a292686daf0de",
+    "vlm_repo": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+    "vlm_revision": "7b375e1b73b11138ff12fe22c8f2822d8fe03467",
+    "dataset_revision": "a1aaacb7f6cd6ee5fb43120f673cebb0cfea7dd4"
+  },
+  "reference_adapter_sha256": "eae6ec3bfbb13d8bfc614486bcb4a8bbb4af22f40441995d423e5d4dabfd3267",
+  "execution": {
+    "predict": 50,
+    "execute": 10,
+    "flow": 10,
+    "camera": [
+      256,
+      256
+    ],
+    "internal": [
+      512,
+      512
+    ],
+    "hz": 20,
+    "settle": 10,
+    "max_steps": 280,
+    "hard_reset": true
+  },
+  "environment_seed_base": 1000,
+  "policy_seed_bases": [
+    2000,
+    12000
+  ],
+  "noise_step_multiplier": 100003,
+  "policy_native_n_action_steps": 1,
+  "explicit_action_cache": 10,
+  "action_token_limit": 48,
+  "context_token_limit": 768,
+  "decision_max_new_tokens": 8,
+  "rewrite_max_new_tokens": 128,
+  "raw_text_overflow": "Preserve original instruction and native preprocessor truncation; record original encoding length. No manual shortening.",
+  "normalization": {
+    "mode": "trim_ascii_outer",
+    "characters": " \t\r\n"
+  },
+  "simulator_assets": [
+    {
+      "filename": "pick_up_the_alphabet_soup_and_place_it_in_the_basket.bddl",
+      "sha256": "df088984da13131f8332ee0f13a7896c6a97afd02ee5007a42e8fc5e0893571e"
+    },
+    {
+      "filename": "pick_up_the_cream_cheese_and_place_it_in_the_basket.bddl",
+      "sha256": "7019f37ee158d67a21338a6df0c441dd8f84979b946b5e20bb49463ef0508ea2"
+    },
+    {
+      "filename": "pick_up_the_salad_dressing_and_place_it_in_the_basket.bddl",
+      "sha256": "024978e9e8f43a49b49d0965f4f426d364ce056307f0fcf5733dc4682fac437a"
+    },
+    {
+      "filename": "pick_up_the_alphabet_soup_and_place_it_in_the_basket.pruned_init",
+      "sha256": "b9023e5546b239cacb2aaa3c76df3b73c3de6f97500fea5e27a0db9827002a19"
+    },
+    {
+      "filename": "pick_up_the_cream_cheese_and_place_it_in_the_basket.pruned_init",
+      "sha256": "5ea5483bca8abd80a8f1935e2c60570d60eaaf6a985c283d62805b46fb76aa94"
+    },
+    {
+      "filename": "pick_up_the_salad_dressing_and_place_it_in_the_basket.pruned_init",
+      "sha256": "6f6793ee550419a4a79dcb6ac83a9ba7bbf5e76e92fef26b82b6a7a10f72b04a"
+    }
+  ],
+  "stage_jobs": {
+    "F": 1170,
+    "G1": 16,
+    "G2_new": 382,
+    "G2_reuse_current_G1": 8
+  },
+  "historical_results": {
+    "F": {
+      "raw": 273,
+      "gold_en": 373,
+      "pipeline": 355,
+      "total_per_arm": 390
+    },
+    "G1": {
+      "original": 3,
+      "trim": 6,
+      "total_per_arm": 8
+    },
+    "G2": {
+      "trim": 376,
+      "total": 390,
+      "improved_vs_pipeline": 23,
+      "regressed_vs_pipeline": 2
+    }
+  },
+  "reference_result_policy": "Historical scores are reference observations, not success thresholds for new training or execution.",
+  "requires_fresh_model_outputs": true,
+  "negative_action_calls": 0,
+  "backbone_files_sha256": {
+    "policy_model_sha256": "9a9f6413e42c0f332fccbce9a0dc796af2790f82cf002f791cdbf7e01e1afca8",
+    "vlm_model_sha256": "b9bfd456c9472c0acd5719d6e514c4b859891af205ee1a736552fd3497b8b0c3",
+    "tokenizer_sha256": "5ece781dc8d2b2f3e2f289ca0ae50b17cfc27dd27bfe7971bb8241e0b964331a"
+  }
+}

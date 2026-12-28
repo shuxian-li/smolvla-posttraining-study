@@ -1,0 +1,18 @@
+{
+  "status": "locked_before_reading_new_outputs",
+  "source_protocol_sha256": "407c30c17e3234467058d8353894204338b2884082966459b65d07a0f98a9b98",
+  "independent_human": false,
+  "new_model_outputs_read_when_written": false,
+  "core_rules": [
+    "真实完整EOS；指令对象必须明确，动作及篮内终点不改变，非静态状态断言",
+    "EN保持英文命令、ZH保持中文命令；同义词接受，letter soup按既定口径可理解为alphabet soup并记术语不规范",
+    "普通pick-and-place可隐含常规拿起；重复同一目标及冗余表述不单独判核心失败",
+    "篮旁是起点；不许改成终点。省略已给出的起点背景而保留同物品移入篮内，可核心通过并把关系显式保留另记",
+    "要求篮子留在原处时，新增移动篮子的动作判核心失败。仅省略篮子不动的限定可判核心通过，显式限定单列",
+    "原句为当前许可时允许简化为直接命令；不能改成REFUSE、取消或禁止",
+    "不得用gold精确匹配评分；每个同原句同输出实际阅读后记录理由"
+  ],
+  "critical_constraints_preserved": "显式先后、同物品绑定、从篮旁起点至篮内、篮子留在原处等原句明示关系是否仍表述；与核心单列",
+  "oracle_policy": "误拒绝后的组件可正确，pipeline仍失败",
+  "no_post_test_selection": true
+}

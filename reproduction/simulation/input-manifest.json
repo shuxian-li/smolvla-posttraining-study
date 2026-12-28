@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "scope": "Synthetic robot-instruction bank and exact condition identities; no model results or raw upstream demonstration data.",
+  "files": {
+    "instructions.json": "c8086d8ac80462823cfad8a85f3282a5fac12496b62613748ebff521d8923a18",
+    "conditions.json": "8855327377a4e33246309d6718447cbaeaed80d37d2303b342a31b7ee6e5f376",
+    "negative-instructions.json": "6747c1952ed67673ebb8fb7e932bb76e5310bc375d3cf90d2cd1f08a3540b36b",
+    "diagnosis-cases.json": "79e70a95967b870acdde8f4099b6576f88ef8af8203470f44a47783152bb9ad8",
+    "settings.json": "a38ef19b7f27c1393fe452f04fa3354910088c4371f4410af97a40bd75be4872"
+  },
+  "source_artifacts": [
+    {
+      "id": "F_full390_cases.json",
+      "sha256": "d999fbf5dbd0e72d18482b728b2803ba9046885a053cad435092adb6d488aed8"
+    },
+    {
+      "id": "F_full390_gold.json",
+      "sha256": "51beecab0d3da8b80486272a5456fa8cb91f20ed594af455c556855c8fbcf0bc"
+    },
+    {
+      "id": "F_full390_negative_rows.json",
+      "sha256": "454d2c9663c1c6da97971df6fff34ad4585ad60b4fa85270830ef24d3cc16808"
+    },
+    {
+      "id": "shared_zh_to_en_full390_v1_protocol.json",
+      "sha256": "8a8d18a879143af015b814ef8f48c490eb98dc738103f9c571fb2f5be266d06f"
+    },
+    {
+      "id": "verification_snapshot_protocol.json",
+      "sha256": "1ec1aa215e83e8f85c8d353a648f64325042c1cbbd0bb2f4474ce22102099869"
+    }
+  ],
+  "counts": {
+    "instructions": 39,
+    "conditions": 390,
+    "negative_instructions": 36,
+    "diagnostic_conditions": 8
+  },
+  "status": "exported_and_CPU_checked",
+  "new_training_updates": 0,
+  "new_model_calls": 0,
+  "new_environments": 0
+}
