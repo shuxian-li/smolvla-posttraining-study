@@ -2,12 +2,14 @@
 
 ## Run the included checks
 
-From the repository root, run the following with Python 3.10 or later.
+From the repository root, run the following with Python 3.11 or later.
 
 ```sh
 python tools/verify_results.py
 python tools/verify_results.py --bootstrap
+python -m reproduction.baseline.run plan --smoke
 python examples/action_interface_contract.py
+python -m unittest reproduction.simulation.test_contract
 python -m unittest discover -s tests
 ```
 
@@ -17,6 +19,7 @@ The first command uses the standard library. The interval check uses NumPy. The 
 
 | Stage | Replayable from the release | Input evidence |
 | --- | --- | --- |
+| Official P0 | Decision overlap and invalid outputs, two rewrite prompts, the four-model loss comparison, condition and noise pairing, gains and losses, 24 intervals and the c0027 failure timeline. | [Baseline manifest](../results/baseline/manifest.json), [tables and figures](official-baseline.md), [validation receipts](../results/baseline/validation.json) |
 | A, B, E language SFT | Case-level decision and reviewed rewrite counts, epoch CE, early stopping and A10/B15/E9 selection. The C6000 English-prompt probe appears once as E0. | [840 audit rows](../results/language-audit.csv), [CE and selection evidence](../results/language-selection.json) |
 | C action expert | 180 paired items per checkpoint across steps 0, 1,000, 3,000, 4,000 and 6,000. Recalculates every group mean and the 71.7% loss reduction. | [900 losses](../results/action-flow.csv) |
 | F/G closed loop and interface | Four paired totals and category counts, improvements/regressions, core meaning and task-goal intersection, the eight diagnostic pairs, and 35 failure records grouped by executed-action digest. | [390 pairs](../results/closed-loop.csv), [8 diagnostic pairs](../results/interface-audit.csv), [failure grouping](../results/interface-audit.json) |
@@ -26,7 +29,7 @@ Replay uses the original saved loss scalars, routing decisions, and locked seman
 
 The simulation intervals resample initial-state clusters within task. The DPO intervals average same-source outcomes over the three fixed seeds, then resample family/template clusters. Both procedures use 10,000 resamples with the recorded seeds.
 
-With Matplotlib available, `python tools/plot_results.py` regenerates the README figure from the shipped summaries.
+With Matplotlib available, `python tools/plot_baseline.py` rebuilds the two baseline figures from the paired results and trajectory data. `python tools/plot_results.py` rebuilds the earlier E9 and DPO figure. The P0 and legacy E9 bootstrap scripts preserve their respective [random draw order](official-baseline.md#sampling-and-interpretation).
 
 ## Model and simulator reruns
 
@@ -34,6 +37,7 @@ The original pipeline used Ubuntu 24.04, a CUDA-enabled PyTorch environment, Tra
 
 | Rerun target | Required assets and settings |
 | --- | --- |
+| Official P0 evaluation | [Text, flow, simulation and fresh comparison commands](../reproduction/baseline/README.md). Text requires verified P0 and VLM snapshots. Flow needs complete C inputs. Physical evaluation needs the simulator and checked preflight files. Comparing against a new E9 also requires the complete adapter and audited F/G runs. |
 | A/B/E language training or generation | Exact A/B/E train and validation text, chat template and prompts, official VLA/VLM snapshots, shared-decoder/LoRA runtime, and the exact parent checkpoint at each stage. Use the historical selection rules in [language SFT](language-sft.md). |
 | C action training or offline model evaluation | The B15 adapter, pinned LIBERO demonstrations, exact episode split, 27 approved bindings, original observations and action arrays, frozen vision cache or its matching builder, and the paired exposure/noise/time schedule. See [action training](action-training.md). |
 | F/G physical evaluation | The complete E9 adapter, frozen 39-instruction/standard-English bank, task definitions and initialization states, the observation preparation and simulator runtime, and the original control and noise schedules. See the [historical entry points](closed-loop.md). |
@@ -43,7 +47,7 @@ The simulation bank uses the historical ten-control-step execution interval, a 5
 
 ## Release inventory
 
-The [file inventory](../results/release-files.json) is checked on every replay. It retains the A/B/C/E weight lineage, its four same-checkpoint simulation paths and interface diagnosis, and the matched 2×2 DPO experiment with a necessary historical regression. Earlier exploratory runs and their intermediate assets are kept in the experiment archive outside this release.
+The [file inventory](../results/release-files.json) is checked on every replay. It includes the official P0 comparisons, the A/B/C/E weight lineage, its four same-checkpoint simulation paths and interface diagnosis, and the matched 2×2 DPO experiment with a necessary historical regression. Earlier exploratory runs and their intermediate assets are kept in the experiment archive outside this release.
 
 ## Data and attribution
 

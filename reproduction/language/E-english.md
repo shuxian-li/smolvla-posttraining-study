@@ -57,6 +57,8 @@ The original run stopped at epoch 12 after **1,032 updates and 4,104 exposures**
 | Chinese-to-English strict rewrite | 0/24 | 21/24 |
 | Actual-pipeline strict total | 21/48 | 42/48 |
 
+Under the same English-target prompt the official P0 model passed **3/24 Chinese and 23/24 English**. E9 passed **21/24 in each language**. [Official P0 records](../../results/baseline/text.csv) · [Run the independent probes](../baseline/README.md#text-probes)
+
 The Chinese **0/24 to 21/24** comparison uses C6000 with the same English rewrite prompt before E updates, not bare P0 and not B15's different same-language task. Two Chinese probe outputs lacked EOS and counted as failures. Three Chinese destination-relation failures remain at E9.
 
 E9's canonical Flow macro ratio was **1.0169767866**; the per-task ratios were approximately 1.00787, 1.02712 and 1.01606, all inside the guard. Updating the shared language representation can still change actions even when expert parameters are frozen. Offline guard passage is not a robot-success result.

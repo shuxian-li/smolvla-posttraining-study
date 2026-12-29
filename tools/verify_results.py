@@ -8,6 +8,7 @@ import json
 import math
 from pathlib import Path
 import re
+import sys
 from statistics import mean
 
 
@@ -121,7 +122,7 @@ def verify_language_sft():
             selected["en_strict"] == metrics["selected_en_rewrite_correct"] and
             selected["pipeline_strict"] == metrics["selected_pipeline_rewrite_correct"],
             "Language headline differs from the paired review records")
-    print("Language: A10, B15, E9 selected by replay; decisions 84/84; Chinese rewrite 0/24 -> 21/24")
+    print("Language | A10, B15, E9 selected by replay | decisions 84/84 | C6000 -> E9 Chinese rewrite 0/24 -> 21/24")
     return {node["stage"]: node for node in summary["lineage"]}
 
 
@@ -337,7 +338,7 @@ def verify_flow_losses():
     reduction = 1 - macro[6000] / macro[0]
     require(math.isclose(reduction, metrics["flow_relative_reduction"], rel_tol=0, abs_tol=1e-8),
             "Action Flow reduction differs from the summary")
-    print(f"Action Flow: {macro[0]:.6f} -> {macro[6000]:.6f} (-{reduction:.1%}); 900 paired losses")
+    print(f"B15 -> C6000 Flow | {macro[0]:.6f} -> {macro[6000]:.6f} (-{reduction:.1%}) | 900 paired losses")
     return summary["lineage"]
 
 
@@ -416,7 +417,7 @@ def verify_closed_loop():
                 for row in outcomes) == negative["correct_refusals"] == 36 and
             all(row["action_calls"] == 0 and row["reused"] is True for row in outcomes),
             "Archived text-only refusal results differ from the published summary")
-    print("Closed loop: RAW 273, GOLD_EN 373, PIPE 355, TRIM 376 / 390 (+23/-2)")
+    print("E9 closed loop | RAW 273, GOLD_EN 373, PIPE 355, TRIM 376 / 390 (+23/-2)")
     return rows, summary
 
 
@@ -765,6 +766,10 @@ def main():
                         help="also reproduce the published cluster intervals (requires NumPy)")
     args = parser.parse_args()
     verify_release_inventory()
+    # Support direct execution from the checkout without installing the package.
+    sys.path.insert(0, str(ROOT))
+    from reproduction.baseline.analysis import verify as verify_official_baseline
+    verify_official_baseline(bootstrap=args.bootstrap)
     verify_excerpts()
     language_lineage = verify_language_sft()
     action_lineage = verify_flow_losses()

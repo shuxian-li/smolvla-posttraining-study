@@ -2,5 +2,7 @@
 # Preserve checksummed byte sequences across Git checkouts.
 examples/*.py -text
 results/*.csv -text
+results/baseline/*.csv -text
+results/baseline/*.json -text
 reproduction/**/*.json -text
 reproduction/**/*.py -text

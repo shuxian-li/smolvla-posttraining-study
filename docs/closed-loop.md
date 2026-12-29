@@ -1,5 +1,11 @@
 # Closed-loop evaluation and the action-text interface
 
+## Across checkpoints
+
+Official P0 completed **111/390** with the original commands. E9 reached **273/390** with the same input, then **376/390** after its own decision, English rewrite and whitespace normalization. This bank contains executable commands only. Refusals were assessed as a separate text task. See the [language and task breakdown](official-baseline.md), [three-path export](../results/baseline/paired.csv) and [frozen P0 runner](../reproduction/baseline/README.md).
+
+## Within E9
+
 The same E9 checkpoint achieved **273/390** task-goal successes with direct instruction input, **355/390** with actual decision-and-rewrite output, and **376/390** after normalizing the action-text boundary. The standard-English reference achieved **373/390**. No weights changed during the interface experiment.
 
 These are completed historical experiments, exported from audited per-condition records. The result files record condition outcomes and artifact fingerprints. The reproduction package also contains the original synthetic instruction bank and a fresh runner. [Summary](../results/closed-loop.json) · [390 paired rows](../results/closed-loop.csv) · [Eight diagnostic pairs](../results/interface-audit.csv) · [Hash and group index](../results/interface-audit.json) · [Simulation execution](../reproduction/simulation/README.md)
@@ -81,7 +87,7 @@ TRIM improved **23** conditions and regressed **two** relative to PIPELINE, for 
 | TRIM − GOLD_EN | 7 | 4 | +0.77 | [-1.54, +3.33] |
 | TRIM − RAW | 114 | 11 | +26.41 | [+14.87, +38.21] |
 
-The bootstrap keeps all expressions and both noises inside each task/initialization cluster. For each comparison, it forms a 3 × 5 matrix of paired cluster-mean differences, samples five initializations with replacement within each task, averages within tasks and then across the three tasks, and takes the 2.5th/97.5th percentiles. It uses **10,000 draws, NumPy `default_rng`, seed 20261101**, resetting the generator for each comparison. Task order is `t00,t01,t02`, and initialization order is `0..4`. This export recomputed the intervals from the CSV and matched the audited values.
+The bootstrap keeps all expressions and both noises inside each task/initialization cluster. For each comparison, it forms a 3 × 5 matrix of paired cluster-mean differences, samples five initializations with replacement within each task, averages within tasks and then across the three tasks, and takes the 2.5th/97.5th percentiles. It uses **10,000 draws, NumPy `default_rng`, seed 20261101**, resetting the generator for each comparison. Task order is `t00,t01,t02`, and initialization order is `0..4`. This export recomputed the intervals from the CSV and matched the audited values. For TRIM versus RAW, this study samples a separate block of 10,000 draws per task. The [P0 study](official-baseline.md#sampling-and-interpretation) interleaves the tasks per draw. That changes the simulated lower endpoint from +14.87 to +15.13 points while preserving the measured effect.
 
 The fact that TRIM slightly exceeds GOLD_EN on this bank does not establish superior semantics: different valid wording can condition different action trajectories.
 
@@ -115,7 +121,7 @@ The original three-path driver was `zh_to_en_full390_run_v1.py` with its `queue`
 
 A true rerun needs the complete E9 adapter, matching official SmolVLA and SmolVLM backbone/tokenizer revisions, action normalization statistics, frozen prompts and instruction/gold bank, exact LIBERO task BDDL and initialization files, noise rule, and the original shared-language/Session/transaction runtime. It also needs the historical reference artifacts if reproducing the declared reuse plan. A fresh all-new evaluation would instead need a new output directory and protocol, and would have different execution/reuse accounting.
 
-The recorded runtime was Ubuntu 24.04 with CUDA-enabled PyTorch 2.11.0, Transformers 5.5.4, LeRobot 0.6.2, `hf_libero` 0.1.4, MuJoCo 3.8.1 and robosuite 1.4.0, using OSMesa. The pretrained model revision was `31d453f7edd78c839a8bbc39744a292686daf0de`, the SmolVLM revision `7b375e1b73b11138ff12fe22c8f2822d8fe03467`, and the demonstration revision `a1aaacb7f6cd6ee5fb43120f673cebb0cfea7dd4`. Package versions alone do not replace the custom runtime or exact assets. This repository currently supports saved-evidence replay and the isolated interface contract, not a one-command GPU simulation rerun.
+The recorded runtime was Ubuntu 24.04 with CUDA-enabled PyTorch 2.11.0, Transformers 5.5.4, LeRobot 0.6.2, `hf_libero` 0.1.4, MuJoCo 3.8.1 and robosuite 1.4.0, using OSMesa. The pretrained model revision was `31d453f7edd78c839a8bbc39744a292686daf0de`, the SmolVLM revision `7b375e1b73b11138ff12fe22c8f2822d8fe03467`, and the demonstration revision `a1aaacb7f6cd6ee5fb43120f673cebb0cfea7dd4`. Package versions alone do not replace the custom runtime or exact assets. The [E9 guide](../reproduction/simulation/README.md) covers portable GPU execution and independent CPU audits. The [new comparison](../reproduction/baseline/README.md#c-compare-two-newly-executed-models) joins two fully executed models.
 
 Selected source identities are below; the JSON contains the full source-hash index. Source records remain private and are not copied into this standalone repository.
 

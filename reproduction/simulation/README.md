@@ -1,5 +1,7 @@
 # Fresh model and simulation evaluation
 
+This guide runs the post-trained E9 model. The [P0 runner](../baseline/README.md) reuses this input bank, physical backend and preflight fixtures for direct execution without an adapter. To compare newly generated P0 and E9 results, complete the F, G1 and G2 stages in the same output root, then [join the two audits](../baseline/README.md#c-compare-two-newly-executed-models).
+
 This directory contains the complete synthetic instruction inputs and a fresh-evaluation entry point. It imports the portable shared model loader in `reproduction.runtime.model`, not the private historical project. No historical model outcome or absolute machine path is needed as an input.
 
 **Current status:** the pinned E9 model loaded in the new runtime. The 20-action GPU preflight matched bit for bit. One real trimmed LIBERO rollout reached the goal in 129 control steps and passed an independent CPU audit. Full F, G1, and G2 runs remain pending. [Smoke validation record](../validation.json)

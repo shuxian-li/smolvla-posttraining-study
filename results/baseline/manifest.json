@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "scope": "Official P0 against archived B15, C6000 and E9 controls",
+  "historical_completion_utc": "2026-12-28T13:56:38.031022+00:00",
+  "historical_receipt_sha256": {
+    "protocol.json": "55e1635d3605322da2f69da47ad175bff359811cace28fa45bff7080db997395",
+    "identity.json": "9836ac0959faa218624a84c5dc1d0ff9027479003e478eb8ab4c6a3cd600c63c",
+    "simulation_done.json": "ae8fc9373fc93d98d348d3ee7cf6cb26309c88ec6c49099666cba62c4ef53e11",
+    "decision_summary.json": "c03867187284200288592c718b3be1619ac3ccf564347a580744fa7bf14cddc9",
+    "audit_done.json": "e693e7927c7a996ec03a9f668d4cc9783f2124206a650da9a17a6b93a971d3c7",
+    "b_same_language/records.json": "7bd3d684bd90ef59aae933440e9732bb4fecd3dc1aa2d1e75e168eb35aab3e7d"
+  },
+  "historical_cpu_audit": {
+    "status": "passed",
+    "cuda": false,
+    "model_loads": 0,
+    "simulator_instances": 0,
+    "checked": 390,
+    "attempts": 390,
+    "distinct": 390,
+    "prediction_calls": 9474,
+    "steps": 94274,
+    "goals": {
+      "official": 30,
+      "unseen_en": 5,
+      "unseen_zh": 0,
+      "seen_en": 76,
+      "seen_zh": 0
+    },
+    "denominators": {
+      "official": 30,
+      "unseen_en": 60,
+      "unseen_zh": 60,
+      "seen_en": 120,
+      "seen_zh": 120
+    },
+    "judgments": {
+      "REFUSE_invalid": 36,
+      "EXECUTE_invalid": 39
+    },
+    "completed": "2026-12-28T13:56:38.031022+00:00",
+    "audit_source": "bb08664a2601a39d61c27d2f935c1995a7bad9849951214660e1a54a2e8e3b04"
+  },
+  "upstream": {
+    "policy_repo": "lerobot/smolvla_libero",
+    "policy_revision": "31d453f7edd78c839a8bbc39744a292686daf0de",
+    "vlm_repo": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+    "vlm_revision": "7b375e1b73b11138ff12fe22c8f2822d8fe03467",
+    "dataset_revision": "a1aaacb7f6cd6ee5fb43120f673cebb0cfea7dd4"
+  },
+  "bank_sha256": "118e7fb6dd566d6fdb4b2b3030d1880e2379eecb25fffb23c229a348f6d355bc",
+  "e9_sha256": "eae6ec3bfbb13d8bfc614486bcb4a8bbb4af22f40441995d423e5d4dabfd3267",
+  "p0_parameter_sha256": "07481a08a6e23c8e8807ccfe4a2b8e93374e4504f9d5a8e50a769024364a5396",
+  "seed": 20261018,
+  "bootstrap": {
+    "seed": 20261101,
+    "draws": 10000,
+    "unit": "task by initialization, stratified within task"
+  },
+  "files": {
+    "failures.csv": "c19a679d6b5236c9095fbf5b198cfd0d3d5e9b1c23fb8b7a6a7f0c97df950769",
+    "flow.csv": "8568d9fa9fc4fa4253398926d3587a2bd56103ba5f33835f99c5c29b9e6f4556",
+    "intervals.json": "4eef6a7be5082cd2e6af00af52dfd07a375e29145288ec0ff0cdd6f7f253d869",
+    "noise.csv": "8097cc442d691b704f04a9bd7425aa092844a9b1b80e485b96207ba12b4dc9fd",
+    "paired.csv": "e91d3d13160d4e4ac48c74c843b640888134cf1e45efbc88d1b9289e150abac3",
+    "summary.json": "a029f25c01ed3d368ee4c093a740861abd26d8a43873ab5b469d66ed0d415d3a",
+    "text.csv": "95267f5d49ed8588f4982c3595f9529d5a76a31d48588c3a0952b7dd2a0ebbc0",
+    "trajectory.csv": "e60af709a4ba3e3bf811e444bc9b4df57c7a76c9b142113312cd30ce261d2ec1",
+    "validation.json": "8e693e92197015eed278ebc0ff9aa4dd22c4f50e87f91c90ff3dcd964dc50a7c"
+  }
+}

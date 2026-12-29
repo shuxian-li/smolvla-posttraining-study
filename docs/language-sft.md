@@ -64,6 +64,12 @@ Decision and rewrite are two separate prompts applied to the same shared model: 
 
 The generation records preserve raw text. The later [action interface](closed-loop.md) normalizes outer ASCII whitespace at inference.
 
+## Direct probes of the official model
+
+Before interpreting the checkpoint trajectory, compare P0 under each stage's own prompt. The 84-case development decision set includes the same 36 negatives used in the separate 75-case instruction-bank evaluation. P0 exhausted the eight-token allowance on every decision. A10 and E9 both returned 84/84 correct development labels. E9 also returned all 39 required execution and 36 refusal labels on the instruction bank. The negative cases were never submitted to the robot.
+
+On 48 independent same-language prompts P0 returned 29 incomplete outputs and 19 JSON objects. B15 passed 44/48. On the separate English-target prompt P0 passed 3/24 Chinese and 23/24 English, compared with 21/24 in each language for E9. The two prompts answer different questions. [P0 token sequences and scores](../results/baseline/text.csv) · [Reproduction](../reproduction/baseline/README.md#text-probes)
+
 ## Results and checkpoint guard
 
 | Node / task | Judgment | Valid decision format | EN rewrite | ZH rewrite |
@@ -73,7 +79,7 @@ The generation records preserve raw text. The later [action interface](closed-lo
 | C6000, English-prompt translation probe before E updates | 84/84 | 84/84 | 21/24 | 0/24 |
 | E9 English rewrite | 84/84 | 84/84 | 21/24 | 21/24 |
 
-The résumé's **0/24 to 21/24** claim compares the same 24 Chinese positive development inputs under the English rewrite prompt, from the complete C6000 baseline to E9. Two baseline Chinese outputs lacked EOS and counted as failures. E9 retains three Chinese destination-relation failures. B15's 44/48 same-language score and E9's 42/48 English-rewrite score measure different tasks.
+The within-stage **0/24 to 21/24** comparison uses the same 24 Chinese positive development inputs under the English rewrite prompt, from the complete C6000 baseline to E9. Two baseline Chinese outputs lacked EOS and counted as failures. E9 retains three Chinese destination-relation failures. B15's 44/48 same-language score and E9's 42/48 English-rewrite score measure different tasks.
 
 E audited epochs `0, 5, 9, 10, 12` under three eligibility checks.
 
@@ -91,7 +97,7 @@ Original independent audits checked the selected checkpoint hashes, optimizer st
 
 ### Included outcome and selection replay
 
-[language-audit.csv](../results/language-audit.csv) now exports 840 deidentified case outcomes: A10; B epochs 0, 5, 10 and 15; and E epochs 0, 5, 9, 10 and 12. Each node has the same 84 judgment cases. B and E additionally have 48 positive rewrite outcomes embedded in those case rows. No original instruction IDs, instruction text, generated text, prompt text or token arrays are present.
+[language-audit.csv](../results/language-audit.csv) now exports 840 deidentified case outcomes: A10; B epochs 0, 5, 10 and 15; and E epochs 0, 5, 9, 10 and 12. Each node has the same 84 judgment cases. B and E additionally have 48 positive rewrite outcomes embedded in those case rows. This earlier CSV contains deidentified outcomes only. The separate P0 export adds source commands, P0 token sequences and the compared answers for its own probes.
 
 The C6000 English-prompt probe and E epoch 0 reused one byte-identical original transaction. It appears once in the CSV as E0, with an explicit C-probe alias in [language-selection.json](../results/language-selection.json); it is not counted twice as new generation.
 

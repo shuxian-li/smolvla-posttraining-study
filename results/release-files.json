@@ -133,6 +133,30 @@
       "reproduction/dpo/data/used72.json",
       "reproduction/dpo/report.py",
       "reproduction/dpo/run.py"
+    ],
+    "official_p0_comparison": [
+      "assets/p0-comparison.png",
+      "assets/p0-trajectory.png",
+      "docs/official-baseline.md",
+      "reproduction/baseline/README.md",
+      "reproduction/baseline/__init__.py",
+      "reproduction/baseline/analysis.py",
+      "reproduction/baseline/audit.py",
+      "reproduction/baseline/compare.py",
+      "reproduction/baseline/protocol.py",
+      "reproduction/baseline/run.py",
+      "results/baseline/failures.csv",
+      "results/baseline/flow.csv",
+      "results/baseline/intervals.json",
+      "results/baseline/manifest.json",
+      "results/baseline/noise.csv",
+      "results/baseline/paired.csv",
+      "results/baseline/summary.json",
+      "results/baseline/text.csv",
+      "results/baseline/trajectory.csv",
+      "results/baseline/validation.json",
+      "tests/test_official_baseline.py",
+      "tools/plot_baseline.py"
     ]
   }
 }

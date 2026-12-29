@@ -2,6 +2,8 @@
 
 The reproduction package contains stage inputs, a shared SmolVLA loader, training and evaluation entry points, and the original result references. Each stage document gives its design, historical conclusion, and what to measure in a new run.
 
+For the official checkpoint before any training, use the [P0 guide](baseline/README.md). It covers offline analysis, new text generation, action loss, direct simulation and comparison to E9. [Recorded outcome and limitations](../docs/official-baseline.md)
+
 ## Mainline order
 
 Start from the official pretrained checkpoint P0. Run execution judgment A, same-language rewrite B, and action expert C in order. Run E from the complete C6000 adapter and evaluate that unchanged adapter as the English-prompt baseline at epoch 0. Use the selected E adapter for the F/G1/G2 experiments. The preference branch starts from its own English-prompt P0 → A → B17 lineage.
@@ -37,6 +39,7 @@ The C stage uses ten files, including RGB observations and visual embeddings. Bu
 
 | Stage | Design and run instructions |
 | --- | --- |
+| P0 without an adapter | [Official model and paired evaluation](baseline/README.md) |
 | A decision SFT and 84-case generation | [A decision](language/A-decision.md) |
 | B same-language rewrite SFT and decision replay | [B rewrite](language/B-rewrite.md) |
 | C action-expert training and independent reload | [C expert](action/C-expert.md) · [Pinned source preparation](action/rebuild-inputs.md) |
@@ -45,6 +48,8 @@ The C stage uses ten files, including RGB observations and visual embeddings. Bu
 | B17 checkpoint, reference, 2×2 training, confirmation and regression | [B17 ancestry](dpo/B17-ancestor.md) · [DPO runner and review](dpo/README.md) |
 
 ## Current validation
+
+The [P0 validation](../results/baseline/validation.json) covers all 219 text generations, 180 flow losses, the 20-action preflight and two physical rollouts. Full 390-condition counts were recomputed from the archived evidence.
 
 The shipped execution paths have bounded tests on the original local runtime. The complete experiments and a fresh-machine installation still need a full execution check. [Recorded tests and artifacts](validation.json)
 

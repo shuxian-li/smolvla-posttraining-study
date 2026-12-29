@@ -1,0 +1,193 @@
+{
+  "scope": "Portable P0 runner on the original WSL Ubuntu 24.04 CUDA and OSMesa runtime",
+  "limitations": [
+    "No installation from scratch",
+    "No retraining",
+    "Two fresh physical rollouts only",
+    "Full 390-condition results are historical",
+    "No fresh E9 comparison run"
+  ],
+  "weight_revision": "31d453f7edd78c839a8bbc39744a292686daf0de",
+  "vlm_revision": "7b375e1b73b11138ff12fe22c8f2822d8fe03467",
+  "inputs_sha256": "118e7fb6dd566d6fdb4b2b3030d1880e2379eecb25fffb23c229a348f6d355bc",
+  "seed": 20261018,
+  "sources": {
+    "reproduction/baseline/run.py": "d3970fbc4e08be0bbf1f99773f78c2099bd5429660d6c0f54b176427e3d09564",
+    "reproduction/simulation/backend.py": "3c15537564ff314994fe12ff143adf54d1b10adb17ec4b41ceb5594f328edda5",
+    "reproduction/simulation/frontend.py": "7e2eccf8f8fbe52aa250d04c589d5da9b438c995dc9136683eee1847bc592495",
+    "reproduction/simulation/bank.py": "568024775e067174790c7c31767516e507a68cc034dcc3b0f3871d10479c0105",
+    "reproduction/language/run.py": "9112fc7aa459d876c01ab7122d819b3d62ae9897a6648d8788db112c23c48959",
+    "reproduction/baseline/protocol.py": "24c78bc75c5e86598146b4c606abc3c9dea21e9d782cb134db85276436741cc0",
+    "reproduction/runtime/vla_language_auxiliary.py": "16e40f16b0a8e6f227505e1217543c9d6cdd62ea2c067129c7a77f3cd01e0b68",
+    "reproduction/action/data_runtime.py": "de44f9c2d9f7bd08584b253891f67816c1a294b7c059da0b72e2b7efe74f001f"
+  },
+  "adapters": 0,
+  "optimizer_updates": 0,
+  "parameter_hash": "07481a08a6e23c8e8807ccfe4a2b8e93374e4504f9d5a8e50a769024364a5396",
+  "python": "3.12.15",
+  "torch": "2.11.0+cu130",
+  "audit_code_sha256": "174b10d353c74c5fadc240e90af8228b98d3b0d4e6f924ddbdad4b3daa1a18f7",
+  "runs": {
+    "text": {
+      "completion": {
+        "generations": 219,
+        "decision_cases": 123,
+        "bank": 75,
+        "development": 84,
+        "shared_refusals": 36,
+        "same_language": 48,
+        "english_target": 48,
+        "action_calls": 0,
+        "complete": 67,
+        "mode": "text",
+        "protocol_sha256": "4ca6608694a74de7a2ec1a35289502f23dda1265861724d8fccd36da1e5e627f",
+        "parameters_after": "07481a08a6e23c8e8807ccfe4a2b8e93374e4504f9d5a8e50a769024364a5396"
+      },
+      "independent_cpu_audit": {
+        "generations": 219,
+        "identical_token_streams": {
+          "decision": 123,
+          "B": 48,
+          "E": 48
+        },
+        "decisions": {
+          "dev_EXECUTE_invalid": 48,
+          "dev_REFUSE_invalid": 36,
+          "bank_REFUSE_invalid": 36,
+          "bank_EXECUTE_invalid": 39
+        },
+        "rewrites": {
+          "B_en": {
+            "total": 24,
+            "passed_unchanged": 0,
+            "needs_review": 0
+          },
+          "B_zh": {
+            "total": 24,
+            "passed_unchanged": 0,
+            "needs_review": 0
+          },
+          "E_en": {
+            "total": 24,
+            "passed_unchanged": 23,
+            "needs_review": 0
+          },
+          "E_zh": {
+            "total": 24,
+            "passed_unchanged": 3,
+            "needs_review": 0
+          }
+        },
+        "changed_rewrites_for_review": [],
+        "mode": "text",
+        "protocol_sha256": "4ca6608694a74de7a2ec1a35289502f23dda1265861724d8fccd36da1e5e627f",
+        "status": "audited"
+      }
+    },
+    "flow": {
+      "completion": {
+        "loss_items": 180,
+        "macro_loss": 0.2446879557128004,
+        "mode": "flow",
+        "protocol_sha256": "81fec56aa983d43a374d82e33c3cffb339e2d2a6b6e6c0c8db85accf69ef9936",
+        "parameters_after": "07481a08a6e23c8e8807ccfe4a2b8e93374e4504f9d5a8e50a769024364a5396"
+      },
+      "independent_cpu_audit": {
+        "items": 180,
+        "macro": 0.2446879557128004,
+        "by_input": {
+          "canonical": 0.02457094045530539,
+          "en": 0.12191822744918883,
+          "zh": 0.5875746992339069
+        },
+        "exact_matches": 180,
+        "max_absolute_difference": 0.0,
+        "mode": "flow",
+        "protocol_sha256": "81fec56aa983d43a374d82e33c3cffb339e2d2a6b6e6c0c8db85accf69ef9936",
+        "status": "audited"
+      },
+      "action_input_manifest_sha256": "2724eb89294609cc92ede3e06903c385a473d21872f33d17c6de290ccaacea06",
+      "action_input_kind": "historical_archive"
+    },
+    "simulate": {
+      "completion": {
+        "conditions": 2,
+        "goals": {
+          "all": 1,
+          "official": 1,
+          "seen_zh": 0
+        },
+        "denominators": {
+          "all": 2,
+          "official": 1,
+          "seen_zh": 1
+        },
+        "mode": "simulate",
+        "protocol_sha256": "97aa06779eecbb226810fa341dd6713dcb54f763000325fe92e41956b63677b7",
+        "parameters_after": "07481a08a6e23c8e8807ccfe4a2b8e93374e4504f9d5a8e50a769024364a5396"
+      },
+      "independent_cpu_audit": {
+        "smoke": true,
+        "checked": [
+          {
+            "condition_id": "c0000",
+            "steps": 136,
+            "p0_raw": 1,
+            "result_sha256": "27420ca2625268a7fe0c10a8758b9b25fba0d9b7981859ea697709d2817abfb7",
+            "noise_sha256": "1a2c541fcde8448fdb61e596c0b034afdc6c812274b2b4c8b59a33439d473812",
+            "actions_sha256": "9aead71eb970d5e4c2d7ecae697078fe3893514f77bc54d3e3dca20fc3fa2ba1",
+            "physics_sha256": "7e0d49f55eabd8fe62f846dd982f0d00bddfcdc06b1c683d1803f6b076142442",
+            "e9_raw": 1,
+            "e9_trim": 1,
+            "category": "official",
+            "task": 0,
+            "init": 10,
+            "instruction_id": "i000",
+            "matches_archived_outcome": true,
+            "actions_equal": true,
+            "physics_equal": true,
+            "result_equal": true
+          },
+          {
+            "condition_id": "c0300",
+            "steps": 280,
+            "p0_raw": 0,
+            "result_sha256": "400bac197a22744453cc62fdd86b3bea59f6ff04d85925fa412c9a860e6687a4",
+            "noise_sha256": "40dbd7e87be342402fc88540dd6c0b1208b650b2019f26e3c65410f16e692331",
+            "actions_sha256": "a2698587e544c508c9e53edbe920b48583ad89a6db1396b8e03030f3b7e4cef5",
+            "physics_sha256": "aa554ec25b017dd12edd92796cf4941f1a58b3e6cdd592123c09e12038bc14da",
+            "e9_raw": 0,
+            "e9_trim": 1,
+            "category": "seen_zh",
+            "task": 0,
+            "init": 10,
+            "instruction_id": "i030",
+            "matches_archived_outcome": true,
+            "actions_equal": true,
+            "physics_equal": true,
+            "result_equal": true
+          }
+        ],
+        "successes": 1,
+        "matched_action_files": 2,
+        "matched_physical_files": 2,
+        "mode": "simulate",
+        "protocol_sha256": "97aa06779eecbb226810fa341dd6713dcb54f763000325fe92e41956b63677b7",
+        "status": "audited"
+      },
+      "preflight": {
+        "status": "passed",
+        "actions": 20,
+        "distinct_noise_blocks": 2,
+        "bitwise_equal": true,
+        "environment_instances": 0,
+        "optimizer_updates": 0,
+        "model_forward_execution": true,
+        "fixed_batch_sha256": "91ba119d15fc7561495904ac01103fdb9cb27bfe85fc6d753544de9a0f607b32",
+        "fixed_noises_sha256": "e5a331ad7faa1b5138b1001e91cece462cf964778cf6325e8505a6ea878404e4",
+        "native_actions_sha256": "89ba4a48fabae1f7a0c8902df3c78717610c8d9065d732b27839c0a06865551e",
+        "explicit_actions_sha256": "89ba4a48fabae1f7a0c8902df3c78717610c8d9065d732b27839c0a06865551e"
+      }
+    }
+  }
+}

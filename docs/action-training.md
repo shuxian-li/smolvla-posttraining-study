@@ -79,6 +79,10 @@ The relative reduction is `1 - 0.06894846846935926 / 0.24405490958532836 = 0.717
 
 Task 1 canonical Flow loss rises from approximately 0.01774 to 0.03779. All nine strata at each checkpoint are in the JSON and can be reconstructed from the CSV. See the [closed-loop evaluation](closed-loop.md) for simulator goal success.
 
+## Full-lineage comparison on the same 180 items
+
+The [paired export](../results/baseline/flow.csv) aligns all four checkpoints by observation, episode, frame and instruction. Macro Flow loss was 0.244688 for P0, 0.244055 for B15, 0.068948 for C6000 and 0.069103 for E9. The 71.7% reduction refers to B15 → C6000, the stage with expert updates. P0 → E9 reduced macro loss by 71.8% while standard-English loss increased. The [per-language table](official-baseline.md#4-how-did-action-prediction-change) separates these effects. The [P0 inference command](../reproduction/baseline/README.md#offline-action-prediction) uses the same frozen observations, noise and time settings.
+
 ## Independent recomputation and retention checks
 
 The historical auditor independently reloaded each of the five complete checkpoints and exactly reproduced its saved 180-cell output: **900 loss evaluations** in total. It also checked optimizer resets, all 48,000 view/observation/noise/time mappings, that all 64 expert tensors changed, and that all 62 language tensors remained equal to B15. The endpoint's 84 decision outputs, 48 rewrite outputs and 132 language CE items also matched B15. Action training did not repair B15's existing language errors.
@@ -93,10 +97,10 @@ The public CSV has the following schema:
 | `language_or_canonical` | canonical, en or zh |
 | `flow_loss` | the original saved finite scalar |
 
-Original observation, trajectory, frame and instruction IDs are absent. The CSV export was checked against all five original group summaries to absolute tolerance `1e-12`; it did not execute the model. The public CPU checker can reconstruct group means and the curve, while the historical independent GPU recomputation remains hash-addressed provenance. Nine hundred correlated evaluation cells are not 900 independent trajectories or a statistical sample of 900 scenes.
+The earlier five-checkpoint export uses row positions. The additional four-model export includes observation, episode, frame and text identifiers. The CSV export was checked against all five original group summaries to absolute tolerance `1e-12`; it did not execute the model. The public CPU checker can reconstruct group means and the curve, while the historical independent GPU recomputation remains hash-addressed provenance. Nine hundred correlated evaluation cells are not 900 independent trajectories or a statistical sample of 900 scenes.
 
 ## Reproduction limits
 
 The upstream dataset, RGB/state/action arrays, cache arrays and checkpoint weights are not redistributed here. Original metadata and audit hashes use descriptive project-relative aliases with explicit availability flags. A full GPU rerun requires separately acquired upstream resources and the original approved bindings/runtime; the shipped CPU checks validate the evidence and component contracts described in [reproduction scope](reproducibility.md).
 
-The development bank was already used. Objects, demonstrations and expression families are limited to this three-task study. The later closed loop uses a historical 20 Hz/execute-10 comparison setting, whereas demonstrations are 10 Hz; no paper-equivalent control cadence or fair end-to-end real-time speedup is claimed. This packaging task performed no training, generation or environment evaluation.
+The development bank was already used. Objects, demonstrations and expression families are limited to this three-task study. The later closed loop uses a historical 20 Hz/execute-10 comparison setting, whereas demonstrations are 10 Hz; no paper-equivalent control cadence or fair end-to-end real-time speedup is claimed. The [bounded P0 check](../results/baseline/validation.json) repeated all 180 baseline loss evaluations without a training step.
